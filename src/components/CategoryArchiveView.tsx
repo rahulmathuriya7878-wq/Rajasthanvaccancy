@@ -310,16 +310,16 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                 rel="noopener noreferrer"
                 className="no-link-color w-full bg-[#15803d] hover:bg-[#166534] !text-white text-xs font-black py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition shadow-xs"
               >
-                <span>Join WhatsApp Channel</span>
+                <span>Join WhatsApp for Updates</span>
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
               </a>
               <a
-                href="https://t.me/rajsthan_vacancy"
+                href="https://t.me/jobalert2027"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="no-link-color w-full bg-[#0369a1] hover:bg-[#075985] !text-white text-xs font-black py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition shadow-xs"
               >
-                <span>Join Telegram Channel</span>
+                <span>Join Telegram for Updates</span>
                 <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
               </a>
             </div>

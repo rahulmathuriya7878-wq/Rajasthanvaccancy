@@ -230,6 +230,32 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
                 <strong>स्वतंत्र सूचना पोर्टल:</strong> यह कोई आधिकारिक सरकारी वेबसाइट नहीं है। आवेदन से पूर्व प्रत्येक पोस्ट में दिए गए मूल सरकारी पोर्टल लिंक से विवरण अवश्य सत्यापित करें।
               </span>
             </div>
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-emerald-50/80 border border-emerald-200 rounded-xl px-3.5 py-2.5">
+              <div className="flex items-center gap-2 text-xs text-slate-700">
+                <span className="inline-block w-2 h-2 rounded-full bg-[#15803d] shrink-0" aria-hidden="true" />
+                <span>
+                  <strong className="text-slate-900">रियल-टाइम भर्ती अलर्ट:</strong> नई सरकारी नौकरी, एडमिट कार्ड और रिजल्ट की सबसे तेज़ अपडेट सीधे WhatsApp व Telegram पर पाएं।
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <a
+                  href="https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-link-color inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#15803d] hover:bg-[#166534] !text-white text-xs font-extrabold transition whitespace-nowrap shadow-2xs"
+                >
+                  <span>Join WhatsApp for Updates</span>
+                </a>
+                <a
+                  href="https://t.me/jobalert2027"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-link-color inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#0088cc] hover:bg-[#0077b5] !text-white text-xs font-extrabold transition whitespace-nowrap shadow-2xs"
+                >
+                  <span>Join Telegram for Updates</span>
+                </a>
+              </div>
+            </div>
           </div>
 
           <FastUpdatesGrid

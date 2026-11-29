@@ -161,7 +161,7 @@ export const UPTET_2026_NOTIFICATION_VACANCY: VacancyItem = {
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/rajsthan_vacancy'
+      url: 'https://t.me/jobalert2027'
     }
   ],
   officialLinks: {
@@ -268,7 +268,7 @@ export const RRC_NR_APPRENTICE_RECRUITMENT_2026_VACANCY: VacancyItem = {
     { label: 'RRC NR Apprentice Apply Online', actionText: 'Apply Online', url: 'https://www.rrcnr.org/' },
     { label: 'Official Detailed Notification PDF', actionText: 'Download PDF', url: 'https://www.rrcnr.org/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'RRC NR Official Portal', actionText: 'Official Portal', url: 'https://www.rrcnr.org/' }
   ],
   officialLinks: {
@@ -349,7 +349,7 @@ export const DSSSB_SWEEPER_CHOWKIDAR_RECRUITMENT_2026_VACANCY: VacancyItem = {
     { label: 'DSSSB Apply Online Portal', actionText: 'Apply Online', url: 'https://dsssbonline.nic.in/' },
     { label: 'Official Notification PDF Download', actionText: 'Download PDF', url: 'https://dsssb.delhi.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'DSSSB Official Website', actionText: 'Official Website', url: 'https://dsssb.delhi.gov.in/' }
   ],
   officialLinks: {
@@ -430,7 +430,7 @@ export const INDIAN_ARMY_TES_57_RECRUITMENT_2026_VACANCY: VacancyItem = {
     { label: 'Join Indian Army Apply Online', actionText: 'Apply Online', url: 'https://joinindianarmy.nic.in/' },
     { label: 'Official TES-57 Notification PDF', actionText: 'Download PDF', url: 'https://joinindianarmy.nic.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'Indian Army Official Portal', actionText: 'Official Portal', url: 'https://joinindianarmy.nic.in/' }
   ],
   officialLinks: {
@@ -511,7 +511,7 @@ export const IBPS_SO_RECRUITMENT_2026_VACANCY: VacancyItem = {
     { label: 'IBPS SO Apply Online', actionText: 'Apply Online', url: 'https://ibps.in/' },
     { label: 'Official SO Notification PDF Download', actionText: 'Download PDF', url: 'https://ibps.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'IBPS Official Website', actionText: 'Official Website', url: 'https://ibps.in/' }
   ],
   officialLinks: {
@@ -594,7 +594,7 @@ export const RAJASTHAN_POLICE_CONSTABLE_RECRUITMENT_2026_VACANCY: VacancyItem = 
     { label: 'Rajasthan Police Apply Online (SSO Portal)', actionText: 'Apply via SSO', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Official Constable Notification PDF Download', actionText: 'Download PDF', url: 'https://police.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'Rajasthan Police Official Website', actionText: 'Official Website', url: 'https://police.rajasthan.gov.in/' }
   ],
   officialLinks: {
@@ -675,7 +675,7 @@ export const RAJASTHAN_HIGH_COURT_CLERK_RECRUITMENT_2026_VACANCY: VacancyItem = 
     { label: 'Rajasthan High Court Apply Online', actionText: 'Apply Online', url: 'https://hcraj.nic.in/' },
     { label: 'Official Detailed Notification PDF', actionText: 'Download PDF', url: 'https://hcraj.nic.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'Rajasthan High Court Official Portal', actionText: 'Official Portal', url: 'https://hcraj.nic.in/' }
   ],
   officialLinks: {
@@ -756,7 +756,7 @@ export const SSC_GD_CONSTABLE_RECRUITMENT_2026_VACANCY: VacancyItem = {
     { label: 'SSC New Portal Apply Online', actionText: 'Apply Online', url: 'https://ssc.gov.in/' },
     { label: 'Official SSC GD Notification PDF', actionText: 'Download PDF', url: 'https://ssc.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' },
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' },
     { label: 'SSC Official Portal', actionText: 'Official Portal', url: 'https://ssc.gov.in/' }
   ],
   officialLinks: {

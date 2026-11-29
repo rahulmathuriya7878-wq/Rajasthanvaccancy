@@ -137,7 +137,7 @@ export const RPSC_RAS_PRELIMS_ADMIT_CARD_2026: VacancyItem = {
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/rajsthan_vacancy'
+      url: 'https://t.me/jobalert2027'
     }
   ],
   officialLinks: {
@@ -267,7 +267,7 @@ export const RAJASTHAN_CET_ADMIT_CARD_NOV_2026: VacancyItem = {
     { label: 'Download Admit Card (SSO Rajasthan Portal)', actionText: 'SSO Portal', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'RSSB Official Website (Admit Card Section)', actionText: 'Visit RSSB', url: 'https://rssb.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     admitCardUrl: 'https://sso.rajasthan.gov.in/',
@@ -347,7 +347,7 @@ export const RPSC_PROTECTION_OFFICER_ADMIT_CARD_2026: VacancyItem = {
     { label: 'Download Admit Card (SSO Portal / RPSC Link)', actionText: 'Download Admit Card', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'RPSC Official Website', actionText: 'Visit RPSC', url: 'https://rpsc.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     admitCardUrl: 'https://rpsc.rajasthan.gov.in/',
@@ -403,7 +403,7 @@ export const RSSB_TEACHING_ASSOCIATE_ADMIT_CARD_2026: VacancyItem = {
     { label: 'Download RSSB Admit Card (आधिकारिक लिंक)', actionText: 'Download Admit Card', url: 'https://rssb.rajasthan.gov.in/', isPrimary: true },
     { label: 'SSO Rajasthan Portal', actionText: 'Open SSO', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     admitCardUrl: 'https://rssb.rajasthan.gov.in/',
@@ -458,7 +458,7 @@ export const IBPS_RRB_OFFICER_SCALE_1_ADMIT_CARD_2026: VacancyItem = {
   directLinks: [
     { label: 'Download IBPS RRB Scale-I Call Letter', actionText: 'Download Call Letter', url: 'https://www.ibps.in/', isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     admitCardUrl: 'https://www.ibps.in/',
@@ -584,7 +584,7 @@ export const SSC_CGL_TIER_1_RESULT_2026: VacancyItem = {
     { label: 'Check SSC CGL Cut-off Marks & Write-up Notice', actionText: 'View Cut-off', url: 'https://ssc.gov.in/', isPdf: true },
     { label: 'Candidate Login (Scorecard & Marks)', actionText: 'Login Portal', url: 'https://ssc.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://ssc.gov.in/',
@@ -706,7 +706,7 @@ export const RSMSSB_JUNIOR_INSTRUCTOR_RESULT_2026: VacancyItem = {
     { label: 'Download RSMSSB Junior Instructor Result PDF', actionText: 'Check Result PDF', url: 'https://rssb.rajasthan.gov.in/', isPdf: true, isPrimary: true },
     { label: 'Check Marks / Scorecard via SSO Portal', actionText: 'SSO Login', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://rssb.rajasthan.gov.in/',
@@ -807,7 +807,7 @@ export const IBPS_PO_MAINS_RESULT_2026: VacancyItem = {
     { label: 'Check IBPS PO Mains Result & Scorecard', actionText: 'Check Result', url: 'https://www.ibps.in/', isPrimary: true },
     { label: 'IBPS Official Notification & Cut-off Portal', actionText: 'Official Link', url: 'https://www.ibps.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://www.ibps.in/',
@@ -865,7 +865,7 @@ export const RPSC_RAS_PRELIMS_EXAM_DATE_2026: VacancyItem = {
     { label: 'RPSC Recruitment Portal (Official Link)', actionText: 'Recruitment Portal', url: 'https://recruitment.rajasthan.gov.in/' },
     { label: 'RPSC Official Website', actionText: 'Visit RPSC', url: 'https://rpsc.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://rpsc.rajasthan.gov.in/',
@@ -920,7 +920,7 @@ export const SSC_CHSL_TIER_1_EXAM_DATE_2026: VacancyItem = {
   directLinks: [
     { label: 'SSC CHSL Exam Schedule Notice PDF', actionText: 'View Schedule', url: 'https://ssc.gov.in/', isPdf: true, isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://ssc.gov.in/',
@@ -974,7 +974,7 @@ export const UPSC_IFS_MAINS_EXAM_DATE_2026: VacancyItem = {
   directLinks: [
     { label: 'Download UPSC IFS Timetable & Admit Card', actionText: 'Visit UPSC', url: 'https://www.upsc.gov.in/', isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://www.upsc.gov.in/',
@@ -1031,7 +1031,7 @@ export const SJED_SCHOLARSHIP_DATE_EXTEND_NEWS_2026: VacancyItem = {
     { label: 'Apply via SJED / SSO Rajasthan Portal', actionText: 'Apply Online', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'SJED Official Scholarship Portal', actionText: 'Official Portal', url: 'https://sje.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1088,7 +1088,7 @@ export const CM_HIGHER_EDUCATION_SCHOLARSHIP_YOJANA_2026: VacancyItem = {
     { label: 'Apply Online via Rajasthan Scholarship Portal', actionText: 'Apply Online', url: 'https://hte.rajasthan.gov.in/', isPrimary: true },
     { label: 'SSO Rajasthan Portal (Citizen App)', actionText: 'Open SSO', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1182,7 +1182,7 @@ export const DEVNARAYAN_SCOOTY_YOJANA_2026: VacancyItem = {
     { label: 'Apply Online (SSO Rajasthan Portal)', actionText: 'Apply Online', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'Rajasthan Higher Education Portal', actionText: 'Official Portal', url: 'https://hte.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1301,7 +1301,7 @@ export const RRB_GROUP_D_RESULT_2026_NEWS: VacancyItem = {
     { label: 'RRB Chandigarh Official Website', actionText: 'Official Link', url: 'https://www.rrbcdg.gov.in/' },
     { label: 'Railway Recruitment Central Portal (RRB Apply)', actionText: 'Visit Portal', url: 'https://www.rrbapply.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://www.rrbajmer.gov.in/',
@@ -1383,7 +1383,7 @@ export const GOPAL_CREDIT_CARD_YOJANA_2026: VacancyItem = {
     { label: 'RajSahakar Cooperative Official Portal', actionText: 'Visit Portal', url: 'https://rajsahakar.rajasthan.gov.in/' },
     { label: 'Rajasthan Cooperative Department Website', actionText: 'Official Website', url: 'https://cooperative.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1566,7 +1566,7 @@ export const RAJASTHAN_PALANHAR_YOJANA_2026: VacancyItem = {
     { label: 'SJE Rajasthan Official Website (Palanhar Portal & Guidelines)', actionText: 'Visit SJE Portal', url: 'https://sje.rajasthan.gov.in/' },
     { label: 'Check Palanhar Application & Payment Status (Jan Soochna Portal)', actionText: 'Check Status', url: 'https://jansoochna.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1615,7 +1615,237 @@ export const RAJASTHAN_PALANHAR_YOJANA_2026: VacancyItem = {
   updatedAt: '2026-11-20'
 };
 
+export const RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026: VacancyItem = {
+  id: 'rajasthan-gargi-puraskar-balika-protsahan-yojana-2026',
+  title: 'Rajasthan Gargi Puraskar & Balika Protsahan Puraskar Yojana 2026-27: Online Form, ₹3000 & ₹5000 Scholarship, Last Date 25 Dec 2026',
+  titleHi: 'राजस्थान गार्गी पुरस्कार एवं बालिका प्रोत्साहन पुरस्कार योजना 2026-27: ऑनलाइन आवेदन शुरू (₹3,000 व ₹5,000 पुरस्कार), अंतिम तिथि 25 दिसंबर 2026',
+  shortTitle: 'Rajasthan Gargi & Balika Protsahan Yojana 2026-27',
+  shortTitleHi: 'गार्गी पुरस्कार एवं बालिका प्रोत्साहन योजना 2026-27',
+  organization: 'Sarkari Yojana',
+  department: 'Balika Shiksha Foundation Rajasthan, Jaipur (School Education Department)',
+  departmentHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर (स्कूल शिक्षा विभाग)',
+  advtNo: 'प.2/बा.शि.फा./गार्गी पुरस्कार/2023-00004-5177167 (RajKaj Ref: 25637402)',
+  category: 'scheme',
+  tags: [
+    'gargi puraskar yojana 2026-27',
+    'balika protsahan puraskar yojana 2026',
+    'shala darpan beneficiary scheme portal',
+    'rajasthan gargi scholarship online form',
+    'balika shiksha foundation jaipur'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 19400,
+  savesCount: 4950,
+  totalPosts: 'गार्गी पुरस्कार: ₹3,000 + ₹3,000 | बालिका प्रोत्साहन: ₹5,000',
+  postName: 'Gargi Puraskar Yojana (1st & 2nd Installment) & Balika Protsahan Puraskar Yojana 2026-27',
+  postNameHi: 'गार्गी पुरस्कार योजना (प्रथम एवं द्वितीय किस्त) एवं बालिका प्रोत्साहन पुरस्कार योजना 2026-27',
+  qualification: ['10th', '12th'],
+  qualificationDetails: 'Girl students who scored 75% or more marks in RBSE 10th/Praveshika or 12th/Varishtha Upadhyay or Swami Vivekanand Model School Board Exam.',
+  qualificationDetailsHi: 'माध्यमिक शिक्षा बोर्ड राजस्थान (RBSE), अजमेर या स्वामी विवेकानन्द मॉडल स्कूल की 10वीं (माध्यमिक/प्रवेशिका) अथवा 12वीं (उच्च माध्यमिक/वरिष्ठ उपाध्याय) परीक्षा में 75% या इससे अधिक अंक प्राप्त करने वाली मेधावी बालिकाएं।',
+  briefSummary: 'Balika Shiksha Foundation Rajasthan, Jaipur has started online applications for Gargi Puraskar Yojana (1st & 2nd Installment - ₹3,000 each) and Balika Protsahan Puraskar Yojana (₹5,000) for 2026-27 via Shala Darpan Beneficiary Scheme Portal until 25 December 2026.',
+  briefSummaryHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर द्वारा शैक्षणिक सत्र 2026–27 में गार्गी पुरस्कार योजना (प्रथम एवं द्वितीय किस्त) तथा बालिका प्रोत्साहन पुरस्कार योजना के ऑनलाइन आवेदन शाला दर्पण के "BENEFICIARY SCHEME PORTAL" पर प्रारंभ कर दिए गए हैं। 10वीं बोर्ड परीक्षा में 75% या अधिक अंक प्राप्त कर कक्षा 11वीं व 12वीं में नियमित अध्ययनरत बालिकाओं को गार्गी पुरस्कार के तहत ₹3,000–₹3,000 (कुल ₹6,000) एवं प्रमाण-पत्र तथा 12वीं बोर्ड परीक्षा-2026 में 75% या अधिक अंक प्राप्त करने वाली बालिकाओं को बालिका प्रोत्साहन पुरस्कार के तहत ₹5,000/- एवं प्रमाण-पत्र DBT के माध्यम से प्रदान किए जाएंगे। विद्यालय लॉगिन से ऑनलाइन आवेदन की अंतिम तिथि 25 दिसंबर 2026 निर्धारित की गई है।',
+  description: 'Official notification, eligibility criteria, reward amount, Jan Aadhaar DBT matching rules, and Shala Darpan Beneficiary Scheme Portal online form guide for Rajasthan Gargi Puraskar & Balika Protsahan Puraskar Yojana 2026-27.',
+  descriptionHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर (एकलव्य भवन, डॉ. एस. राधाकृष्णन् शिक्षा संकुल परिसर, जवाहर लाल नेहरू मार्ग, जयपुर) के आधिकारिक आदेश (राजकाज रेफरेंस नम्बर 25637402, दिनांक 28.11.2026) के अनुसार राज्य के समस्त राजकीय एवं निजी विद्यालयों के संस्था प्रधानों को पात्र बालिकाओं के ऑनलाइन आवेदन दिनांक 25.12.2026 तक शाला दर्पण पोर्टल के "BENEFICIARY SCHEME PORTAL" टैब से भरवाने के निर्देश जारी किए गए हैं। पुरस्कार राशि जन-आधार इन्टीग्रेशन एवं DBT माध्यम से सीधे अंतरित की जाएगी तथा पुरस्कार प्रमाण-पत्र भी पोर्टल पर ऑनलाइन उपलब्ध करवाया जाएगा।',
+  jobLocation: 'Rajasthan (All Govt & Private Schools)',
+  salary: 'गार्गी पुरस्कार: ₹3,000 (प्रथम किस्त) + ₹3,000 (द्वितीय किस्त) | बालिका प्रोत्साहन: ₹5,000',
+  salaryHi: 'गार्गी पुरस्कार: ₹3,000 + ₹3,000 (दो किस्तों में) | बालिका प्रोत्साहन पुरस्कार: ₹5,000/- एकमुश्त + प्रमाण-पत्र',
+  ageLimit: {
+    min: 13,
+    max: 22,
+    asOnDate: '2026-12-25',
+    relaxationNotes: 'Applicable to all eligible girl students meeting the 75%+ board marks criteria in Rajasthan.',
+    relaxationNotesHi: 'आयु सीमा का कोई प्रतिबंध नहीं है; राजस्थान की समस्त पात्र मेधावी बालिकाएं (75% या अधिक अंक) आवेदन कर सकती हैं।'
+  },
+  applicationFee: [
+    { category: 'समस्त पात्र बालिकाएं (All Categories Girl Students)', amount: '₹0/- (पूर्णतः निःशुल्क — विद्यालय लॉगिन से शाला दर्पण पोर्टल पर)' }
+  ],
+  importantDates: {
+    notificationDate: '2026-11-28',
+    applyStartDate: '2026-11-28',
+    applyLastDate: '2026-12-25',
+    feeLastDate: '2026-12-25',
+    admitCardDate: 'प्रमाण-पत्र पोर्टल पर ऑनलाइन उपलब्ध होगा',
+    examDate: 'सत्यापन उपरांत जन-आधार DBT से सीधे बैंक खाते में भुगतान'
+  },
+  latestNews: [
+    {
+      id: 'gargi-puraskar-2026-official-notice',
+      date: '2026-11-28',
+      badge: 'OFFICIAL NOTICE',
+      headline: 'गार्गी पुरस्कार (प्रथम व द्वितीय किस्त) एवं बालिका प्रोत्साहन पुरस्कार 2026–27 के ऑनलाइन आवेदन 25 दिसंबर 2026 तक',
+      details: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर द्वारा समस्त निजी एवं राजकीय विद्यालयों को शाला दर्पण के "BENEFICIARY SCHEME PORTAL" से पात्र बालिकाओं के आवेदन 25.12.2026 तक भरवाने के निर्देश दिए गए हैं।',
+      linkUrl: '/assets/aistudio/IMG_20261129_170400_715_a071dfd5.jpg',
+      linkText: 'आधिकारिक आदेश देखें',
+      isHighlighted: true
+    }
+  ],
+  selectionProcess: [
+    'Minimum 75% Marks in RBSE / Model School 10th or 12th Board Exam',
+    'Jan Aadhaar Data Matching with Board Marksheet (Name, Mother Name, Father Name, DOB & Gender)',
+    'Online Application Submission via School Login on Shala Darpan (Beneficiary Scheme Portal)',
+    'Direct Benefit Transfer (DBT) of ₹3,000 / ₹5,000 & Online Certificate Download'
+  ],
+  selectionProcessHi: [
+    'माध्यमिक शिक्षा बोर्ड राजस्थान (RBSE) / स्वामी विवेकानन्द मॉडल स्कूल की 10वीं या 12वीं परीक्षा में 75% या अधिक अंक',
+    'अंकतालिका एवं परिवार जन-आधार कार्ड में दर्ज डाटा (बालिका का नाम, माता का नाम, पिता का नाम, जन्म दिनांक और जेण्डर) का एक समान मिलान',
+    'विद्यालय लॉगिन से शाला दर्पण पोर्टल के "BENEFICIARY SCHEME PORTAL" टैब पर ऑनलाइन आवेदन एवं Final Submit',
+    'जन-आधार इन्टीग्रेशन एवं DBT माध्यम से पुरस्कार राशि (₹3,000 / ₹5,000) का सीधा हस्तांतरण व ऑनलाइन प्रमाण-पत्र जारी होना'
+  ],
+  requiredDocumentsHi: [
+    '10वीं (माध्यमिक/प्रवेशिका) अथवा 12वीं (उच्च माध्यमिक/वरिष्ठ उपाध्याय) परीक्षा की अंकतालिका (75% या अधिक अंक)',
+    'परिवार जन-आधार कार्ड (Jan Aadhaar Card — जिसमें बालिका का नाम, माता-पिता का नाम, जन्मतिथि व लिंग अंकतालिका के बिल्कुल समान हो)',
+    'बालिका या परिवार के मुखिया का जन-आधार से लिंक सक्रिय बैंक खाता विवरण (DBT भुगतान हेतु)',
+    'आधार कार्ड एवं सक्रिय मोबाइल नंबर',
+    'कक्षा 11वीं (प्रथम किस्त हेतु) अथवा कक्षा 12वीं (द्वितीय किस्त हेतु) में नियमित अध्ययनरत होने का विद्यालय रिकॉर्ड (शाला दर्पण छात्र प्रोफाइल)'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले बालिका अपनी 10वीं या 12वीं बोर्ड की अंकतालिका और जन-आधार कार्ड में अपना नाम, माता का नाम, पिता का नाम, जन्म दिनांक और जेण्डर (Gender) का मिलान कर लें — दोनों में डाटा बिल्कुल एक जैसा होना अनिवार्य है।',
+    'चरण 2: इस योजना में ऑनलाइन आवेदन सीधे विद्यालय स्तर से भरे जाते हैं; अतः अपने वर्तमान राजकीय या निजी विद्यालय के संस्था प्रधान / शाला दर्पण प्रभारी से संपर्क करें।',
+    'चरण 3: विद्यालय द्वारा शाला दर्पण पोर्टल (rajshaladarpan.nic.in) पर विद्यालय लॉगिन कर "BENEFICIARY SCHEME PORTAL" टैब खोला जाएगा।',
+    'चरण 4: संबंधित योजना — गार्गी पुरस्कार (प्रथम किस्त / द्वितीय किस्त) या बालिका प्रोत्साहन पुरस्कार (वर्ष 2026–27) का चयन कर बालिका के रोल नंबर व जन-आधार से डाटा वेरिफाई किया जाएगा।',
+    'चरण 5: जन-आधार प्रमाणीकरण पूर्ण होने पर आवेदन को दिनांक 25.12.2026 से पूर्व "FINAL SUBMIT" किया जाएगा।',
+    'चरण 6: स्वीकृति के बाद पुरस्कार राशि DBT के माध्यम से बैंक खाते में जमा हो जाएगी तथा पुरस्कार प्रमाण-पत्र भी पोर्टल से ऑनलाइन डाउनलोड किया जा सकेगा।'
+  ],
+  customSections: [
+    {
+      id: 'gargi-balika-protsahan-scheme-table',
+      title: 'Gargi Puraskar & Balika Protsahan Puraskar Yojana 2026-27 Eligibility & Amount',
+      titleHi: 'गार्गी पुरस्कार एवं बालिका प्रोत्साहन पुरस्कार योजना 2026–27: पात्रता एवं पुरस्कार राशि विवरण',
+      content: 'Scheme-wise eligibility criteria and reward amount as per Balika Shiksha Foundation Rajasthan order dated 28.11.2026:',
+      contentHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर के आधिकारिक दिशा-निर्देशों के अनुसार तीनों श्रेणियों की पात्रता व देय राशि नीचे तालिका में दी गई है:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['योजना का नाम', 'बोर्ड परीक्षा एवं न्यूनतम अंक पात्रता', 'वर्तमान अध्ययन शर्त (सत्र 2026–27)', 'देय पुरस्कार राशि व लाभ'],
+        rows: [
+          [
+            '1. गार्गी पुरस्कार योजना (प्रथम किस्त)',
+            'माध्यमिक/प्रवेशिका परीक्षा–2026 (RBSE अजमेर) एवं स्वामी विवेकानन्द मॉडल स्कूल माध्यमिक परीक्षा–2026 में 75% या अधिक अंक',
+            'वर्तमान शैक्षणिक सत्र 2026–27 में कक्षा–11 में नियमित अध्ययनरत',
+            '₹3,000/- एवं प्रमाण-पत्र'
+          ],
+          [
+            '2. गार्गी पुरस्कार योजना (द्वितीय किस्त)',
+            'माध्यमिक/प्रवेशिका परीक्षा–2025 (RBSE अजमेर) एवं स्वामी विवेकानन्द मॉडल स्कूल माध्यमिक परीक्षा–2025 में 75% या अधिक अंक',
+            'वर्तमान शैक्षणिक सत्र 2026–27 में कक्षा–12 में नियमित अध्ययनरत',
+            '₹3,000/- (द्वितीय किस्त)'
+          ],
+          [
+            '3. बालिका प्रोत्साहन पुरस्कार योजना',
+            'उच्च माध्यमिक/वरिष्ठ उपाध्याय परीक्षा–2026 (RBSE अजमेर) एवं स्वामी विवेकानन्द मॉडल स्कूल उच्च माध्यमिक परीक्षा–2026 में 75% या अधिक अंक',
+            '12वीं बोर्ड परीक्षा 2026 में 75% व अधिक अंक से उत्तीर्ण बालिकाएं',
+            '₹5,000/- एवं प्रमाण-पत्र'
+          ]
+        ]
+      }
+    }
+  ],
+  faqs: [
+    {
+      qHi: 'गार्गी पुरस्कार एवं बालिका प्रोत्साहन पुरस्कार योजना 2026–27 के ऑनलाइन आवेदन की अंतिम तिथि क्या है?',
+      aHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर के आदेशानुसार विद्यालय स्तर से "BENEFICIARY SCHEME PORTAL" पर ऑनलाइन आवेदन भरने की अंतिम तिथि 25 दिसंबर 2026 (25.12.2026) निर्धारित की गई है।',
+      q: 'What is the last date to apply online for Rajasthan Gargi Puraskar & Balika Protsahan Yojana 2026-27?',
+      a: 'The last date for submitting online applications through the school login on the Beneficiary Scheme Portal is 25 December 2026.'
+    },
+    {
+      qHi: 'गार्गी पुरस्कार योजना (प्रथम एवं द्वितीय किस्त) में कितनी राशि मिलती है और कौन पात्र है?',
+      aHi: '10वीं बोर्ड परीक्षा–2026 में 75% या अधिक अंक प्राप्त कर सत्र 2026–27 में कक्षा 11वीं में नियमित अध्ययनरत बालिकाओं को प्रथम किस्त के रूप में ₹3,000/- एवं प्रमाण-पत्र दिया जाता है। वहीं 10वीं परीक्षा–2025 में 75% या अधिक अंक प्राप्त कर वर्तमान सत्र 2026–27 में कक्षा 12वीं में नियमित अध्ययनरत बालिकाओं को द्वितीय किस्त के रूप में ₹3,000/- प्रदान किए जाते हैं।',
+      q: 'How much amount is given under Gargi Puraskar Yojana 1st and 2nd Installment?',
+      a: '₹3,000 + certificate is given as the 1st installment to girls who scored 75%+ in Class 10th (2026) and are studying regularly in Class 11th (2026-27). Another ₹3,000 is given as the 2nd installment to girls who scored 75%+ in Class 10th (2025) and are studying regularly in Class 12th (2026-27).'
+    },
+    {
+      qHi: 'बालिका प्रोत्साहन पुरस्कार योजना 2026–27 के तहत कितनी राशि मिलती है?',
+      aHi: 'माध्यमिक शिक्षा बोर्ड राजस्थान, अजमेर की उच्च माध्यमिक/वरिष्ठ उपाध्याय परीक्षा–2026 अथवा स्वामी विवेकानन्द मॉडल स्कूल की उच्च माध्यमिक परीक्षा–2026 (कक्षा 12वीं) में 75% या इससे अधिक अंक प्राप्त करने वाली बालिकाओं को ₹5,000/- की पुरस्कार राशि एवं प्रमाण-पत्र प्रदान किया जाता है।',
+      q: 'How much reward is given under Balika Protsahan Puraskar Yojana 2026-27?',
+      a: 'Girl students scoring 75% or more marks in Class 12th (Senior Secondary / Varishtha Upadhyay / Model School Exam 2026) receive ₹5,000 and an official certificate.'
+    },
+    {
+      qHi: 'आवेदन FINAL SUBMIT करने के लिए सबसे जरूरी नियम क्या है?',
+      aHi: 'बालिका की माध्यमिक/उच्च माध्यमिक परीक्षा की अंकतालिका (Marksheet) एवं परिवार जन-आधार कार्ड में दर्ज डाटा (बालिका का नाम, माता का नाम, पिता का नाम, जन्म दिनांक और जेण्डर) बिल्कुल एक जैसा होने पर ही पोर्टल पर आवेदन FINAL SUBMIT होगा।',
+      q: 'What is the mandatory requirement for Final Submit on the Beneficiary Scheme Portal?',
+      a: 'The student’s Name, Mother’s Name, Father’s Name, Date of Birth, and Gender must match identically between the Board Marksheet and the family Jan Aadhaar Card for Final Submit.'
+    }
+  ],
+  directLinks: [
+    {
+      label: 'Download Official Notification & Guidelines Notice (आधिकारिक आदेश 28.11.2026)',
+      actionText: 'View Official Order',
+      url: '/assets/aistudio/IMG_20261129_170400_715_a071dfd5.jpg',
+      isPrimary: true
+    },
+    {
+      label: 'Shala Darpan Beneficiary Scheme Portal (विद्यालय लॉगिन पोर्टल)',
+      actionText: 'Shala Darpan Portal',
+      url: 'https://rajshaladarpan.nic.in/'
+    },
+    {
+      label: 'School Education Department Rajasthan Portal',
+      actionText: 'Official Website',
+      url: 'https://education.rajasthan.gov.in/'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/jobalert2027'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://rajshaladarpan.nic.in/',
+    notificationPdfUrl: '/assets/aistudio/IMG_20261129_170400_715_a071dfd5.jpg',
+    officialWebsiteUrl: 'https://rajshaladarpan.nic.in/'
+  },
+  yojanaOverview: {
+    yojanaName: 'गार्गी पुरस्कार (प्रथम व द्वितीय किस्त) एवं बालिका प्रोत्साहन पुरस्कार योजना 2026–27',
+    state: 'राजस्थान (समस्त राजकीय एवं निजी विद्यालय)',
+    department: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर (स्कूल शिक्षा विभाग)',
+    academicSession: '2026–27',
+    beneficiaries: '10वीं व 12वीं बोर्ड परीक्षा में 75% या अधिक अंक प्राप्त करने वाली मेधावी बालिकाएं',
+    monthlyAssistance: 'गार्गी पुरस्कार: ₹3,000 + ₹3,000 | बालिका प्रोत्साहन: ₹5,000',
+    maxAnnualAssistance: 'गार्गी: ₹3,000 प्रति किस्त | बालिका प्रोत्साहन: ₹5,000 एकमुश्त + प्रमाण-पत्र',
+    applyStartDate: '28 नवंबर 2026',
+    applyLastDate: '25 दिसंबर 2026 (25.12.2026)',
+    applyMode: 'ऑनलाइन (विद्यालय लॉगिन से शाला दर्पण "BENEFICIARY SCHEME PORTAL" पर)',
+    paymentMode: 'जन-आधार इन्टीग्रेशन एवं DBT माध्यम से सीधे बैंक खाते में',
+    officialWebsite: 'rajshaladarpan.nic.in'
+  },
+  yojanaGeneralInfo: {
+    headingHi: 'राजस्थान गार्गी पुरस्कार एवं बालिका प्रोत्साहन पुरस्कार योजना 2026–27 क्या है?',
+    descriptionHi: 'बालिका शिक्षा फाउण्डेशन राजस्थान, जयपुर द्वारा राज्य की मेधावी बालिकाओं को माध्यमिक एवं उच्च माध्यमिक शिक्षा में उत्कृष्ट प्रदर्शन के लिए प्रोत्साहित करने हेतु प्रतिवर्ष गार्गी पुरस्कार योजना (प्रथम एवं द्वितीय किस्त) तथा बालिका प्रोत्साहन पुरस्कार योजना संचालित की जाती है। वर्ष 2026–27 के लिए ऑनलाइन आवेदन शाला दर्पण पोर्टल के "BENEFICIARY SCHEME PORTAL" पर 25 दिसंबर 2026 तक भरवाए जा रहे हैं।',
+    objectiveHi: 'माध्यमिक (10वीं) एवं उच्च माध्यमिक (12वीं) बोर्ड परीक्षाओं में 75 प्रतिशत या अधिक अंक प्राप्त करने वाली बालिकाओं को आगे की नियमित पढ़ाई जारी रखने हेतु आर्थिक प्रोत्साहन एवं सम्मान प्रमाण-पत्र प्रदान करना।',
+    benefitsSummaryHi: '10वीं में 75%+ अंक प्राप्त कर कक्षा 11 में नियमित अध्ययनरत बालिकाओं को गार्गी प्रथम किस्त में ₹3,000/- व प्रमाण-पत्र, कक्षा 12 में नियमित अध्ययनरत (10वीं परीक्षा 2025 में 75%+) बालिकाओं को गार्गी द्वितीय किस्त में ₹3,000/- तथा 12वीं परीक्षा 2026 में 75%+ अंक प्राप्त करने वाली बालिकाओं को बालिका प्रोत्साहन पुरस्कार में ₹5,000/- व प्रमाण-पत्र दिया जाता है।',
+    keyPointsHi: [
+      'समस्त निजी एवं राजकीय विद्यालयों के संस्था प्रधानों को पात्र बालिकाओं के ऑनलाइन आवेदन दिनांक 25.12.2026 तक भरवाने हेतु पाबन्द किया गया है।',
+      'ऑनलाइन आवेदन विद्यालय लॉगिन से शाला दर्पण पोर्टल के "BENEFICIARY SCHEME PORTAL" टैब पर भरे जाते हैं।',
+      'पुरस्कार राशि जन-आधार इन्टीग्रेशन एवं DBT माध्यम से सीधे अंतरित की जाएगी तथा पुरस्कार प्रमाण-पत्र भी पोर्टल पर ऑनलाइन उपलब्ध करवाया जाएगा।',
+      'बालिका की अंकतालिका एवं परिवार जन-आधार कार्ड में दर्ज डाटा (नाम, माता का नाम, पिता का नाम, जन्म दिनांक और जेण्डर) एक जैसा होने पर ही आवेदन FINAL SUBMIT होगा।'
+    ]
+  },
+  yojanaEligibility: {
+    headingHi: 'गार्गी पुरस्कार एवं बालिका प्रोत्साहन योजना 2026–27 हेतु पात्रता शर्तें',
+    criteriaHi: [
+      '1. गार्गी पुरस्कार योजना (प्रथम किस्त): माध्यमिक शिक्षा बोर्ड राज. अजमेर द्वारा आयोजित माध्यमिक/प्रवेशिका परीक्षा–2026 एवं स्वामी विवेकानन्द मॉडल स्कूल की माध्यमिक परीक्षा–2026 में 75% व इससे अधिक अंक प्राप्त करने वाली बालिकाएं जो वर्तमान शैक्षणिक सत्र 2026–27 में कक्षा–11 में नियमित अध्ययनरत हैं (राशि ₹3,000/- एवं प्रमाण-पत्र)।',
+      '2. गार्गी पुरस्कार योजना (द्वितीय किस्त): माध्यमिक शिक्षा बोर्ड राज. अजमेर द्वारा आयोजित माध्यमिक/प्रवेशिका परीक्षा–2025 एवं स्वामी विवेकानन्द मॉडल स्कूल की माध्यमिक परीक्षा–2025 में 75% व इससे अधिक अंक प्राप्त करने वाली बालिकाएं जो वर्तमान शैक्षणिक सत्र 2026–27 में कक्षा–12 में नियमित अध्ययनरत हैं (राशि ₹3,000/-)।',
+      '3. बालिका प्रोत्साहन पुरस्कार योजना: माध्यमिक शिक्षा बोर्ड राज. अजमेर द्वारा आयोजित उच्च माध्यमिक/वरिष्ठ उपाध्याय परीक्षा–2026 एवं स्वामी विवेकानन्द मॉडल स्कूल की उच्च माध्यमिक परीक्षा–2026 में 75% व इससे अधिक अंक प्राप्त करने वाली बालिकाएं (राशि ₹5,000/- एवं प्रमाण-पत्र)।',
+      '4. जन-आधार सत्यापन: बालिका की बोर्ड अंकतालिका एवं परिवार जन-आधार कार्ड में नाम, माता का नाम, पिता का नाम, जन्म दिनांक व जेण्डर एक समान होना अनिवार्य है।'
+    ],
+    incomeLimitHi: [
+      'इस योजना में परिवार की वार्षिक आय की कोई सीमा नहीं है — 75% या अधिक अंक प्राप्त करने वाली सभी वर्गों की पात्र बालिकाएं लाभ ले सकती हैं।'
+    ]
+  },
+  status: 'active',
+  createdAt: '2026-11-28',
+  updatedAt: '2026-11-28'
+};
+
 export const ALL_SECTION_UPDATES_NOV_2026: VacancyItem[] = [
+  RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026,
   RPSC_RAS_PRELIMS_ADMIT_CARD_2026,
   RAJASTHAN_PALANHAR_YOJANA_2026,
   RAJASTHAN_CET_ADMIT_CARD_NOV_2026,

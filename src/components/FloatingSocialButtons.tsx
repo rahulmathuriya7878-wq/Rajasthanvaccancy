@@ -11,13 +11,13 @@ interface FloatingSocialButtonsProps {
 }
 
 /**
- * Compact, dismissible social community shortcuts designed to avoid covering
- * article content or Google AdSense units (Better Ads Standards compliant).
+ * Floating Call-to-Action Buttons including prominent "Join WhatsApp for Updates"
+ * and "Join Telegram for Updates" CTA pills linking to the official recruitment updates channels.
  */
 export const FloatingSocialButtons: React.FC<FloatingSocialButtonsProps> = ({
   lang = 'hi',
   whatsappUrl = 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j',
-  telegramUrl = 'https://t.me/rajsthan_vacancy',
+  telegramUrl = 'https://t.me/jobalert2027',
 }) => {
   const isHi = lang === 'hi';
   const [dismissed, setDismissed] = useState(false);
@@ -25,52 +25,64 @@ export const FloatingSocialButtons: React.FC<FloatingSocialButtonsProps> = ({
   if (dismissed) return null;
 
   return (
-    <div className="fixed right-3 bottom-4 z-30 flex flex-col items-end gap-2 pointer-events-none">
+    <div className="fixed right-3 bottom-4 z-30 flex flex-col items-end gap-2.5 pointer-events-none">
       <button
         type="button"
         onClick={() => setDismissed(true)}
-        className="pointer-events-auto w-6 h-6 rounded-full bg-white/90 border border-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shadow-xs transition cursor-pointer"
+        className="pointer-events-auto w-6 h-6 rounded-full bg-white/95 border border-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shadow-xs transition cursor-pointer"
         aria-label={isHi ? 'सोशल बटन छिपाएं' : 'Hide social buttons'}
         title={isHi ? 'छिपाएं' : 'Hide'}
       >
         <X className="w-3 h-3" aria-hidden="true" />
       </button>
 
+      {/* Prominent 'Join WhatsApp for Updates' Floating CTA Button */}
       <a
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="no-link-color pointer-events-auto flex items-center gap-1.5 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
-        title={isHi ? 'व्हाट्सएप चैनल से जुड़ें' : 'Join WhatsApp Channel'}
-        aria-label="Join WhatsApp Channel"
+        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#15803d] hover:bg-[#166534] !text-white pl-3.5 pr-2 py-1.5 rounded-full shadow-lg border border-white/20 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
+        title={isHi ? 'रियल-टाइम भर्ती अपडेट के लिए व्हाट्सएप चैनल से जुड़ें' : 'Join WhatsApp for Updates'}
+        aria-label="Join WhatsApp for Updates"
       >
-        <span className="hidden sm:inline-block bg-[#15803d] text-white text-[11px] font-bold px-2 py-1 rounded-md shadow-sm">
-          WhatsApp
-        </span>
+        <div className="flex flex-col text-left leading-tight">
+          <span className="text-[11px] sm:text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
+            Join WhatsApp for Updates
+          </span>
+          <span className="text-[9.5px] font-medium text-emerald-100 whitespace-nowrap">
+            {isHi ? 'तुरंत सरकारी भर्ती व रिजल्ट अलर्ट' : 'Real-Time Govt Job Alerts'}
+          </span>
+        </div>
         <div
-          className="w-10 h-10 rounded-full bg-[#15803d] text-white flex items-center justify-center shadow-md hover:bg-[#166534] transition"
+          className="w-8 h-8 rounded-full bg-white text-[#15803d] flex items-center justify-center shadow-xs shrink-0 transition-transform group-hover:rotate-6"
           aria-hidden="true"
         >
-          <MessageCircle className="w-5 h-5 fill-white" />
+          <MessageCircle className="w-4 h-4 fill-[#15803d]" />
         </div>
       </a>
 
+      {/* Prominent 'Join Telegram for Updates' Floating CTA Button */}
       <a
         href={telegramUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="no-link-color pointer-events-auto flex items-center gap-1.5 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
-        title={isHi ? 'टेलीग्राम चैनल से जुड़ें' : 'Join Telegram Channel'}
-        aria-label="Join Telegram Channel"
+        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#0088cc] hover:bg-[#0077b5] !text-white pl-3.5 pr-2 py-1.5 rounded-full shadow-lg border border-white/20 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
+        title={isHi ? 'रियल-टाइम भर्ती अपडेट के लिए टेलीग्राम चैनल से जुड़ें' : 'Join Telegram for Updates'}
+        aria-label="Join Telegram for Updates"
       >
-        <span className="hidden sm:inline-block bg-[#0369a1] text-white text-[11px] font-bold px-2 py-1 rounded-md shadow-sm">
-          Telegram
-        </span>
+        <div className="flex flex-col text-left leading-tight">
+          <span className="text-[11px] sm:text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
+            Join Telegram for Updates
+          </span>
+          <span className="text-[9.5px] font-medium text-sky-100 whitespace-nowrap">
+            {isHi ? 'तुरंत सरकारी भर्ती व रिजल्ट अलर्ट' : 'Real-Time Govt Job Alerts'}
+          </span>
+        </div>
         <div
-          className="w-10 h-10 rounded-full bg-[#0369a1] text-white flex items-center justify-center shadow-md hover:bg-[#075985] transition"
+          className="w-8 h-8 rounded-full bg-white text-[#0088cc] flex items-center justify-center shadow-xs shrink-0 transition-transform group-hover:rotate-6"
           aria-hidden="true"
         >
-          <Send className="w-4 h-4 fill-white -translate-x-0.5 translate-y-0.5" />
+          <Send className="w-4 h-4 fill-[#0088cc] -translate-x-0.5 translate-y-0.5" />
         </div>
       </a>
     </div>
