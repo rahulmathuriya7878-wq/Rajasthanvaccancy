@@ -2973,21 +2973,6 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                     case 'important_links':
                       return !isSectionDeleted('important_links') && (
                         <div key="important_links" className="space-y-2 pt-2">
-                          {/* Middle Ad Section above Important Direct Links */}
-                          <AdSlotWrapper
-                            height={130}
-                            className="my-3"
-                            ariaLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
-                            skeletonLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
-                          >
-                            <AdSection 
-                              slot="3785509362"
-                              client="ca-pub-3176571184961509"
-                              label={isHi ? 'विज्ञापन' : 'Advertisement'}
-                              minHeight={90}
-                              embedded
-                            />
-                          </AdSlotWrapper>
                           <div className="flex items-center justify-between gap-2 pt-2">
                             <DisplayField
                               as="h2"
@@ -3448,22 +3433,18 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                 </div>
               )}
 
-              {/* AdSense at the absolute bottom of the post */}
-              <div className="w-full mt-[20px] pt-[20px] border-t border-slate-200">
-                <AdSlotWrapper
-                  height={290}
-                  className="w-full mb-0"
-                  ariaLabel={isHi ? 'विज्ञापन (Google AdSense)' : 'Google AdSense Advertisement'}
-                  skeletonLabel={isHi ? 'विज्ञापन (Google AdSense)' : 'Google AdSense Advertisement'}
-                >
-                  <AdSection 
-                    slot="3785509362"
-                    client="ca-pub-3176571184961509"
-                    label={isHi ? 'विज्ञापन (Google AdSense)' : 'Google AdSense Advertisement'}
-                    minHeight={250}
-                    embedded
-                  />
-                </AdSlotWrapper>
+              {/* Editorial Verification & Independent Portal Transparency Box */}
+              <div className="mt-6 pt-5 border-t border-slate-200">
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-700 leading-relaxed space-y-1.5">
+                  <p className="font-bold text-slate-900">
+                    {isHi ? 'संपादकीय सत्यापन एवं स्रोत अस्वीकरण (Editorial Notice)' : 'Editorial Verification & Source Disclaimer'}
+                  </p>
+                  <p>
+                    {isHi
+                      ? 'यह विवरण Rajasthan Vacancy Editorial Team द्वारा संबंधित विभाग की आधिकारिक अधिसूचना एवं सार्वजनिक पोर्टल के आधार पर अभ्यर्थियों की सुविधा के लिए तैयार किया गया है। यह कोई आधिकारिक सरकारी वेबसाइट नहीं है — आवेदन या शुल्क भुगतान से पूर्व ऊपर दिए गए Official Website लिंक से मूल नोटिफिकेशन की पुष्टि अवश्य करें। किसी भी त्रुटि सुधार हेतु rahulmathuriya7878@gmail.com पर संपर्क करें।'
+                      : 'Prepared by the Rajasthan Vacancy Editorial Team from official public notices for candidate convenience. We are not a government agency — please verify all terms on the official department website before applying.'}
+                  </p>
+                </div>
               </div>
             </article>
           </main>

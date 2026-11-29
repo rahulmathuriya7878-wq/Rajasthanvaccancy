@@ -19,27 +19,28 @@ export interface AdSectionProps {
   className?: string;
   /** Optional label shown above ad (e.g., 'Advertisement' / 'विज्ञापन') */
   label?: string;
-  /** Minimum height to prevent layout shifts (CLS) */
+  /** Minimum height hint for filled ad */
   minHeight?: string | number;
   /** Enable full width responsive behavior */
   responsive?: boolean;
   /** Optional inline styles for the outer ad container */
   style?: React.CSSProperties;
-  /** Set true when rendered inside AdSlotWrapper so outer border/margin/bg are handled by the fixed-height wrapper */
+  /** Set true when rendered inside AdSlotWrapper */
   embedded?: boolean;
 }
 
 /**
- * Reusable AdSection Component
- * Safely waits for container width > 0 before pushing to adsbygoogle
- * to prevent "TagError: adsbygoogle.push() error: No slot size for availableWidth=0".
+ * Policy-Compliant AdSection Component
+ * - Never triggers ads on /admin routes or legal/policy pages (?policy=...)
+ * - Safely waits for container width > 0 before pushing to adsbygoogle
+ * - Relies on the official AdSense <script> rendered in <head> (layout.tsx)
  */
 export const AdSection: React.FC<AdSectionProps> = ({
   slot = '3785509362',
   client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || 'ca-pub-3176571184961509',
   format = 'auto',
   className = '',
-  label = 'विज्ञापन (Advertisement)',
+  label = 'Advertisement',
   minHeight = '90px',
   responsive = true,
   style,
@@ -51,30 +52,22 @@ export const AdSection: React.FC<AdSectionProps> = ({
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
+
+    // Never serve ads on admin routes or legal/policy views
+    const path = window.location.pathname || '';
+    const params = new URLSearchParams(window.location.search || '');
+    if (path.startsWith('/admin') || params.has('policy')) {
+      return;
+    }
+
     isPushed.current = false;
     let observer: ResizeObserver | null = null;
 
-    // 1. Inject AdSense script into document head only if no adsbygoogle script exists yet
-    const existingScript = document.querySelector(
-      'script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]'
-    );
-
-    if (!existingScript && client && client !== 'ca-pub-0000000000000000') {
-      const scriptTag = document.createElement('script');
-      scriptTag.id = 'google-adsense-script';
-      scriptTag.async = true;
-      scriptTag.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`;
-      scriptTag.crossOrigin = 'anonymous';
-      document.head.appendChild(scriptTag);
-    }
-
-    // 2. Helper to safely push ad only when container has non-zero availableWidth (without forcing synchronous reflow)
     const tryPushAd = (observedWidth?: number): boolean => {
       if (isPushed.current || !adRef.current || !containerRef.current) {
         return false;
       }
 
-      // Skip if AdSense already processed this <ins> element
       const status = adRef.current.getAttribute('data-adsbygoogle-status');
       const adStatus = adRef.current.getAttribute('data-ad-status');
       if (status || adStatus) {
@@ -92,8 +85,7 @@ export const AdSection: React.FC<AdSectionProps> = ({
         window.adsbygoogle.push({});
         isPushed.current = true;
         return true;
-      } catch (err) {
-        // Silence TagError if slot was already initialized or width transiently changed
+      } catch {
         isPushed.current = true;
         return true;
       }
@@ -133,21 +125,18 @@ export const AdSection: React.FC<AdSectionProps> = ({
       ref={containerRef}
       className={
         embedded
-          ? `w-full min-w-[250px] h-full overflow-hidden px-2.5 py-2 text-center flex flex-col justify-center ${className}`
-          : `w-full min-w-[250px] my-4 overflow-hidden rounded-xl border border-slate-200 bg-slate-50/70 p-2.5 sm:p-3 text-center transition-all shadow-2xs ${className}`
+          ? `w-full min-w-[250px] overflow-hidden text-center flex flex-col justify-center ${className}`
+          : `w-full min-w-[250px] my-3 overflow-hidden text-center ${className}`
       }
-      style={{ minHeight: resolvedMinHeight, ...style }}
+      style={style}
     >
       {label && !embedded && (
-        <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-600 text-center mb-1 select-none">
+        <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 text-center mb-1 select-none">
           {label}
         </div>
       )}
 
-      <div
-        className="block w-full overflow-hidden"
-        style={{ minHeight: resolvedMinHeight }}
-      >
+      <div className="block w-full overflow-hidden">
         <ins
           ref={adRef}
           className="adsbygoogle"

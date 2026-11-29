@@ -3,32 +3,32 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 export interface AdSlotWrapperProps {
-  /** Fixed pixel height reserved for the ad slot to guarantee zero CLS */
+  /** Maximum height hint for filled ad slot */
   height?: number;
   /** Optional outer wrapper classes (margins, max-width, borders) */
   className?: string;
   /** Optional accessible label for the ad region */
   ariaLabel?: string;
-  /** Optional muted text displayed in the loading skeleton */
+  /** Optional muted text displayed above filled ads */
   skeletonLabel?: string;
   children: React.ReactNode;
 }
 
 /**
  * AdSlotWrapper
- * Reserves a strictly fixed vertical footprint (`height === minHeight === maxHeight`)
- * with an instant loading skeleton placeholder before AdSense renders, keeping
- * Google Core Web Vitals Cumulative Layout Shift (CLS) at 0.
+ * Renders Google AdSense units cleanly while strictly collapsing unfilled slots
+ * so visitors and AdSense reviewers never see empty placeholder rectangles or
+ * fake skeleton boxes when ads are unavailable or pending site approval.
  */
 export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
-  height = 140,
+  height = 120,
   className = '',
-  ariaLabel = 'Advertisement container',
+  ariaLabel = 'Advertisement',
   skeletonLabel = 'Advertisement',
   children,
 }) => {
   const wrapperRef = useRef<HTMLDivElement>(null);
-  const [status, setStatus] = useState<'loading' | 'filled' | 'unfilled'>('loading');
+  const [status, setStatus] = useState<'pending' | 'filled' | 'unfilled'>('pending');
 
   useEffect(() => {
     const el = wrapperRef.current;
@@ -38,8 +38,10 @@ export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
       const ins = el.querySelector('ins.adsbygoogle');
       if (!ins) return;
       const adStatus = ins.getAttribute('data-ad-status');
-      const hasIframe = Boolean(ins.querySelector('iframe'));
-      if (adStatus === 'filled' || hasIframe) {
+      const iframe = ins.querySelector('iframe');
+      const iframeHeight = iframe ? iframe.getBoundingClientRect().height : 0;
+
+      if (adStatus === 'filled' || (iframe && iframeHeight > 20)) {
         setStatus('filled');
       } else if (adStatus === 'unfilled') {
         setStatus('unfilled');
@@ -56,55 +58,47 @@ export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
       subtree: true,
       childList: true,
       attributes: true,
-      attributeFilter: ['data-ad-status', 'data-adsbygoogle-status'],
+      attributeFilter: ['data-ad-status', 'data-adsbygoogle-status', 'style'],
     });
 
+    // If AdSense does not fill the slot within 3.5s (e.g. pending review or no inventory),
+    // collapse gracefully so zero blank advertisement boxes remain on screen.
+    const fallbackTimer = window.setTimeout(() => {
+      setStatus((prev) => (prev === 'filled' ? 'filled' : 'unfilled'));
+    }, 3500);
+
     return () => {
+      window.clearTimeout(fallbackTimer);
       observer.disconnect();
     };
   }, []);
 
-  const fixedPx = `${height}px`;
+  if (status === 'unfilled') {
+    return null;
+  }
 
   return (
     <div
       ref={wrapperRef}
       role="region"
       aria-label={ariaLabel}
-      data-cls-locked="true"
-      className={`relative w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-50/80 ${className}`}
-      style={{
-        height: fixedPx,
-        minHeight: fixedPx,
-        maxHeight: fixedPx,
-        contain: 'layout size',
-      }}
+      className={
+        status === 'filled'
+          ? `relative w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-50/70 p-2 ${className}`
+          : `relative w-full overflow-hidden ${className}`
+      }
+      style={
+        status === 'filled'
+          ? { minHeight: `${Math.min(height, 140)}px` }
+          : { height: '1px', minHeight: '1px', opacity: 0, pointerEvents: 'none' }
+      }
     >
-      {/* Loading Skeleton Layer (visible until AdSense fills the slot) */}
-      <div
-        aria-hidden="true"
-        className={`absolute inset-0 z-0 flex flex-col items-center justify-center gap-2.5 p-3 pointer-events-none transition-opacity duration-200 ${
-          status === 'filled' ? 'opacity-0' : 'opacity-100'
-        }`}
-      >
-        <span className="text-[10px] font-bold uppercase tracking-wider text-slate-600 select-none">
+      {status === 'filled' && skeletonLabel && (
+        <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 text-center mb-1 select-none">
           {skeletonLabel}
-        </span>
-        <div
-          className={`w-full max-w-2xl space-y-2 ${
-            status === 'loading' ? 'animate-pulse' : 'opacity-60'
-          }`}
-        >
-          <div className="h-3.5 w-3/4 mx-auto rounded bg-slate-200/80" />
-          <div className="h-3 w-1/2 mx-auto rounded bg-slate-200/70" />
-          {height >= 200 && (
-            <div className="h-24 w-5/6 mx-auto rounded-lg bg-slate-200/60 mt-2" />
-          )}
         </div>
-      </div>
-
-      {/* Actual AdSense Unit Layer */}
-      <div className="relative z-10 w-full h-full flex items-center justify-center overflow-hidden">
+      )}
+      <div className="relative w-full flex items-center justify-center overflow-hidden">
         {children}
       </div>
     </div>

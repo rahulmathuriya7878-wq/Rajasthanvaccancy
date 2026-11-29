@@ -232,26 +232,6 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 items-stretch min-w-0">
         {row2Sections.map(renderSectionBox)}
       </div>
-
-      {/* Bottom Responsive Ad Unit */}
-      {showAds && (
-        <div className="w-full my-3 flex justify-center">
-          <AdSlotWrapper
-            height={130}
-            className="max-w-5xl"
-            ariaLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
-            skeletonLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
-          >
-            <AdSection 
-              slot="3785509362" 
-              client="ca-pub-3176571184961509" 
-              label={isHi ? 'विज्ञापन' : 'Advertisement'} 
-              minHeight={90}
-              embedded
-            />
-          </AdSlotWrapper>
-        </div>
-      )}
     </div>
   );
 };

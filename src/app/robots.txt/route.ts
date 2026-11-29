@@ -4,25 +4,34 @@ import { DEFAULT_PRODUCTION_ORIGIN } from '@/utils/seoCanonical';
 export async function GET() {
   const body = `User-agent: *
 Allow: /
-Crawl-delay: 0
+Disallow: /admin
+Disallow: /api/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Googlebot-Mobile
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 User-agent: Mediapartners-Google
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 User-agent: Google-adstxt
 Allow: /ads.txt
 
 User-agent: Bingbot
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/sitemap.xml
 `;

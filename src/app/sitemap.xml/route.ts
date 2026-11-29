@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
 import { INITIAL_VACANCIES } from '@/data/mockVacancies';
 import { filterActivePostsWithinDays, toIso8601DateString } from '@/utils/dateUtils';
-import { DEFAULT_PRODUCTION_ORIGIN, normalizeBreadcrumbCategoryKey } from '@/utils/seoCanonical';
+import { filterVacanciesByCategory } from '@/utils/categoryFilter';
+import { DEFAULT_PRODUCTION_ORIGIN } from '@/utils/seoCanonical';
 import type { VacancyItem } from '@/types';
 
 const INDEXABLE_CATEGORIES = [
@@ -16,15 +17,7 @@ const INDEXABLE_CATEGORIES = [
 ] as const;
 
 function hasCategoryItems(vacancies: VacancyItem[], cat: string): boolean {
-  const normCat = normalizeBreadcrumbCategoryKey(cat);
-  return vacancies.some((v) => {
-    if (normCat === 'latest_job') return v.category === 'latest_job' || v.category === 'ugc_net';
-    if (normCat === 'admit_card') return v.category === 'admit_card' || v.status === 'admit_card_out';
-    if (normCat === 'result') return v.category === 'result' || v.status === 'result_declared';
-    if (normCat === 'answer_key') return v.category === 'answer_key' || v.status === 'answer_key_out';
-    if (normCat === 'scheme') return v.category === 'scheme' || v.organization === 'Sarkari Yojana';
-    return v.category === normCat;
-  });
+  return filterVacanciesByCategory(vacancies, cat).length > 0;
 }
 
 export async function GET() {

@@ -1,32 +1,24 @@
 'use client';
 
 import React, { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
+import { FileSearch, Home, ShieldCheck } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { getPortalSectionTitle, usePortal, type PolicyViewType } from '../context/PortalContext';
 import { INITIAL_VACANCIES } from '../data/mockVacancies';
 import { filterVacanciesByCategory, normalizePortalCategory } from '../utils/categoryFilter';
 import { FastUpdatesGrid } from './FastUpdatesGrid';
+import { HomeEditorialGuide } from './HomeEditorialGuide';
+import { PrivacyPolicy } from './PrivacyPolicy';
+import { TermsAndConditions } from './TermsAndConditions';
+import { ContactUs } from './ContactUs';
+import { AboutUs } from './AboutUs';
+import { Disclaimer } from './Disclaimer';
 
 const FullPagePostView = lazy(() =>
   import('./FullPagePostView').then((m) => ({ default: m.FullPagePostView }))
 );
 const CategoryArchiveView = lazy(() =>
   import('./CategoryArchiveView').then((m) => ({ default: m.CategoryArchiveView }))
-);
-const PrivacyPolicy = lazy(() =>
-  import('./PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy }))
-);
-const TermsAndConditions = lazy(() =>
-  import('./TermsAndConditions').then((m) => ({ default: m.TermsAndConditions }))
-);
-const ContactUs = lazy(() =>
-  import('./ContactUs').then((m) => ({ default: m.ContactUs }))
-);
-const AboutUs = lazy(() =>
-  import('./AboutUs').then((m) => ({ default: m.AboutUs }))
-);
-const Disclaimer = lazy(() =>
-  import('./Disclaimer').then((m) => ({ default: m.Disclaimer }))
 );
 const SitemapPage = lazy(() =>
   import('./SitemapPage').then((m) => ({ default: m.SitemapPage }))
@@ -64,7 +56,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     selectedCategory,
     selectedVacancy,
     activePolicyView,
-    setIsAdminLoginOpen,
     handleGoHome,
     handleSelectVacancy,
     handleSelectCategory,
@@ -94,7 +85,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     hydrateInitialParams,
   ]);
 
-  // Resolve initial SSR view synchronously before the post-mount effect hydrates context
   const hasHydrated = hydratedKeyRef.current === routeKey;
 
   const initialResolvedPolicy = useMemo<PolicyViewType | null>(() => {
@@ -126,6 +116,13 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     ? selectedCategory
     : (selectedCategory !== 'ALL' ? selectedCategory : initialResolvedCategory);
 
+  const isMissingVacancyRequest = Boolean(
+    initialVacancyId &&
+      !effectiveVacancy &&
+      !effectivePolicy &&
+      effectiveCategory === 'ALL'
+  );
+
   const categoryArchiveVacancies = useMemo(
     () => filterVacanciesByCategory(vacancies, effectiveCategory, searchQuery),
     [vacancies, effectiveCategory, searchQuery]
@@ -134,29 +131,15 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
   return (
     <div className="w-full space-y-6">
       {effectivePolicy === 'privacy' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <PrivacyPolicy
-            lang={lang}
-            onBack={handleGoHome}
-            onOpenAdminLogin={() => setIsAdminLoginOpen(true)}
-          />
-        </Suspense>
+        <PrivacyPolicy lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'terms' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <TermsAndConditions lang={lang} onBack={handleGoHome} />
-        </Suspense>
+        <TermsAndConditions lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'contact' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <ContactUs lang={lang} onBack={handleGoHome} />
-        </Suspense>
+        <ContactUs lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'about' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <AboutUs lang={lang} onBack={handleGoHome} />
-        </Suspense>
+        <AboutUs lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'disclaimer' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <Disclaimer lang={lang} onBack={handleGoHome} />
-        </Suspense>
+        <Disclaimer lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'sitemap' ? (
         <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
           <SitemapPage
@@ -185,6 +168,35 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
             }}
           />
         </Suspense>
+      ) : isMissingVacancyRequest ? (
+        <div className="max-w-2xl mx-auto my-8 px-5 py-8 bg-white rounded-2xl border border-slate-200 shadow-xs text-center space-y-4">
+          <div className="w-12 h-12 rounded-xl bg-slate-100 text-slate-700 mx-auto flex items-center justify-center">
+            <FileSearch className="w-6 h-6" aria-hidden="true" />
+          </div>
+          <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900">
+            यह पोस्ट अब उपलब्ध नहीं है
+          </h1>
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            मांगी गई भर्ती या सूचना हटा दी गई है या उसकी समय-सीमा समाप्त हो चुकी है। नवीनतम सरकारी नौकरी, एडमिट कार्ड और परिणाम देखने के लिए मुख्य पृष्ठ पर लौटें।
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <button
+              type="button"
+              onClick={handleGoHome}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#15803d] hover:bg-[#166534] text-white text-xs font-bold transition cursor-pointer"
+            >
+              <Home className="w-4 h-4" aria-hidden="true" />
+              <span>मुख्य पृष्ठ पर जाएं</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleSelectCategory('latest_job')}
+              className="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition cursor-pointer"
+            >
+              लेटेस्ट जॉब्स देखें
+            </button>
+          </div>
+        </div>
       ) : effectiveCategory !== 'ALL' ? (
         <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">श्रेणी सूची लोड हो रही है...</div>}>
           <CategoryArchiveView
@@ -204,12 +216,22 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
           />
         </Suspense>
       ) : (
-        <div className="space-y-4">
-          <div className="pt-1 pb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div className="space-y-5">
+          <div className="pt-1 pb-1 space-y-2">
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               Rajasthan Vacancy 2026
             </h1>
+            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-4xl">
+              राजस्थान व केंद्र सरकार की नवीनतम भर्तियों (RPSC, RSSB/RSMSSB, राजस्थान पुलिस, हाई कोर्ट, SSC, रेलवे, बैंकिंग), प्रवेश पत्र (Admit Card), परीक्षा परिणाम (Results) एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।
+            </p>
+            <div className="inline-flex items-start sm:items-center gap-2 text-[11px] sm:text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5">
+              <ShieldCheck className="w-4 h-4 text-[#15803d] shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" />
+              <span>
+                <strong>स्वतंत्र सूचना पोर्टल:</strong> यह कोई आधिकारिक सरकारी वेबसाइट नहीं है। आवेदन से पूर्व प्रत्येक पोस्ट में दिए गए मूल सरकारी पोर्टल लिंक से विवरण अवश्य सत्यापित करें।
+              </span>
+            </div>
           </div>
+
           <FastUpdatesGrid
             vacancies={filteredVacancies}
             lang={lang}
@@ -218,6 +240,8 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
             isAdmin={isAdmin}
             onDeleteVacancy={handleDeleteVacancy}
           />
+
+          <HomeEditorialGuide lang={lang} />
         </div>
       )}
     </div>

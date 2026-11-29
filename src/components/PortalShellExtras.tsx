@@ -4,6 +4,7 @@ import React, { lazy, Suspense } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import { usePortal } from '../context/PortalContext';
 import { OfflineIndicator } from './OfflineIndicator';
+import { CookieConsentBanner } from './CookieConsentBanner';
 
 const AdminLoginModal = lazy(() =>
   import('./AdminLoginModal').then((m) => ({ default: m.AdminLoginModal }))
@@ -36,6 +37,7 @@ export const PortalShellExtras: React.FC = () => {
         </Suspense>
       )}
 
+      <CookieConsentBanner />
       <OfflineIndicator lang={lang} />
     </>
   );

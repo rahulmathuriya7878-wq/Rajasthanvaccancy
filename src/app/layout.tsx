@@ -127,6 +127,11 @@ export default function RootLayout({
         />
         <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
         <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3176571184961509"
+          crossOrigin="anonymous"
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(BASE_GRAPH_JSON_LD) }}
         />
@@ -148,12 +153,6 @@ export default function RootLayout({
               gtag('js', new Date());
             `,
           }}
-        />
-        <Script
-          async
-          strategy="afterInteractive"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3176571184961509"
-          crossOrigin="anonymous"
         />
         <ErrorBoundary>
           <AuthProvider>

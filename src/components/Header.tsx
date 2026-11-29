@@ -1,7 +1,8 @@
 'use client';
 
 import React from 'react';
-import { 
+import Link from 'next/link';
+import {
   ShieldCheck,
   X,
   Menu,
@@ -11,6 +12,7 @@ import {
   Megaphone,
   Landmark,
   MessageCircle,
+  Image as ImageIcon,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useOptionalPortal } from '../context/PortalContext';
@@ -143,7 +145,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </a>
                     ))}
                   </div>
-                  <div className="inline-flex items-center gap-6">
+                  <div className="inline-flex items-center gap-6" aria-hidden="true">
                     {tickerItems.map((item) => (
                       <a
                         key={`${item.id}-dup`}
@@ -292,6 +294,17 @@ export const Header: React.FC<HeaderProps> = ({
                 );
               })}
 
+              <Link
+                href="/photo-signature-resize-tool"
+                onClick={() => setMobileMenuOpen(false)}
+                className="no-link-color text-left px-3 py-2 rounded-lg transition flex items-center justify-between cursor-pointer hover:bg-slate-100 text-slate-800 font-semibold"
+              >
+                <div className="flex items-center gap-2.5">
+                  <ImageIcon className="w-4 h-4 text-[#15803d]" aria-hidden="true" />
+                  <span className="headlight">{isHi ? 'फोटो व सिग्नेचर टूल (Photo Resize Tool)' : 'Photo & Signature Resize Tool'}</span>
+                </div>
+              </Link>
+
               {/* Official WhatsApp Channel Link in Mobile Menu */}
               <a
                 href="https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j"
@@ -336,6 +349,7 @@ export const Header: React.FC<HeaderProps> = ({
                   key={sec.key}
                   href={`/?category=${encodeURIComponent(sec.key)}`}
                   onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                     e.preventDefault();
                     handleSectionClick(sec);
                   }}
@@ -352,6 +366,17 @@ export const Header: React.FC<HeaderProps> = ({
                 </a>
               );
             })}
+            <Link
+              href="/photo-signature-resize-tool"
+              className="no-link-color px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 cursor-pointer text-slate-700 hover:text-slate-900 hover:bg-slate-100 active:scale-95"
+              style={{
+                fontFamily: "'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+              }}
+              title={isHi ? 'फोटो और सिग्नेचर रीसाइज़ टूल' : 'Photo & Signature Resize Tool'}
+            >
+              <ImageIcon className="w-3.5 h-3.5 text-[#15803d]" aria-hidden="true" />
+              <span className="headlight whitespace-nowrap">Photo Resize Tool</span>
+            </Link>
           </div>
         </div>
       </nav>
