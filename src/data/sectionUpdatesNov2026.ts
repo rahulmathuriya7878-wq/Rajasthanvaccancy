@@ -1,5 +1,176 @@
 import { VacancyItem } from '../types';
 
+export const RPSC_RAS_PRELIMS_ADMIT_CARD_2026: VacancyItem = {
+  id: 'rpsc-ras-prelims-admit-card-2026',
+  title: 'RPSC RAS प्री भर्ती परीक्षा 2026 : Exam City (District Location) जारी',
+  titleHi: 'RPSC RAS प्री भर्ती परीक्षा 2026 : Exam City (District Location) जारी',
+  shortTitle: 'RPSC RAS Prelims Exam City & Admit Card 2026',
+  shortTitleHi: 'RPSC RAS प्री Exam City व एडमिट कार्ड 2026',
+  organization: 'RPSC',
+  department: 'Rajasthan Public Service Commission (RPSC), Ajmer',
+  departmentHi: 'राजस्थान लोक सेवा आयोग (RPSC), अजमेर',
+  advtNo: 'RPSC/RAS-RTS/Prelims/2026',
+  category: 'admit_card',
+  tags: [
+    'rpsc ras admit card 2026',
+    'rpsc ras exam city 2026',
+    'ras prelims district location',
+    'recruitment.rajasthan.gov.in',
+    'sso portal admit card'
+  ],
+  isTrending: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 22400,
+  savesCount: 5480,
+  totalPosts: 'RAS / RTS संयुक्त प्रतियोगी परीक्षा 2026',
+  postName: 'Rajasthan State & Subordinate Services (RAS/RTS) Combined Competitive Prelims Exam 2026',
+  postNameHi: 'राजस्थान राज्य एवं अधीनस्थ सेवाएं (RAS/RTS) संयुक्त प्रतियोगी प्रारंभिक परीक्षा 2026',
+  qualification: ['Graduate'],
+  qualificationDetails: 'Graduation degree in any discipline from a recognized university who applied for RPSC RAS 2026.',
+  qualificationDetailsHi: 'राजस्थान लोक सेवा आयोग की RAS/RTS प्रारंभिक परीक्षा 2026 के लिए ऑनलाइन आवेदन करने वाले स्नातक अभ्यर्थी।',
+  briefSummary: 'RPSC RAS Prelims Exam 2026 Exam City (District Location) has been released at https://recruitment.rajasthan.gov.in/. Admit Cards will be released on 03 December 2026 and the exam will be held on 06 December 2026.',
+  briefSummaryHi: 'राजस्थान लोक सेवा आयोग (RPSC), अजमेर द्वारा RPSC RAS प्री भर्ती परीक्षा 2026 के लिए Exam City (District Location / परीक्षा जिला आवंटन) आधिकारिक पोर्टल https://recruitment.rajasthan.gov.in/ एवं SSO पोर्टल पर जारी कर दिया गया है। आयोग के आधिकारिक कार्यक्रम के अनुसार मुख्य एडमिट कार्ड 03 दिसंबर 2026 को जारी किए जाएंगे तथा प्रारंभिक परीक्षा 06 दिसंबर 2026 को आयोजित होगी।',
+  description: 'Check RPSC RAS Prelims Exam City (District Location) 2026 at https://recruitment.rajasthan.gov.in/ and download Admit Card from 03 December 2026 for the 06 December 2026 exam.',
+  descriptionHi: 'RPSC RAS प्री भर्ती परीक्षा 2026 में शामिल होने वाले सभी अभ्यर्थियों के लिए बड़ी अपडेट है — आयोग द्वारा परीक्षा शहर (Exam City / District Location) की जानकारी जारी कर दी गई है। अभ्यर्थी नीचे दिए गए सीधे लिंक https://recruitment.rajasthan.gov.in/ या अपनी SSO ID के माध्यम से लॉगिन करके अपना आवंटित परीक्षा जिला (District Location) चेक कर सकते हैं। एडमिट कार्ड 03 दिसंबर 2026 को जारी किए जाएंगे और परीक्षा 06 दिसंबर 2026 को राज्य के निर्धारित केंद्रों पर आयोजित होगी।',
+  jobLocation: 'Rajasthan (All Allocated Exam Districts)',
+  salary: 'Pay Matrix Level-10 to Level-14 (राज्य एवं अधीनस्थ सेवाएं)',
+  salaryHi: 'पे मैट्रिक्स लेवल-10 से लेवल-14 (RAS एवं RTS राजपत्रित/अधीनस्थ सेवाएं)',
+  ageLimit: { min: 21, max: 40, asOnDate: '2026-01-01' },
+  applicationFee: [
+    { category: 'Exam City / Admit Card Check', amount: 'निःशुल्क (Online via Application No. / SSO ID)' }
+  ],
+  importantDates: {
+    notificationDate: '2026-11-28',
+    applyStartDate: '2026-09-19',
+    applyLastDate: '2026-10-18',
+    feeLastDate: '2026-10-18',
+    admitCardDate: '03 दिसंबर 2026',
+    examDate: '06 दिसंबर 2026'
+  },
+  latestNews: [
+    {
+      id: 'rpsc-ras-exam-city-28-nov',
+      date: '2026-11-28',
+      badge: 'EXAM CITY OUT',
+      headline: 'RPSC RAS प्री भर्ती परीक्षा 2026 : Exam City (District Location) जारी',
+      details: 'अभ्यर्थी https://recruitment.rajasthan.gov.in/ पोर्टल पर जाकर अपना परीक्षा जिला (District Location) चेक कर सकते हैं। एडमिट कार्ड 03 दिसंबर को जारी किए जाएंगे, परीक्षा 06 दिसंबर को आयोजित होगी।',
+      linkUrl: 'https://recruitment.rajasthan.gov.in/',
+      linkText: 'Check Exam City',
+      isHighlighted: true
+    }
+  ],
+  selectionProcess: [
+    'Preliminary Examination (06 December 2026 - Objective Screening Test)',
+    'Main Examination (Written Descriptive - 800 Marks)',
+    'Personality & Viva-Voce Test (Interview - 100 Marks)',
+    'Document Verification & Medical Examination'
+  ],
+  selectionProcessHi: [
+    'प्रारंभिक परीक्षा (Prelims — 06 दिसंबर 2026, वस्तुनिष्ठ प्रकार - 200 अंक)',
+    'मुख्य परीक्षा (Mains — वर्णनात्मक लिखित परीक्षा - 800 अंक)',
+    'साक्षात्कार एवं व्यक्तित्व परीक्षण (Interview - 100 अंक)',
+    'दस्तावेज सत्यापन एवं अंतिम मेरिट सूची'
+  ],
+  examPattern: {
+    examMode: 'Offline OMR Based Objective Exam',
+    examModeHi: 'ऑफलाइन (OMR शीट आधारित वस्तुनिष्ठ प्रारंभिक परीक्षा)',
+    totalMarks: 200,
+    duration: '3 Hours (180 Minutes)',
+    durationHi: '3 घंटे (180 मिनट)',
+    negativeMarking: '1/3rd Mark Deducted for Each Wrong Answer',
+    negativeMarkingHi: 'प्रत्येक गलत उत्तर या अवांछित प्रश्न छोड़ने पर 1/3 अंक की कटौती (5वां विकल्प E अनिवार्य)',
+    subjects: [
+      {
+        subject: 'General Knowledge & General Science (Rajasthan History, Art, Culture, Geography, Polity, Economy, Science & Current Affairs)',
+        subjectHi: 'सामान्य ज्ञान एवं सामान्य विज्ञान (राजस्थान व भारत का इतिहास, कला-संस्कृति, भूगोल, राजव्यवस्था, अर्थव्यवस्था, विज्ञान एवं समसामयिकी)',
+        questions: 150,
+        marks: 200
+      }
+    ],
+    notesHi: [
+      'प्रारंभिक परीक्षा में वस्तुनिष्ठ प्रकार का एक प्रश्न-पत्र होगा जो कुल 200 अंकों (150 प्रश्न) का होगा।',
+      'प्रत्येक प्रश्न में 5 विकल्प (A, B, C, D, E) होंगे; यदि आप किसी प्रश्न का उत्तर नहीं देना चाहते तो 5वां गोला (E) भरना अनिवार्य है।',
+      'परीक्षा प्रारंभ होने के निर्धारित समय से 1 घंटे (60 मिनट) पूर्व परीक्षा केंद्र में प्रवेश बंद कर दिया जाएगा।'
+    ]
+  },
+  requiredDocumentsHi: [
+    'RPSC RAS प्री ई-एडमिट कार्ड (03 दिसंबर 2026 से डाउनलोड किया गया स्पष्ट प्रिंटआउट)',
+    'मूल फोटो पहचान पत्र (Original Aadhaar Card — रंगीन व जन्मतिथि सहित / वोटर आईडी / पासपोर्ट / ड्राइविंग लाइसेंस)',
+    'नवीनतम पासपोर्ट साइज रंगीन फोटो (2.5 सेमी × 2.5 सेमी — उपस्थिति पत्रक पर चिपकाने हेतु)',
+    'पारदर्शी नीला बॉल पॉइंट पेन (Transparent Blue Ball Point Pen)'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले आधिकारिक रिक्रूटमेंट पोर्टल https://recruitment.rajasthan.gov.in/ अथवा sso.rajasthan.gov.in पर जाएं।',
+    'चरण 2: होमपेज पर "Know Your Centre District Location (RAS Prelims 2026)" या "Get Admit Card" लिंक पर क्लिक करें।',
+    'चरण 3: अपना Application Number (आवेदन क्रमांक), Date of Birth (जन्मतिथि) और स्क्रीन पर दिख रहा Captcha Code दर्ज करके Submit करें।',
+    'चरण 4: स्क्रीन पर आपका आवंटित परीक्षा शहर / जिला (Exam City / District Location) दिखाई देगा।',
+    'चरण 5: दिनांक 03 दिसंबर 2026 को इसी लिंक से अपना मुख्य ई-एडमिट कार्ड (परीक्षा केंद्र के पूरे पते सहित) डाउनलोड कर प्रिंट निकाल लें।'
+  ],
+  directLinks: [
+    {
+      label: 'Check Exam City (District Location) Link',
+      actionText: 'Check Exam City',
+      url: 'https://recruitment.rajasthan.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'Download Admit Card (03 दिसंबर 2026 से सक्रिय)',
+      actionText: 'Admit Card Link',
+      url: 'https://recruitment.rajasthan.gov.in/'
+    },
+    {
+      label: 'Check via Rajasthan SSO Portal (SSO ID Login)',
+      actionText: 'SSO Portal',
+      url: 'https://sso.rajasthan.gov.in/'
+    },
+    {
+      label: 'RPSC Official Website (आधिकारिक वेबसाइट)',
+      actionText: 'Visit RPSC',
+      url: 'https://rpsc.rajasthan.gov.in/'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/rajsthan_vacancy'
+    }
+  ],
+  officialLinks: {
+    admitCardUrl: 'https://recruitment.rajasthan.gov.in/',
+    applyOnlineUrl: 'https://recruitment.rajasthan.gov.in/',
+    notificationPdfUrl: 'https://rpsc.rajasthan.gov.in/',
+    officialWebsiteUrl: 'https://recruitment.rajasthan.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'Where can I check RPSC RAS Prelims 2026 Exam City (District Location)?',
+      qHi: 'RPSC RAS प्री भर्ती परीक्षा 2026 की Exam City (District Location) कहाँ से चेक करें?',
+      a: 'Candidates can check their allotted Exam City (District Location) directly at https://recruitment.rajasthan.gov.in/ or via sso.rajasthan.gov.in.',
+      aHi: 'अभ्यर्थी आधिकारिक पोर्टल https://recruitment.rajasthan.gov.in/ या अपनी SSO ID (sso.rajasthan.gov.in) पर लॉगिन करके अपनी Exam City (District Location) चेक कर सकते हैं।'
+    },
+    {
+      q: 'When will RPSC RAS Prelims Admit Card 2026 be released?',
+      qHi: 'RPSC RAS प्री परीक्षा 2026 के एडमिट कार्ड कब जारी किए जाएंगे?',
+      a: 'RPSC RAS Prelims Admit Card 2026 will be released on 03 December 2026.',
+      aHi: 'RPSC RAS प्री परीक्षा 2026 के मुख्य एडमिट कार्ड 03 दिसंबर 2026 को जारी किए जाएंगे।'
+    },
+    {
+      q: 'What is the RPSC RAS Prelims 2026 Exam Date?',
+      qHi: 'RPSC RAS प्री परीक्षा 2026 कब आयोजित होगी?',
+      a: 'The RPSC RAS Prelims 2026 examination will be held on 06 December 2026.',
+      aHi: 'RPSC RAS प्रारंभिक परीक्षा 06 दिसंबर 2026 को आयोजित होगी।'
+    }
+  ],
+  status: 'admit_card_out',
+  createdAt: '2026-11-28',
+  updatedAt: '2026-11-28'
+};
+
 export const RAJASTHAN_CET_ADMIT_CARD_NOV_2026: VacancyItem = {
   id: 'rajasthan-cet-admit-card-2026',
   title: 'Rajasthan CET Admit Card 2026: राजस्थान सीईटी एडमिट कार्ड जारी',
@@ -649,10 +820,10 @@ export const IBPS_PO_MAINS_RESULT_2026: VacancyItem = {
 
 export const RPSC_RAS_PRELIMS_EXAM_DATE_2026: VacancyItem = {
   id: 'rpsc-ras-prelims-exam-date-2026',
-  title: 'RPSC RAS Prelims Exam Date 2026 Announced: 06 दिसंबर 2026 को होगी आरएएस प्रारंभिक परीक्षा',
-  titleHi: 'RPSC RAS प्रीलिम्स परीक्षा तिथि 2026 घोषित: 06 दिसंबर 2026 को होगी प्रारंभिक परीक्षा, पूरा शेड्यूल देखें',
-  shortTitle: 'RPSC RAS Prelims Exam Date 2026',
-  shortTitleHi: 'RPSC RAS परीक्षा तिथि 2026',
+  title: 'RPSC RAS Prelims Exam City & District Location 2026 Out: आरएएस प्री परीक्षा सिटी और जिला लोकेशन जारी',
+  titleHi: 'RPSC RAS प्री भर्ती परीक्षा 2026 : Exam City (District Location) जारी, एडमिट कार्ड 03 दिसंबर को',
+  shortTitle: 'RPSC RAS Exam City 2026 (06 Dec)',
+  shortTitleHi: 'RPSC RAS एग्जाम सिटी 2026 जारी',
   organization: 'RPSC',
   department: 'Rajasthan Public Service Commission (RPSC), Ajmer',
   departmentHi: 'राजस्थान लोक सेवा आयोग (RPSC), अजमेर',
@@ -670,10 +841,10 @@ export const RPSC_RAS_PRELIMS_EXAM_DATE_2026: VacancyItem = {
   qualification: ['Graduate'],
   qualificationDetails: 'Graduation degree in any stream.',
   qualificationDetailsHi: 'मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री।',
-  briefSummary: 'RPSC has officially announced the RAS Prelims 2026 exam date as 06 December 2026.',
-  briefSummaryHi: 'राजस्थान लोक सेवा आयोग (RPSC) ने आरएएस प्रारंभिक परीक्षा 2026 की तिथि घोषित कर दी है। परीक्षा 06 दिसंबर 2026 को राज्यभर के परीक्षा केंद्रों पर आयोजित की जाएगी। साथ ही स्कूल व्याख्याता (Special Education) परीक्षा 08 दिसंबर एवं APO मेंस परीक्षा 27 दिसंबर 2026 को निर्धारित है।',
-  description: 'Complete RPSC RAS Prelims Exam Date 2026 notice, admit card release date, and exam pattern.',
-  descriptionHi: 'आरएएस प्रारंभिक परीक्षा के एडमिट कार्ड परीक्षा से 3-4 दिन पूर्व SSO पोर्टल और आयोग की वेबसाइट पर जारी होंगे।',
+  briefSummary: 'RPSC has released the Exam City (District Location) for RAS Prelims Exam 2026 scheduled on 06 December 2026. Admit cards will be released on 03 December 2026.',
+  briefSummaryHi: 'राजस्थान लोक सेवा आयोग (RPSC) द्वारा आरएएस (RAS/RTS) प्रारंभिक परीक्षा 2026 के लिए परीक्षा शहर (Exam City / District Location) जारी कर दिए गए हैं। अभ्यर्थी अपनी SSO ID (sso.rajasthan.gov.in) पर लॉगिन करके परीक्षा जिले की जानकारी देख सकते हैं। आयोग के निर्देशानुसार मुख्य प्रवेश पत्र (Admit Card) 03 दिसंबर 2026 को जारी किए जाएंगे, तथा परीक्षा 06 दिसंबर 2026 को आयोजित होगी।',
+  description: 'Download RPSC RAS Prelims Exam City Intimation slip and check district location via sso.rajasthan.gov.in and recruitment.rajasthan.gov.in.',
+  descriptionHi: 'आरएएस प्री परीक्षा 06 दिसंबर 2026 को आयोजित होगी। परीक्षा केंद्र व जिला लोकेशन की जांच अभ्यर्थी SSO पोर्टल या recruitment.rajasthan.gov.in पर जाकर कर सकते हैं। एडमिट कार्ड 03 दिसंबर को डाउनलोड के लिए उपलब्ध होंगे।',
   jobLocation: 'Rajasthan',
   salary: 'Pay Level-10 to Level-14',
   salaryHi: 'राज्य सेवा वेतनमान लेवल-10 से लेवल-14',
@@ -684,13 +855,15 @@ export const RPSC_RAS_PRELIMS_EXAM_DATE_2026: VacancyItem = {
     applyStartDate: '2026-11-13',
     applyLastDate: '2026-12-06',
     feeLastDate: '2026-12-06',
-    admitCardDate: 'दिसंबर 2026 (परीक्षा से 4 दिन पूर्व)',
-    examDate: '2026-12-06'
+    admitCardDate: '2026-12-03 (जारी होंगे)',
+    examDate: '06 दिसंबर 2026 (Exam Date)'
   },
   selectionProcess: ['RAS Prelims Exam (06 Dec 2026)', 'RAS Mains Exam', 'Interview'],
   selectionProcessHi: ['प्रारंभिक परीक्षा (06 दिसंबर 2026)', 'मुख्य परीक्षा', 'साक्षात्कार'],
   directLinks: [
-    { label: 'Download RPSC Exam Date Notice PDF', actionText: 'View Notice', url: 'https://rpsc.rajasthan.gov.in/', isPdf: true, isPrimary: true },
+    { label: 'Check Exam City / District Location (SSO Portal)', actionText: 'SSO Portal', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
+    { label: 'RPSC Recruitment Portal (Official Link)', actionText: 'Recruitment Portal', url: 'https://recruitment.rajasthan.gov.in/' },
+    { label: 'RPSC Official Website', actionText: 'Visit RPSC', url: 'https://rpsc.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
     { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/rajsthan_vacancy' }
   ],
@@ -1443,6 +1616,7 @@ export const RAJASTHAN_PALANHAR_YOJANA_2026: VacancyItem = {
 };
 
 export const ALL_SECTION_UPDATES_NOV_2026: VacancyItem[] = [
+  RPSC_RAS_PRELIMS_ADMIT_CARD_2026,
   RAJASTHAN_PALANHAR_YOJANA_2026,
   RAJASTHAN_CET_ADMIT_CARD_NOV_2026,
   GOPAL_CREDIT_CARD_YOJANA_2026,

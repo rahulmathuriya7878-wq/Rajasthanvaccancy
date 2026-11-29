@@ -22,7 +22,7 @@ import type { VacancyItem, CategoryType, LanguageMode } from '../types';
 
 export type PolicyViewType = 'privacy' | 'terms' | 'contact' | 'about' | 'disclaimer' | 'sitemap';
 
-const STORAGE_KEY_VACANCIES = 'raj_vacancies_v33';
+const STORAGE_KEY_VACANCIES = 'raj_vacancies_v34';
 
 export function getPortalSectionTitle(cat: string, lang: LanguageMode = 'hi'): string {
   const isHi = lang === 'hi';

@@ -58,6 +58,7 @@ const ACTIVE_VACANCY_SLUGS: readonly string[] = [
   'rajasthan-high-court-system-assistant-clerk-2026',
   'ssc-gd-constable-recruitment-2026',
   'rajasthan-palanhar-yojana-2026',
+  'rpsc-ras-prelims-admit-card-2026',
   'rajasthan-cet-admit-card-2026',
   'gopal-credit-card-yojana-2026',
   'rrb-group-d-result-2026',
