@@ -140,15 +140,12 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
             <div className="space-y-4">
               {strictCategoryVacancies.map((item) => {
                 const title = isHi ? (item.titleHi || item.title) : item.title;
-                const excerpt = isHi
-                  ? (item.briefSummaryHi || item.briefSummary || '')
-                  : (item.briefSummary || item.briefSummaryHi || '');
                 const date = formatDisplayDate(item.updatedAt || item.importantDates?.notificationDate || item.createdAt);
 
                 return (
                   <article
                     key={item.id}
-                    className="inside-article job-archive-card bg-white p-4 sm:p-5 border border-slate-200 shadow-xs rounded-md hover:border-slate-300 transition-all min-w-0 max-w-full overflow-hidden"
+                    className="inside-article job-archive-card bg-white p-3.5 sm:p-5 border border-slate-200 shadow-xs rounded-md hover:border-slate-300 transition-all min-w-0 max-w-full overflow-hidden"
                   >
                     <header className="entry-header">
                       {isAdmin && (
@@ -187,7 +184,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                         </a>
                       </h2>
 
-                      <div className="entry-meta text-xs text-[#575760] flex items-center gap-2 flex-wrap mb-2">
+                      <div className="entry-meta text-xs text-[#575760] flex items-center gap-2 flex-wrap">
                         <span className="posted-on">
                           <time className="entry-date published">{date}</time>
                         </span>
@@ -209,22 +206,8 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                             </span>
                           </>
                         )}
-                        {item.totalPosts && (
-                          <>
-                            <span className="text-slate-300">•</span>
-                            <span className="bg-emerald-50 text-emerald-800 px-2 py-0.5 rounded font-semibold text-[11px]">
-                              {typeof item.totalPosts === 'number' ? `${item.totalPosts} पद` : item.totalPosts}
-                            </span>
-                          </>
-                        )}
                       </div>
                     </header>
-
-                    {excerpt && (
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">
-                        {excerpt}
-                      </p>
-                    )}
                   </article>
                 );
               })}

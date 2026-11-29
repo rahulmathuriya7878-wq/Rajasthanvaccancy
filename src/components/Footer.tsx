@@ -79,8 +79,8 @@ export const Footer: React.FC<FooterProps> = ({
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
               {isHi
-                ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) एक स्वतंत्र शैक्षणिक एवं करियर सूचना पोर्टल है, जहां राजस्थान व केंद्र सरकार की भर्तियों, एडमिट कार्ड, परीक्षा परिणाम व योजनाओं की जानकारी सरल हिंदी में उपलब्ध कराई जाती है।'
-                : 'Rajasthan Vacancy (https://rajasthanvacancy.online) is an independent educational and career information portal providing Rajasthan and Central government recruitment alerts, admit cards, results, and scheme guides.'}
+                ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) — सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।'
+                : 'Rajasthan Vacancy (https://rajasthanvacancy.online) — Verified information on all major latest recruitment exams and public welfare government schemes.'}
             </p>
             <div className="flex items-start gap-2 text-[11px] text-slate-600 bg-white border border-slate-200 rounded-lg p-2.5">
               <ShieldCheck className="w-4 h-4 text-[#15803d] shrink-0 mt-0.5" aria-hidden="true" />

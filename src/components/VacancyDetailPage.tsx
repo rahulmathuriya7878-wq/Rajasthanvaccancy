@@ -2079,7 +2079,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                             <li><strong>परीक्षा तिथि एवं पारी (Exam Date & Shift):</strong> परीक्षा की तारीख, परीक्षा शुरू होने का समय और रिपोर्टिंग टाइम।</li>
                             <li><strong>परीक्षा केंद्र का पता (Exam Centre):</strong> परीक्षा केंद्र का पूरा नाम, सेंटर कोड, जिला व लोकेशन।</li>
                             <li><strong>फोटो और हस्ताक्षर:</strong> एडमिट कार्ड पर आपकी फोटो और सिग्नेचर साफ दिखाई देने चाहिए।</li>
-                            <li><strong>महत्वपूर्ण निर्देश:</strong> एडमिट कार्ड पर छपे ड्रेस कोड व कोविड/सुरक्षा संबंधी दिशा-निर्देश ध्यान से पढ़ें।</li>
+                            <li><strong>महत्वपूर्ण निर्देश:</strong> एडमिट कार्ड पर छपे ड्रेस कोड व सुरक्षा संबंधी दिशा-निर्देश ध्यान से पढ़ें।</li>
                           </ul>
                           {getSectionTable('admit_check_details') && renderCustomTableComponent(getSectionTable('admit_check_details')!)}
                         </div>
