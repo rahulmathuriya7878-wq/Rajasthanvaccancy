@@ -157,42 +157,7 @@ export const HomeEditorialGuide: React.FC<HomeEditorialGuideProps> = ({ lang = '
           </div>
         </div>
 
-        {/* Official Portals Reference Table */}
-        <div className="space-y-2.5 pt-1">
-          <h3 className="text-sm sm:text-base font-bold text-slate-900">
-            प्रमुख आधिकारिक सरकारी भर्ती एवं योजना पोर्टल (Official Source Directory)
-          </h3>
-          <div className="overflow-x-auto border border-slate-200 rounded-lg">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr className="bg-slate-50 border-b border-slate-200 text-slate-900">
-                  <th className="py-2.5 px-3 font-bold">संस्था / पोर्टल</th>
-                  <th className="py-2.5 px-3 font-bold">प्रमुख उपयोग</th>
-                  <th className="py-2.5 px-3 font-bold whitespace-nowrap">आधिकारिक लिंक</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200 text-slate-700">
-                {OFFICIAL_PORTALS.map((portal) => (
-                  <tr key={portal.domain} className="hover:bg-slate-50/70">
-                    <td className="py-2.5 px-3 font-semibold text-slate-900">{portal.board}</td>
-                    <td className="py-2.5 px-3">{portal.use}</td>
-                    <td className="py-2.5 px-3 whitespace-nowrap">
-                      <a
-                        href={portal.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 font-semibold text-[#0066cc] hover:underline"
-                      >
-                        <span>{portal.domain}</span>
-                        <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                      </a>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
+
       </section>
 
       {/* Frequently Asked Questions */}

@@ -222,7 +222,7 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
               Rajasthan Vacancy 2026
             </h1>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-4xl">
-              राजस्थान व केंद्र सरकार की नवीनतम भर्तियों (RPSC, RSSB/RSMSSB, राजस्थान पुलिस, हाई कोर्ट, SSC, रेलवे, बैंकिंग), प्रवेश पत्र (Admit Card), परीक्षा परिणाम (Results) एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।
+              सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।
             </p>
             <div className="inline-flex items-start sm:items-center gap-2 text-[11px] sm:text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5">
               <ShieldCheck className="w-4 h-4 text-[#15803d] shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" />
