@@ -5,7 +5,6 @@ import Link from 'next/link';
 import {
   BookOpen,
   CheckCircle2,
-  ExternalLink,
   FileCheck2,
   HelpCircle,
   Image as ImageIcon,
@@ -16,39 +15,6 @@ import { LanguageMode } from '../types';
 interface HomeEditorialGuideProps {
   lang?: LanguageMode;
 }
-
-const OFFICIAL_PORTALS = [
-  {
-    board: 'Rajasthan SSO Portal (OTR व ऑनलाइन फॉर्म)',
-    domain: 'sso.rajasthan.gov.in',
-    url: 'https://sso.rajasthan.gov.in/',
-    use: 'RPSC एवं RSSB की सभी भर्तियों के लिए One Time Registration (OTR), आवेदन व एडमिट कार्ड डाउनलोड।',
-  },
-  {
-    board: 'RSSB / RSMSSB (राजस्थान कर्मचारी चयन बोर्ड)',
-    domain: 'rssb.rajasthan.gov.in',
-    url: 'https://rssb.rajasthan.gov.in/',
-    use: 'CET, पटवारी, LDC, पशु परिचर, जूनियर अनुदेशक सहित राजस्थान राज्य स्तरीय भर्तियां व रिजल्ट।',
-  },
-  {
-    board: 'RPSC (राजस्थान लोक सेवा आयोग, अजमेर)',
-    domain: 'rpsc.rajasthan.gov.in',
-    url: 'https://rpsc.rajasthan.gov.in/',
-    use: 'RAS, वरिष्ठ अध्यापक, स्कूल व्याख्याता, संरक्षण अधिकारी व राजपत्रित सेवा परीक्षाएं।',
-  },
-  {
-    board: 'SSC (कर्मचारी चयन आयोग, भारत सरकार)',
-    domain: 'ssc.gov.in',
-    url: 'https://ssc.gov.in/',
-    use: 'SSC GD, CGL, CHSL, MTS एवं केंद्रीय मंत्रालयों की ग्रुप B व C भर्तियां।',
-  },
-  {
-    board: 'राजस्थान छात्रवृत्ति एवं जनकल्याण पोर्टल',
-    domain: 'sje.rajasthan.gov.in',
-    url: 'https://sje.rajasthan.gov.in/',
-    use: 'पालनहार योजना, उत्तर मैट्रिक छात्रवृत्ति, कालीबाई एवं देवनारायण स्कूटी योजना आवेदन।',
-  },
-];
 
 const HOME_FAQS = [
   {

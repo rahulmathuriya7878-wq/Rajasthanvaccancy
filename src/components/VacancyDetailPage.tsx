@@ -3000,11 +3000,30 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                                       : `Start ${shortJobName} form (आवेदन प्रारंभ)`}
                                   </td>
                                   <td className="p-2.5 sm:p-3 font-semibold text-slate-800 w-1/2 bg-white">
-                                    {isAdmitCardPost
-                                      ? `${admitCardDateDisplay} (Exam: ${examDateDisplay})`
-                                      : isResultPost
-                                      ? `परिणाम घोषित (${notificationDateDisplay})`
-                                      : applyStartDateDisplay}
+                                    {isYojana ? (
+                                      <a
+                                        href={
+                                          editablePost?.officialLinks?.applyOnlineUrl?.trim() ||
+                                          editablePost?.officialLinks?.officialWebsiteUrl?.trim() ||
+                                          'https://rajshaladarpan.nic.in/'
+                                        }
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-blue-600 hover:text-blue-800 underline font-bold inline-flex items-center gap-1"
+                                      >
+                                        <span>
+                                          {editablePost?.id === 'rajasthan-gargi-puraskar-balika-protsahan-yojana-2026'
+                                            ? 'Shala Darpan Portal (Click Here)'
+                                            : 'Apply Online Portal (Click Here)'}
+                                        </span>
+                                      </a>
+                                    ) : isAdmitCardPost ? (
+                                      `${admitCardDateDisplay} (Exam: ${examDateDisplay})`
+                                    ) : isResultPost ? (
+                                      `परिणाम घोषित (${notificationDateDisplay})`
+                                    ) : (
+                                      applyStartDateDisplay
+                                    )}
                                   </td>
                                 </tr>
 
