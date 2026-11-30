@@ -445,7 +445,6 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   useEffect(() => {
     if (!hasMounted || !isHomeRoute) return;
     try {
-      const origin = getCanonicalOrigin();
       const url = new URL(window.location.href);
       const metaDescEl = document.querySelector('meta[name="description"]');
       const currentVacancyId = url.searchParams.get('vacancy');
@@ -514,18 +513,32 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           url.searchParams.set('policy', activePolicyView);
           window.history.replaceState({ policy: activePolicyView }, '', url.toString());
         }
-        applyCanonicalTag(`${origin}/?policy=${activePolicyView}`);
+        const policyTitles: Record<PolicyViewType, string> = {
+          about: 'About Us (हमारे बारे में) - Rajasthan Vacancy 2026',
+          contact: 'Contact Us (संपर्क करें) - Rajasthan Vacancy 2026',
+          privacy: 'Privacy Policy (गोपनीयता नीति) - Rajasthan Vacancy 2026',
+          terms: 'Terms & Conditions (नियम एवं शर्तें) - Rajasthan Vacancy 2026',
+          disclaimer: 'Disclaimer (अस्वीकरण) - Rajasthan Vacancy 2026',
+          sitemap: 'HTML Sitemap Directory - Rajasthan Vacancy 2026',
+        };
+        document.title = policyTitles[activePolicyView] || 'Rajasthan Vacancy 2026';
+        applyCanonicalTag(buildCanonicalUrl({ policy: activePolicyView }));
       } else {
         if (isUnresolvedInitialUrlRef.current) {
           document.title = 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026';
           return;
         }
-        if (currentVacancyId || url.searchParams.has('category') || url.searchParams.has('policy') || url.pathname !== '/') {
-          url.pathname = '/';
-          url.searchParams.delete('vacancy');
-          url.searchParams.delete('category');
-          url.searchParams.delete('policy');
-          window.history.replaceState({ vacancyId: null, category: null }, '', url.toString());
+        // If URL has initial query params that haven't committed state yet, hydrate them instead of stripping them
+        const urlPolicy = url.searchParams.get('policy')?.trim().toLowerCase();
+        const urlCategory = url.searchParams.get('category')?.trim();
+        if (currentVacancyId || urlPolicy || (urlCategory && urlCategory.toUpperCase() !== 'ALL')) {
+          hydrateInitialParams({
+            vacancy: currentVacancyId,
+            category: urlCategory,
+            policy: urlPolicy,
+            search: url.searchParams.get('search'),
+          });
+          return;
         }
         document.title = 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
         applyCanonicalTag(buildCanonicalUrl({}));
@@ -533,7 +546,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     } catch (e) {
       console.error('Error updating URL params and SEO titles', e);
     }
-  }, [selectedVacancy, selectedCategory, activePolicyView, lang, hasMounted, isHomeRoute]);
+  }, [selectedVacancy, selectedCategory, activePolicyView, lang, hasMounted, isHomeRoute, hydrateInitialParams]);
 
   // Browser back/forward button
   useEffect(() => {

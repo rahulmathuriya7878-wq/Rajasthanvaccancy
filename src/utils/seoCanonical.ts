@@ -39,6 +39,7 @@ export function getCanonicalOrigin(): string {
 export interface CanonicalParams {
   vacancyId?: string | null;
   category?: string | null;
+  policy?: string | null;
   pathname?: string | null;
 }
 
@@ -61,15 +62,26 @@ export function buildCanonicalUrl(params: CanonicalParams = {}): string {
     return `${origin}/?category=${encodeURIComponent(cleanCat)}`;
   }
 
-  // 3. Fallback to clean path if specific valid subpath
+  // 3. Policy View
+  if (params.policy) {
+    const cleanPolicy = params.policy.replace(/^\/+|\/+$/g, '').trim().toLowerCase();
+    if (cleanPolicy) {
+      return `${origin}/?policy=${encodeURIComponent(cleanPolicy)}`;
+    }
+  }
+
+  // 4. Fallback to clean path if specific valid subpath
   if (params.pathname) {
     const cleanPath = params.pathname.replace(/^\/+|\/+$/g, '').trim();
+    if (cleanPath === 'photo-signature-resize-tool') {
+      return `${origin}/photo-signature-resize-tool`;
+    }
     if (cleanPath && !cleanPath.includes('.') && cleanPath !== '') {
       return `${origin}/?vacancy=${encodeURIComponent(cleanPath)}`;
     }
   }
 
-  // 4. Default Home Portal URL with trailing slash (Google standard)
+  // 5. Default Home Portal URL with trailing slash (Google standard)
   return `${origin}/`;
 }
 
@@ -154,7 +166,7 @@ export function normalizeBreadcrumbCategoryKey(categoryKey?: string | null): str
  * - Job Post: [Home, Category, Job]
  * - Policy Page: [Home, Policy]
  */
-function buildBreadcrumbSchema(input: BreadcrumbTrailInput = {}) {
+export function buildBreadcrumbSchema(input: BreadcrumbTrailInput = {}) {
   const origin = (input.origin || getCanonicalOrigin()).replace(/\/+$/, '');
   const lang = input.lang || 'hi';
   const homeName = lang === 'hi' ? 'मुख्य पृष्ठ (Home)' : 'Home';

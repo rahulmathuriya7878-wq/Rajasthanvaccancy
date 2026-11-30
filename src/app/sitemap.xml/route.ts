@@ -16,35 +16,59 @@ const INDEXABLE_CATEGORIES = [
   'news',
 ] as const;
 
-function hasCategoryItems(vacancies: VacancyItem[], cat: string): boolean {
-  return filterVacanciesByCategory(vacancies, cat).length > 0;
+const FALLBACK_STABLE_DATE = '2026-11-28';
+
+function escapeXml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function getPostLastMod(v: VacancyItem): string {
+  const rawDate = v.updatedAt || v.createdAt || FALLBACK_STABLE_DATE;
+  return toIso8601DateString(rawDate, FALLBACK_STABLE_DATE).split('T')[0];
+}
+
+function getLatestDateForItems(items: VacancyItem[]): string {
+  let latest = FALLBACK_STABLE_DATE;
+  for (const item of items) {
+    const d = getPostLastMod(item);
+    if (d > latest) {
+      latest = d;
+    }
+  }
+  return latest;
 }
 
 export async function GET() {
   const baseUrl = DEFAULT_PRODUCTION_ORIGIN;
   const activeVacancies = filterActivePostsWithinDays(INITIAL_VACANCIES);
-  const todayIso = new Date().toISOString().split('T')[0];
+  const siteLatestMod = getLatestDateForItems(activeVacancies);
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-  xml += `  <url>\n    <loc>${baseUrl}/</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>1.0</priority>\n  </url>\n`;
+  xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/`)}</loc>\n    <lastmod>${siteLatestMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n`;
 
-  const populatedCategories = INDEXABLE_CATEGORIES.filter((cat) => hasCategoryItems(activeVacancies, cat));
-  populatedCategories.forEach((cat) => {
-    xml += `  <url>\n    <loc>${baseUrl}/?category=${cat}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>0.95</priority>\n  </url>\n`;
+  INDEXABLE_CATEGORIES.forEach((cat) => {
+    const catItems = filterVacanciesByCategory(activeVacancies, cat);
+    if (catItems.length === 0) return;
+    const catLastMod = getLatestDateForItems(catItems);
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?category=${cat}`)}</loc>\n    <lastmod>${catLastMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
   });
 
-  xml += `  <url>\n    <loc>${baseUrl}/photo-signature-resize-tool</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
+  xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/photo-signature-resize-tool`)}</loc>\n    <lastmod>${FALLBACK_STABLE_DATE}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+
+  activeVacancies.forEach((v) => {
+    const validLastmod = getPostLastMod(v);
+    const priority = v.isTrending || v.isHot ? '0.9' : '0.8';
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?vacancy=${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
+  });
 
   const policyPages = ['about', 'contact', 'privacy', 'terms', 'disclaimer'];
   policyPages.forEach((p) => {
-    xml += `  <url>\n    <loc>${baseUrl}/?policy=${p}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>\n`;
-  });
-
-  activeVacancies.forEach((v) => {
-    const rawDate = v.updatedAt || v.createdAt || '';
-    const validLastmod = toIso8601DateString(rawDate, todayIso).split('T')[0];
-    const priority = v.isTrending || v.isHot ? '1.0' : '0.9';
-    xml += `  <url>\n    <loc>${baseUrl}/?vacancy=${v.id}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?policy=${p}`)}</loc>\n    <lastmod>${FALLBACK_STABLE_DATE}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>\n`;
   });
 
   xml += `</urlset>`;
@@ -52,7 +76,7 @@ export async function GET() {
   return new NextResponse(xml, {
     headers: {
       'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600',
+      'Cache-Control': 'public, max-age=3600, s-maxage=3600',
     },
   });
 }

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { lazy, Suspense, useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { FileSearch, Home, ShieldCheck } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { getPortalSectionTitle, usePortal, type PolicyViewType } from '../context/PortalContext';
@@ -13,16 +13,9 @@ import { TermsAndConditions } from './TermsAndConditions';
 import { ContactUs } from './ContactUs';
 import { AboutUs } from './AboutUs';
 import { Disclaimer } from './Disclaimer';
-
-const FullPagePostView = lazy(() =>
-  import('./FullPagePostView').then((m) => ({ default: m.FullPagePostView }))
-);
-const CategoryArchiveView = lazy(() =>
-  import('./CategoryArchiveView').then((m) => ({ default: m.CategoryArchiveView }))
-);
-const SitemapPage = lazy(() =>
-  import('./SitemapPage').then((m) => ({ default: m.SitemapPage }))
-);
+import { FullPagePostView } from './FullPagePostView';
+import { CategoryArchiveView } from './CategoryArchiveView';
+import { SitemapPage } from './SitemapPage';
 
 interface PortalHomeClientProps {
   initialVacancyId?: string | null;
@@ -141,33 +134,29 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
       ) : effectivePolicy === 'disclaimer' ? (
         <Disclaimer lang={lang} onBack={handleGoHome} />
       ) : effectivePolicy === 'sitemap' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">लोड हो रहा है...</div>}>
-          <SitemapPage
-            lang={lang}
-            vacancies={vacancies}
-            onBack={handleGoHome}
-            onSelectVacancy={handleSelectVacancy}
-            onSelectCategory={(cat) => handleSelectCategory(cat)}
-            onSelectPolicy={(policy) => handleSelectPolicy(policy)}
-            isAdmin={isAdmin}
-          />
-        </Suspense>
+        <SitemapPage
+          lang={lang}
+          vacancies={vacancies}
+          onBack={handleGoHome}
+          onSelectVacancy={handleSelectVacancy}
+          onSelectCategory={(cat) => handleSelectCategory(cat)}
+          onSelectPolicy={(policy) => handleSelectPolicy(policy)}
+          isAdmin={isAdmin}
+        />
       ) : effectiveVacancy ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">पोस्ट विवरण लोड हो रहा है...</div>}>
-          <FullPagePostView
-            vacancy={effectiveVacancy}
-            onBack={handleGoHome}
-            lang={lang}
-            allVacancies={vacancies}
-            onSelectOtherVacancy={handleSelectVacancy}
-            isAdmin={isAdmin}
-            onSelectCategory={(cat) => handleSelectCategory(cat)}
-            onSearchKeyword={(keyword) => {
-              handleGoHome();
-              setSearchQuery(keyword.replace(/^#/, ''));
-            }}
-          />
-        </Suspense>
+        <FullPagePostView
+          vacancy={effectiveVacancy}
+          onBack={handleGoHome}
+          lang={lang}
+          allVacancies={vacancies}
+          onSelectOtherVacancy={handleSelectVacancy}
+          isAdmin={isAdmin}
+          onSelectCategory={(cat) => handleSelectCategory(cat)}
+          onSearchKeyword={(keyword) => {
+            handleGoHome();
+            setSearchQuery(keyword.replace(/^#/, ''));
+          }}
+        />
       ) : isMissingVacancyRequest ? (
         <div className="max-w-2xl mx-auto my-8 px-5 py-8 bg-white rounded-2xl border border-slate-200 shadow-xs text-center space-y-4">
           <div className="w-12 h-12 rounded-xl bg-slate-100 text-slate-700 mx-auto flex items-center justify-center">
@@ -198,23 +187,21 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
           </div>
         </div>
       ) : effectiveCategory !== 'ALL' ? (
-        <Suspense fallback={<div className="py-12 text-center text-slate-600 text-sm">श्रेणी सूची लोड हो रही है...</div>}>
-          <CategoryArchiveView
-            categoryKey={effectiveCategory}
-            categoryTitle={getPortalSectionTitle(effectiveCategory, lang)}
-            categoryTitleHi={getPortalSectionTitle(effectiveCategory, lang)}
-            vacancies={categoryArchiveVacancies}
-            allVacancies={vacancies}
-            lang={lang}
-            onSelectVacancy={handleSelectVacancy}
-            onClearCategory={handleGoHome}
-            onSelectCategory={(catKey) => handleSelectCategory(catKey)}
-            searchQuery={searchQuery}
-            setSearchQuery={setSearchQuery}
-            isAdmin={isAdmin}
-            onDeleteVacancy={handleDeleteVacancy}
-          />
-        </Suspense>
+        <CategoryArchiveView
+          categoryKey={effectiveCategory}
+          categoryTitle={getPortalSectionTitle(effectiveCategory, lang)}
+          categoryTitleHi={getPortalSectionTitle(effectiveCategory, lang)}
+          vacancies={categoryArchiveVacancies}
+          allVacancies={vacancies}
+          lang={lang}
+          onSelectVacancy={handleSelectVacancy}
+          onClearCategory={handleGoHome}
+          onSelectCategory={(catKey) => handleSelectCategory(catKey)}
+          searchQuery={searchQuery}
+          setSearchQuery={setSearchQuery}
+          isAdmin={isAdmin}
+          onDeleteVacancy={handleDeleteVacancy}
+        />
       ) : (
         <div className="space-y-5">
           <div className="pt-1 pb-1 space-y-2">

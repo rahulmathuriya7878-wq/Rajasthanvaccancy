@@ -42,7 +42,6 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   alternates: {
-    canonical: `${SITE_URL}/`,
     types: {
       'application/rss+xml': [
         { url: '/rss.xml', title: 'Rajasthan Vacancy 2026 RSS Feed' },
@@ -56,7 +55,6 @@ export const metadata: Metadata = {
     title: 'Rajasthan Vacancy 2026 - Govt Job Notifications, Admit Cards & Sarkari Results',
     description:
       'Rajasthan & Central Govt job alerts 2026: RSMSSB, RPSC, Rajasthan Police, REET, Patwari, Pashu Parichar, Admit Card, Answer Key & Sarkari Results.',
-    url: `${SITE_URL}/`,
     images: [{ url: `${SITE_URL}/og-preview.png` }],
   },
   twitter: {

@@ -1,14 +1,30 @@
 import type { Metadata } from 'next';
 import { PortalHomeClient } from '@/components/PortalHomeClient';
 import { INITIAL_VACANCIES } from '@/data/mockVacancies';
-import { filterActivePostsWithinDays } from '@/utils/dateUtils';
+import { filterVacanciesByCategory } from '@/utils/categoryFilter';
+import { filterActivePostsWithinDays, toIso8601DateString } from '@/utils/dateUtils';
 import { buildFaqPageJsonLd } from '@/utils/faqSchemaBuilder';
 import { getSocialOgImageUrl } from '@/utils/shareUtils';
 import {
+  buildBreadcrumbSchema,
   DEFAULT_PRODUCTION_ORIGIN as CANONICAL_ORIGIN,
   getBreadcrumbCategoryLabel,
   normalizeBreadcrumbCategoryKey,
 } from '@/utils/seoCanonical';
+
+export const dynamic = 'force-dynamic';
+
+const INDEXABLE_ROBOTS: Metadata['robots'] = {
+  index: true,
+  follow: true,
+  googleBot: {
+    index: true,
+    follow: true,
+    'max-snippet': -1,
+    'max-image-preview': 'large',
+    'max-video-preview': -1,
+  },
+};
 
 const CATEGORY_TITLES: Record<string, string> = {
   latest_job: 'लेटेस्ट जॉब्स 2026 - राजस्थान व केंद्र सरकारी नौकरियां',
@@ -73,9 +89,24 @@ export async function generateMetadata({
   const rawCategory = sp.category;
   const rawPolicy = sp.policy;
 
-  const vacancyParam = typeof rawVacancy === 'string' ? rawVacancy.trim() : Array.isArray(rawVacancy) ? String(rawVacancy[0] || '').trim() : '';
-  const categoryParam = typeof rawCategory === 'string' ? rawCategory.trim() : Array.isArray(rawCategory) ? String(rawCategory[0] || '').trim() : '';
-  const policyParam = typeof rawPolicy === 'string' ? rawPolicy.trim().toLowerCase() : Array.isArray(rawPolicy) ? String(rawPolicy[0] || '').trim().toLowerCase() : '';
+  const vacancyParam =
+    typeof rawVacancy === 'string'
+      ? rawVacancy.trim()
+      : Array.isArray(rawVacancy)
+        ? String(rawVacancy[0] || '').trim()
+        : '';
+  const categoryParam =
+    typeof rawCategory === 'string'
+      ? rawCategory.trim()
+      : Array.isArray(rawCategory)
+        ? String(rawCategory[0] || '').trim()
+        : '';
+  const policyParam =
+    typeof rawPolicy === 'string'
+      ? rawPolicy.trim().toLowerCase()
+      : Array.isArray(rawPolicy)
+        ? String(rawPolicy[0] || '').trim().toLowerCase()
+        : '';
 
   if (policyParam && POLICY_META[policyParam]) {
     const pMeta = POLICY_META[policyParam];
@@ -84,11 +115,21 @@ export async function generateMetadata({
       title: pMeta.title,
       description: pMeta.desc,
       alternates: { canonical },
-      robots: pMeta.noindex ? { index: false, follow: true } : { index: true, follow: true },
+      robots: pMeta.noindex ? { index: false, follow: true } : INDEXABLE_ROBOTS,
       openGraph: {
+        siteName: 'Rajasthan Vacancy',
+        locale: 'hi_IN',
+        type: 'website',
         title: pMeta.title,
         description: pMeta.desc,
         url: canonical,
+        images: [{ url: `${CANONICAL_ORIGIN}/og-preview.png` }],
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title: pMeta.title,
+        description: pMeta.desc,
+        images: [`${CANONICAL_ORIGIN}/og-preview.png`],
       },
     };
   }
@@ -115,7 +156,7 @@ export async function generateMetadata({
         title,
         description,
         alternates: { canonical },
-        robots: { index: true, follow: true },
+        robots: INDEXABLE_ROBOTS,
         openGraph: {
           siteName: 'Rajasthan Vacancy',
           locale: 'hi_IN',
@@ -149,11 +190,21 @@ export async function generateMetadata({
       title: catTitle,
       description: catDesc,
       alternates: { canonical },
-      robots: { index: true, follow: true },
+      robots: INDEXABLE_ROBOTS,
       openGraph: {
+        siteName: 'Rajasthan Vacancy',
+        locale: 'hi_IN',
+        type: 'website',
         title: catTitle,
         description: catDesc,
         url: canonical,
+        images: [{ url: `${CANONICAL_ORIGIN}/og-preview.png` }],
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title: catTitle,
+        description: catDesc,
+        images: [`${CANONICAL_ORIGIN}/og-preview.png`],
       },
     };
   }
@@ -161,9 +212,26 @@ export async function generateMetadata({
   return {
     title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
     description:
-      'Rajasthan Vacancy 2026: Latest Rajasthan & Central Govt job alerts, RSMSSB, RPSC, Rajasthan Police, Patwari, REET, Pashu Parichar, Admit Cards, Answer Keys, and Sarkari Results.',
+      'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
     alternates: { canonical: `${CANONICAL_ORIGIN}/` },
-    robots: { index: true, follow: true },
+    robots: INDEXABLE_ROBOTS,
+    openGraph: {
+      siteName: 'Rajasthan Vacancy',
+      locale: 'hi_IN',
+      type: 'website',
+      title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+      description:
+        'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
+      url: `${CANONICAL_ORIGIN}/`,
+      images: [{ url: `${CANONICAL_ORIGIN}/og-preview.png` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+      description:
+        'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
+      images: [`${CANONICAL_ORIGIN}/og-preview.png`],
+    },
   };
 }
 
@@ -183,15 +251,52 @@ export default async function HomePage({
   const rawPolicy = sp.policy;
   const rawSearch = sp.search;
 
-  const vacancyParam = typeof rawVacancy === 'string' ? rawVacancy.trim() : Array.isArray(rawVacancy) ? String(rawVacancy[0] || '').trim() : null;
-  const categoryParam = typeof rawCategory === 'string' ? rawCategory.trim() : Array.isArray(rawCategory) ? String(rawCategory[0] || '').trim() : null;
-  const policyParam = typeof rawPolicy === 'string' ? rawPolicy.trim().toLowerCase() : Array.isArray(rawPolicy) ? String(rawPolicy[0] || '').trim().toLowerCase() : null;
-  const searchQuery = typeof rawSearch === 'string' ? rawSearch.trim() : Array.isArray(rawSearch) ? String(rawSearch[0] || '').trim() : null;
+  const vacancyParam =
+    typeof rawVacancy === 'string'
+      ? rawVacancy.trim()
+      : Array.isArray(rawVacancy)
+        ? String(rawVacancy[0] || '').trim()
+        : null;
+  const categoryParam =
+    typeof rawCategory === 'string'
+      ? rawCategory.trim()
+      : Array.isArray(rawCategory)
+        ? String(rawCategory[0] || '').trim()
+        : null;
+  const policyParam =
+    typeof rawPolicy === 'string'
+      ? rawPolicy.trim().toLowerCase()
+      : Array.isArray(rawPolicy)
+        ? String(rawPolicy[0] || '').trim().toLowerCase()
+        : null;
+  const searchQuery =
+    typeof rawSearch === 'string'
+      ? rawSearch.trim()
+      : Array.isArray(rawSearch)
+        ? String(rawSearch[0] || '').trim()
+        : null;
 
   const activeVacancies = filterActivePostsWithinDays(INITIAL_VACANCIES);
   const matchedVacancy = vacancyParam
     ? activeVacancies.find((v) => v.id.toLowerCase() === vacancyParam.toLowerCase()) || null
     : null;
+
+  const normalizedCat =
+    !matchedVacancy && !policyParam && categoryParam && categoryParam.toUpperCase() !== 'ALL'
+      ? normalizeBreadcrumbCategoryKey(categoryParam)
+      : null;
+
+  const ssrBreadcrumbJson = JSON.stringify(
+    buildBreadcrumbSchema({
+      origin: CANONICAL_ORIGIN,
+      lang: 'hi',
+      vacancyId: matchedVacancy?.id ?? null,
+      vacancyTitle: matchedVacancy ? matchedVacancy.titleHi || matchedVacancy.title : null,
+      categoryKey: matchedVacancy ? matchedVacancy.category : normalizedCat,
+      policyKey: policyParam && POLICY_META[policyParam] ? policyParam : null,
+      policyLabel: policyParam && POLICY_META[policyParam] ? POLICY_META[policyParam].title : null,
+    })
+  ).replace(/</g, '\\u003c');
 
   const ssrFaqJson = !policyParam
     ? buildFaqPageJsonLd({
@@ -203,8 +308,88 @@ export default async function HomePage({
       }).replace(/</g, '\\u003c')
     : '';
 
+  // Build SSR CollectionPage + ItemList schema for Category & Home views or NewsArticle for detail views
+  let ssrPageEntityJson = '';
+  if (matchedVacancy) {
+    const postTitle = matchedVacancy.titleHi || matchedVacancy.title;
+    const postUrl = `${CANONICAL_ORIGIN}/?vacancy=${encodeURIComponent(matchedVacancy.id)}`;
+    const pubDate = toIso8601DateString(matchedVacancy.createdAt || '2026-11-10');
+    const modDate = toIso8601DateString(matchedVacancy.updatedAt || matchedVacancy.createdAt || '2026-11-10');
+    ssrPageEntityJson = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'NewsArticle',
+      '@id': `${postUrl}#article`,
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': postUrl,
+      },
+      headline: postTitle,
+      description: matchedVacancy.briefSummaryHi || matchedVacancy.descriptionHi || postTitle,
+      image: [getSocialOgImageUrl(matchedVacancy)],
+      datePublished: pubDate,
+      dateModified: modDate,
+      inLanguage: 'hi-IN',
+      author: {
+        '@type': 'Organization',
+        name: 'Rajasthan Vacancy Editorial Team',
+        url: `${CANONICAL_ORIGIN}/?policy=about`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Rajasthan Vacancy',
+        url: `${CANONICAL_ORIGIN}/`,
+        logo: {
+          '@type': 'ImageObject',
+          url: `${CANONICAL_ORIGIN}/og-preview.png`,
+        },
+      },
+    }).replace(/</g, '\\u003c');
+  } else if (!policyParam) {
+    const listVacancies = normalizedCat
+      ? filterVacanciesByCategory(activeVacancies, normalizedCat)
+      : activeVacancies;
+    const pageUrl = normalizedCat
+      ? `${CANONICAL_ORIGIN}/?category=${encodeURIComponent(normalizedCat)}`
+      : `${CANONICAL_ORIGIN}/`;
+    const pageTitle = normalizedCat
+      ? `${CATEGORY_TITLES[normalizedCat] || getBreadcrumbCategoryLabel(normalizedCat, 'hi')} - Rajasthan Vacancy`
+      : 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
+    ssrPageEntityJson = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': `${pageUrl}#collection`,
+      url: pageUrl,
+      name: pageTitle,
+      inLanguage: 'hi-IN',
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: listVacancies.length,
+        itemListElement: listVacancies.slice(0, 30).map((item, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: item.titleHi || item.title,
+          url: `${CANONICAL_ORIGIN}/?vacancy=${encodeURIComponent(item.id)}`,
+        })),
+      },
+    }).replace(/</g, '\\u003c');
+  }
+
   return (
     <>
+      {ssrBreadcrumbJson && (
+        <script
+          id="dynamic-breadcrumb-schema-ld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: ssrBreadcrumbJson }}
+        />
+      )}
+      {ssrPageEntityJson && (
+        <script
+          id="ssr-page-entity-schema-ld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: ssrPageEntityJson }}
+        />
+      )}
       {!policyParam && ssrFaqJson && (
         <script
           id="dynamic-faq-schema-ld"
