@@ -40,40 +40,7 @@ export const Footer: React.FC<FooterProps> = ({
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        {/* Crawlable Internal Directory of Active Posts for Search Engines & Users */}
-        <div className="pb-6 border-b border-slate-200">
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="text-slate-900 font-bold text-sm sm:text-base flex items-center gap-2">
-              <Globe className="w-4 h-4 text-emerald-700" aria-hidden="true" />
-              <span>
-                {isHi
-                  ? 'प्रमुख सरकारी भर्ती, एडमिट कार्ड, रिजल्ट एवं योजना डायरेक्टरी (Quick Links)'
-                  : 'Rajasthan Govt Jobs, Admit Cards, Results & Schemes Directory'}
-              </span>
-            </h2>
-          </div>
-          <div className="flex flex-wrap gap-2 text-xs">
-            {directoryVacancies.map((vac) => {
-              const postTitle = isHi ? vac.shortTitleHi || vac.titleHi || vac.title : vac.shortTitle || vac.title;
-              return (
-                <a
-                  key={vac.id}
-                  href={`/?vacancy=${encodeURIComponent(vac.id)}`}
-                  onClick={(e) => {
-                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                    if (onSelectVacancy) {
-                      e.preventDefault();
-                      onSelectVacancy(vac);
-                    }
-                  }}
-                  className="px-2.5 py-1 bg-white hover:bg-emerald-50 hover:text-emerald-800 hover:border-emerald-300 text-slate-700 border border-slate-200 rounded-md transition text-xs font-medium"
-                >
-                  {postTitle}
-                </a>
-              );
-            })}
-          </div>
-        </div>
+
 
         {/* Transparent Publisher Info, Quick Sections & Policy Links */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 pb-6 border-b border-slate-200 text-xs sm:text-sm">
