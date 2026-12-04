@@ -40,7 +40,7 @@ const CATEGORY_TITLES: Record<string, string> = {
 const POLICY_META: Record<string, { title: string; desc: string; noindex?: boolean }> = {
   about: {
     title: 'About Us (हमारे बारे में) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy (www.rajasthanvacancy.online) के बारे में जानें: राजस्थान एवं केंद्र सरकार की सभी भर्तियों, एडमिट कार्ड, रिजल्ट व सरकारी योजनाओं की सटीक जानकारी।',
+    desc: 'Rajasthan Vacancy (rajasthanvacancy.online) के बारे में जानें: राजस्थान एवं केंद्र सरकार की सभी भर्तियों, एडमिट कार्ड, रिजल्ट व सरकारी योजनाओं की सटीक जानकारी।',
   },
   contact: {
     title: 'Contact Us (संपर्क करें) - Rajasthan Vacancy 2026',

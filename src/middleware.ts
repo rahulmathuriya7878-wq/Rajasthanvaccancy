@@ -150,11 +150,22 @@ export async function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
+  const forwardedProto = (request.headers.get('x-forwarded-proto') || '').split(',')[0].trim().toLowerCase();
+  const isHttpsRequest = forwardedProto === 'https' || nextUrl.protocol === 'https:';
+  const buildSameHostRedirect = (pathname: string, search = ''): URL => {
+    const target = nextUrl.clone();
+    target.pathname = pathname;
+    target.search = search;
+    if (!isLocalHost && isHttpsRequest) {
+      target.protocol = 'https:';
+      target.port = '';
+    }
+    return target;
+  };
+
   // Canonical /index.html redirect
   if (rawPath === '/index.html') {
-    const target = nextUrl.clone();
-    target.pathname = '/';
-    return NextResponse.redirect(target, 301);
+    return NextResponse.redirect(buildSameHostRedirect('/', nextUrl.search), 301);
   }
 
   let canonicalHost = 'rajasthanvacancy.online';
@@ -183,43 +194,40 @@ export async function middleware(request: NextRequest) {
 
     if (!nextUrl.searchParams.get('search')) {
       if (cleanPath && KNOWN_POLICY_ALIASES[lowerPath]) {
-        const target = nextUrl.clone();
-        target.pathname = '/';
-        target.search = `?policy=${encodeURIComponent(KNOWN_POLICY_ALIASES[lowerPath])}`;
-        return NextResponse.redirect(target, 301);
+        return NextResponse.redirect(
+          buildSameHostRedirect('/', `?policy=${encodeURIComponent(KNOWN_POLICY_ALIASES[lowerPath])}`),
+          301
+        );
       }
 
       if (cleanPath && KNOWN_CATEGORIES.has(lowerPath)) {
         const normCat = normalizeCategoryKey(lowerPath);
-        const target = nextUrl.clone();
-        target.pathname = '/';
-        target.search = `?category=${encodeURIComponent(normCat)}`;
-        return NextResponse.redirect(target, 301);
+        return NextResponse.redirect(
+          buildSameHostRedirect('/', `?category=${encodeURIComponent(normCat)}`),
+          301
+        );
       }
 
       if (cleanPath && !cleanPath.includes('.') && cleanPath !== 'photo-signature-resize-tool') {
         const matchedId = ACTIVE_VACANCY_SLUG_MAP.get(lowerPath);
         if (matchedId) {
-          const target = nextUrl.clone();
-          target.pathname = '/';
-          target.search = `?vacancy=${encodeURIComponent(matchedId)}`;
-          return NextResponse.redirect(target, 301);
+          return NextResponse.redirect(
+            buildSameHostRedirect('/', `?vacancy=${encodeURIComponent(matchedId)}`),
+            301
+          );
         }
       }
 
       const queryCategory = nextUrl.searchParams.get('category');
       if (queryCategory && queryCategory.toUpperCase() === 'ALL') {
-        const target = nextUrl.clone();
-        target.pathname = '/';
-        target.search = '';
-        return NextResponse.redirect(target, 301);
+        return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
       }
 
       // Strip tracking noise params on homepage
       if (rawPath === '/') {
         const keys = Array.from(nextUrl.searchParams.keys());
         if (keys.some((k) => NOISE_QUERY_PARAMS.has(k.toLowerCase()))) {
-          const target = nextUrl.clone();
+          const target = buildSameHostRedirect('/', nextUrl.search);
           keys.forEach((k) => {
             if (NOISE_QUERY_PARAMS.has(k.toLowerCase())) {
               target.searchParams.delete(k);
