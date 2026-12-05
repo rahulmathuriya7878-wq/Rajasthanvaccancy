@@ -1,5 +1,294 @@
 import { VacancyItem } from '../types';
 
+export const UP_POLICE_SI_RECRUITMENT_2026_VACANCY: VacancyItem = {
+  id: 'up-police-si-recruitment-2026',
+  title: 'UP Police SI Recruitment 2026 Notification Out (1,668 Posts): UPPRPB Online Form Started from 05 Dec, Last Date 04 Jan 2027',
+  titleHi: 'UP Police SI भर्ती 2026 नोटिफिकेशन जारी (1,668 पद): यूपी पुलिस उप निरीक्षक व प्लाटून कमाण्डर ऑनलाइन आवेदन 05 दिसंबर से शुरू',
+  shortTitle: 'UP Police SI Recruitment 2026 (1,668 Posts)',
+  shortTitleHi: 'UP Police SI भर्ती 2026 (1,668 पद)',
+  organization: 'Central Govt',
+  department: 'Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB), Lucknow',
+  departmentHi: 'उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB), 19 सी, तुलसी गंगा कॉम्प्लेक्स, विधानसभा मार्ग, लखनऊ–226001',
+  advtNo: 'पीआरपीबी–बी(उप निरीक्षक संवर्ग)–25/2026 (दिनांक: 04 दिसम्बर, 2026)',
+  category: 'latest_job',
+  tags: [
+    'up police si 2026',
+    'upprpb si recruitment 2026',
+    'up police sub inspector 1668 posts',
+    'up police platoon commander pac ssf',
+    'uppbpb online form 2026',
+    'graduate govt job'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 38400,
+  savesCount: 9120,
+  totalPosts: '1,668 पद',
+  postName: 'Sub-Inspector (Civil Police), Platoon Commander PAC / SI Armed Police & Platoon Commander / SI SSF',
+  postNameHi: 'उप निरीक्षक नागरिक पुलिस (115 पद), प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (1,513 पद) एवं प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (40 पद)',
+  qualification: ['Graduate'],
+  qualificationDetails: "Bachelor's degree (Graduation) from any university established by law in India or equivalent qualification recognized by Govt. Appearing candidates are not eligible. Preferential: DOEACC/NIELIT 'O' Level, Territorial Army 2 years service, or NCC 'B' Certificate.",
+  qualificationDetailsHi: 'भारत में विधि द्वारा स्थापित किसी विश्वविद्यालय से स्नातक उपाधि (Bachelor Degree) अथवा सरकार द्वारा मान्यता प्राप्त समकक्ष अर्हता। आवेदन की अंतिम तिथि तक अपेक्षित शैक्षिक अर्हता अवश्य धारित होनी चाहिए (Appeared / Appearing अभ्यर्थी पात्र नहीं होंगे)। अधिमानी अर्हता: DOEACC/NIELIT "O" लेवल कंप्यूटर प्रमाण पत्र, प्रादेशिक सेना में न्यूनतम 2 वर्ष सेवा या NCC "B" प्रमाण पत्र।',
+  briefSummary: 'Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB), Lucknow has released official notification for 1,668 posts of Sub-Inspector (Civil Police) & Equivalent Posts Recruitment 2026. Online applications via mandatory OTR run from 05-12-2026 to 04-01-2027 (fee adjustment till 07-01-2027).',
+  briefSummaryHi: 'उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB), लखनऊ द्वारा उप निरीक्षक नागरिक पुलिस (115 पद), प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (1,513 पद) तथा प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (40 पद) सहित कुल 1,668 रिक्त पदों पर सीधी भर्ती–2026 की आधिकारिक विज्ञप्ति (संख्या: पीआरपीबी–बी(उप निरीक्षक संवर्ग)–25/2026, दिनांक 04 दिसम्बर 2026) जारी कर दी गई है। स्नातक पास योग्य अभ्यर्थी OTR पूर्ण कर 05-12-2026 से 04-01-2027 तक uppbpb.gov.in पर ऑनलाइन आवेदन कर सकते हैं।',
+  description: 'Complete official notification details for UP Police Sub-Inspector (Civil Police) & Equivalent Posts Direct Recruitment 2026 (1,668 Vacancies): Category-wise posts, OTR & application schedule, eligibility, fee, 400-mark written exam pattern, PST/PET physical standards, and official PDF.',
+  descriptionHi: 'उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB), लखनऊ द्वारा जारी उप निरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती–2026 (कुल 1,668 पद) के मुख्य बिंदु:\n\n• कुल पद: 1,668 (उप निरीक्षक नागरिक पुलिस पुरुष/महिला: 115, प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस केवल पुरुष: 1,513 तथा प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल केवल पुरुष: 40)।\n• वेतनमान: पे बैंड ₹9300–34800, ग्रेड पे ₹4200 — नए वेतनमान (पे मैट्रिक्स लेवल-6) में ₹35,400 से ₹1,12,400/-।\n• ऑनलाइन आवेदन तिथि: 05-12-2026 से 04-01-2027 तक (शुल्क समायोजन की अंतिम तिथि: 07-01-2027)।\n• आवेदन शुल्क: सामान्य, ईडब्ल्यूएस व ओबीसी हेतु ₹500/- तथा अनुसूचित जाति व अनुसूचित जनजाति हेतु ₹400/-।\n• चयन प्रक्रिया: 400 अंकों की लिखित परीक्षा (160 प्रश्न, 2 घंटे, प्रत्येक विषय में न्यूनतम 35% व कुल 50% अंक अनिवार्य), अभिलेखों की संवीक्षा एवं शारीरिक मानक परीक्षण (DV/PST), शारीरिक दक्षता परीक्षा (दौड़: पुरुष 4.8 किमी 28 मिनट में, महिला 2.4 किमी 16 मिनट में) तथा चिकित्सा एवं चरित्र सत्यापन।\n• आवेदन से पूर्व uppbpb.gov.in पर One Time Registration (OTR) व DigiLocker के माध्यम से पंजीकरण अनिवार्य है।',
+  jobLocation: 'Uttar Pradesh (UPPRPB, Lucknow)',
+  salary: 'Pay Matrix Level-6 (₹35,400 – ₹1,12,400/-) | Pay Band ₹9300–34800, Grade Pay ₹4200',
+  salaryHi: 'वेतन मैट्रिक्स लेवल-6 (₹35,400 – ₹1,12,400/-) | पे बैंड ₹9300–34800, ग्रेड पे ₹4200',
+  applicationMode: 'Online (OTR अनिवार्य — https://uppbpb.gov.in/)',
+  ageLimit: {
+    min: 21,
+    max: 28,
+    asOnDate: '2026-07-01',
+    relaxationNotes: '21 to 28 years as on 01-07-2026 (Birth between 02-07-1998 and 01-07-2005 for SI Civil Police; 01-07-1998 to 01-07-2005 for Platoon Commander). 5 years relaxation for UP domicile SC/ST/OBC and UP State Govt employees; Ex-servicemen relaxation as per rules.',
+    relaxationNotesHi: '01-07-2026 को आयु 21 से 28 वर्ष के मध्य (जन्म 02-07-1998 से पूर्व तथा 01-07-2005 के बाद का न हो; प्लाटून कमाण्डर पीएसी/विशेष सुरक्षा बल हेतु 01-07-1998 से 01-07-2005)। उत्तर प्रदेश के मूल निवासी SC/ST/OBC तथा उ.प्र. राज्य कर्मियों को अधिकतम आयु में 5 वर्ष की छूट; भूतपूर्व सैनिकों को नियमानुसार छूट (01-07-2026 को घटाई गई आयु 31 वर्ष से कम होनी चाहिए)।'
+  },
+  applicationFee: [
+    { category: 'सामान्य (General / Unreserved)', amount: '₹500/-' },
+    { category: 'आर्थिक रूप से कमजोर वर्ग (EWS)', amount: '₹500/-' },
+    { category: 'अन्य पिछड़ा वर्ग (OBC)', amount: '₹500/-' },
+    { category: 'अनुसूचित जाति (SC)', amount: '₹400/-' },
+    { category: 'अनुसूचित जनजाति (ST)', amount: '₹400/-' },
+    { category: 'भुगतान माध्यम (Payment Mode)', amount: 'ऑनलाइन (Debit/Credit Card, Net Banking, UPI)' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'आधिकारिक विज्ञप्ति जारी तिथि (Notification Date)', value: '04-12-2026' },
+    { key: 'applyStartDate', label: 'ऑनलाइन आवेदन प्रारम्भ होने की तिथि (Apply Start Date)', value: '05-12-2026' },
+    { key: 'applyLastDate', label: 'ऑनलाइन आवेदन व शुल्क जमा की अंतिम तिथि (Last Date)', value: '04-01-2027' },
+    { key: 'feeLastDate', label: 'शुल्क समायोजन की अंतिम तिथि (Fee Adjustment Last Date)', value: '07-01-2027' },
+    { key: 'admitCardDate', label: 'प्रवेश पत्र (Admit Card)', value: 'परीक्षा से पूर्व बोर्ड वेबसाइट पर जारी' },
+    { key: 'examDate', label: 'लिखित परीक्षा तिथि (Exam Date)', value: 'यथासमय घोषित (uppbpb.gov.in पर)' }
+  ],
+  officialNotificationExcerpt: {
+    authority: 'उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड, 19 सी, तुलसी गंगा कॉम्प्लेक्स, विधानसभा मार्ग, लखनऊ, उत्तर प्रदेश–226001',
+    refNo: 'संख्या: पीआरपीबी–बी(उप निरीक्षक संवर्ग)–25/2026',
+    date: 'दिनांक: 04 दिसम्बर, 2026',
+    titleRed: 'उप निरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती–2026',
+    titleSubtitle: 'कुल 1,668 पद | वेतनमान पे मैट्रिक्स लेवल-6 (₹35,400–₹1,12,400) | ऑनलाइन आवेदन: 05-12-2026 से 04-01-2027',
+    body: 'उत्तर प्रदेश पुलिस में उप निरीक्षक नागरिक पुलिस के 115 पद, प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (केवल पुरुष) के 1,513 पद तथा प्लाटून कमाण्डर / उप निरीक्षक, विशेष सुरक्षा बल (केवल पुरुष) के 40 पद — कुल 1,668 रिक्त पदों को भरने के लिए ऑनलाइन आवेदन पत्र आमंत्रित किए जाते हैं। ऑनलाइन आवेदन दिनांक 05-12-2026 से प्रारम्भ होकर 04-01-2027 तक चलेगा तथा जमा किए गए शुल्क के समायोजन की अंतिम तिथि 07-01-2027 है। आवेदन करने से पूर्व अभ्यर्थी के लिए बोर्ड की वेबसाइट https://uppbpb.gov.in/ पर One Time Registration (OTR) प्रणाली में पंजीकरण करना अनिवार्य है। हेल्पलाइन नम्बर: 1800 9110 005 (प्रातः 10:00 बजे से सायं 07:00 बजे तक)।'
+  },
+  postBreakdown: [
+    {
+      postName: 'Sub-Inspector Civil Police (Male & Female)',
+      postNameHi: 'उप निरीक्षक नागरिक पुलिस (पुरुष / महिला)',
+      categoryOrSubjectHi: 'UR: 47 | EWS: 11 | OBC: 31 | SC: 24 | ST: 02',
+      postsCount: 115,
+      qualification: "Bachelor's degree from a recognized University",
+      qualificationHi: 'किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि',
+      payLevel: 'पे मैट्रिक्स लेवल-6 (₹35,400–₹1,12,400)'
+    },
+    {
+      postName: 'Platoon Commander PAC / SI Armed Police (Male Only)',
+      postNameHi: 'प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (केवल पुरुष)',
+      categoryOrSubjectHi: 'UR: 607 | EWS: 151 | OBC: 408 | SC: 317 | ST: 30',
+      postsCount: 1513,
+      qualification: "Bachelor's degree from a recognized University",
+      qualificationHi: 'किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि',
+      payLevel: 'पे मैट्रिक्स लेवल-6 (₹35,400–₹1,12,400)'
+    },
+    {
+      postName: 'Platoon Commander / SI Special Security Force (Male Only)',
+      postNameHi: 'प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (केवल पुरुष)',
+      categoryOrSubjectHi: 'UR: 18 | EWS: 04 | OBC: 10 | SC: 08 | ST: 00',
+      postsCount: 40,
+      qualification: "Bachelor's degree from a recognized University",
+      qualificationHi: 'किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि',
+      payLevel: 'पे मैट्रिक्स लेवल-6 (₹35,400–₹1,12,400)'
+    }
+  ],
+  examPattern: {
+    examMode: 'Offline OMR Based Objective Written Examination (400 Marks, 160 Questions)',
+    examModeHi: 'ऑफलाइन (OMR आधारित) वस्तुनिष्ठ लिखित परीक्षा — 160 प्रश्न, 400 अंक',
+    totalMarks: 400,
+    duration: '2 Hours (120 Minutes)',
+    durationHi: '02 घण्टा (120 मिनट)',
+    negativeMarking: 'No negative marking mentioned; multi-shift normalization applicable',
+    negativeMarkingHi: 'कोई ऋणात्मक अंकन नहीं; एक से अधिक पाली होने पर प्रसामान्यीकरण (Normalization) लागू',
+    qualifyingMarks: 'Minimum 35% marks in each subject and 50% aggregate marks',
+    qualifyingMarksHi: 'प्रत्येक विषय में न्यूनतम 35% अंक तथा कुल मिलाकर न्यूनतम 50% अंक प्राप्त करना अनिवार्य',
+    subjects: [
+      { subject: 'General Hindi', subjectHi: 'सामान्य हिन्दी', questions: 40, marks: 100 },
+      { subject: 'Basic Law / Constitution / General Knowledge', subjectHi: 'मूलविधि / संविधान / सामान्य ज्ञान', questions: 40, marks: 100 },
+      { subject: 'Numerical & Mental Ability Test', subjectHi: 'संख्यात्मक एवं मानसिक योग्यता परीक्षा', questions: 40, marks: 100 },
+      { subject: 'Mental Aptitude / I.Q. / Reasoning Test', subjectHi: 'मानसिक अभिरुचि परीक्षा / बुद्धिलब्धि परीक्षा / तार्किक परीक्षा', questions: 40, marks: 100 }
+    ]
+  },
+  customSections: [
+    {
+      id: 'up_si_category_posts',
+      title: 'Category-wise Vacancy Breakdown (Total 1,668 Posts)',
+      titleHi: 'श्रेणीवार एवं पदवार रिक्तियों का विवरण (कुल 1,668 पद)',
+      content: 'Category-wise vertical vacancy table as per official UPPRPB notification dated 04 December 2026:',
+      contentHi: 'विज्ञप्ति दिनांक 04 दिसम्बर 2026 के अनुसार उप निरीक्षक नागरिक पुलिस एवं समकक्ष पदों की श्रेणीवार रिक्तियां एवं क्षैतिज आरक्षण (स्वतंत्रता संग्राम सेनानी आश्रित, भूतपूर्व सैनिक व महिला) का विवरण:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['पद का नाम (Post Name)', 'अनारक्षित (UR)', 'EWS', 'अन्य पिछड़ा वर्ग (OBC)', 'अनुसूचित जाति (SC)', 'अनुसूचित जनजाति (ST)', 'कुल योग'],
+        rows: [
+          ['उप निरीक्षक नागरिक पुलिस (पुरुष / महिला)', '47', '11', '31', '24', '02', '115'],
+          ['प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (केवल पुरुष)', '607', '151', '408', '317', '30', '1,513'],
+          ['प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (केवल पुरुष)', '18', '04', '10', '08', '00', '40'],
+          ['कुल रिक्तियां (Grand Total)', '672', '166', '449', '349', '32', '1,668']
+        ]
+      }
+    },
+    {
+      id: 'up_si_exam_pattern_table',
+      title: 'Written Exam Pattern (400 Marks | 160 Questions | 2 Hours)',
+      titleHi: 'लिखित परीक्षा पाठ्यक्रम एवं अंक विभाजन (400 अंक | 160 प्रश्न | 02 घण्टा)',
+      content: 'Written exam consists of 4 subjects of 100 marks each. Qualifying minimum: 35% per section and 50% overall.',
+      contentHi: 'लिखित परीक्षा 400 अंकों की वस्तुनिष्ठ (OMR) होगी जिसमें कुल 160 प्रश्न पूछे जाएंगे। प्रत्येक विषय में न्यूनतम 35% अंक तथा कुल 50% अंक प्राप्त करना अनिवार्य है:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['क्रम', 'विषय (Subject)', 'प्रश्नों की संख्या', 'अधिकतम अंक', 'परीक्षा अवधि'],
+        rows: [
+          ['1', 'सामान्य हिन्दी (General Hindi)', '40', '100', 'संयुक्त 02 घण्टा (120 मिनट)'],
+          ['2', 'मूलविधि / संविधान / सामान्य ज्ञान (BNS, BNSS, Constitution & GK)', '40', '100', 'संयुक्त 02 घण्टा'],
+          ['3', 'संख्यात्मक एवं मानसिक योग्यता परीक्षा (Numerical & Mental Ability)', '40', '100', 'संयुक्त 02 घण्टा'],
+          ['4', 'मानसिक अभिरुचि / बुद्धिलब्धि / तार्किक परीक्षा (Aptitude, IQ & Reasoning)', '40', '100', 'संयुक्त 02 घण्टा'],
+          ['कुल', 'सम्पूर्ण लिखित परीक्षा (Qualifying: 35% विषयवार व 50% कुल)', '160 प्रश्न', '400 अंक', '02 घण्टा (120 मिनट)']
+        ]
+      }
+    },
+    {
+      id: 'up_si_pst_pet',
+      title: 'Physical Standard Test (PST) & Physical Efficiency Test (PET)',
+      titleHi: 'शारीरिक मानक परीक्षण (PST) एवं शारीरिक दक्षता परीक्षा (PET / दौड़)',
+      content: 'Official physical measurement and running criteria for Male and Female candidates:',
+      contentHi: 'अभिलेखों की संवीक्षा के उपरांत शारीरिक मानक परीक्षण (PST) व शारीरिक दक्षता परीक्षा (PET - केवल अर्हकारी) हेतु निर्धारित मानक:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['परीक्षण मानक (Criteria)', 'पुरुष अभ्यर्थी (सामान्य/OBC/SC)', 'पुरुष अभ्यर्थी (ST)', 'महिला अभ्यर्थी (केवल SI नागरिक पुलिस)'],
+        rows: [
+          ['न्यूनतम ऊंचाई (Height)', '168 सेमी.', '160 सेमी.', '152 सेमी. (ST: 147 सेमी.)'],
+          ['सीना (Chest - केवल पुरुष)', '79 सेमी. (फुलाने पर 84 सेमी., 5 सेमी. फुलाव अनिवार्य)', '77 सेमी. (फुलाने पर 82 सेमी., 5 सेमी. फुलाव अनिवार्य)', 'लागू नहीं (न्यूनतम वजन: 40 किग्रा.)'],
+          ['शारीरिक दक्षता दौड़ (PET Running)', '4.8 किमी. दौड़ अधिकतम 28 मिनट में', '4.8 किमी. दौड़ अधिकतम 28 मिनट में', '2.4 किमी. दौड़ अधिकतम 16 मिनट में']
+        ]
+      }
+    }
+  ],
+  latestNews: [
+    {
+      id: 'up-si-2026-notification-live',
+      date: '04 दिसंबर 2026',
+      badge: 'आवेदन शुरू (1,668 पद)',
+      headline: 'UP Police SI 2026 (1,668 पद): ऑनलाइन आवेदन 05 दिसंबर से 04 जनवरी 2027 तक',
+      details: 'यूपी पुलिस भर्ती बोर्ड (UPPRPB) द्वारा उप निरीक्षक नागरिक पुलिस (115), प्लाटून कमाण्डर पीएसी (1,513) व विशेष सुरक्षा बल (40) के लिए विज्ञप्ति जारी। OTR अनिवार्य है, शुल्क समायोजन अंतिम तिथि 07 जनवरी 2027 है।',
+      isHighlighted: true
+    },
+    {
+      id: 'up-si-2026-otr-digilocker',
+      date: '05 दिसंबर 2026',
+      badge: 'OTR व DigiLocker निर्देश',
+      headline: 'OTR व लाइव फोटो के साथ करें आवेदन, हेल्पलाइन 1800 9110 005 जारी',
+      details: 'अभ्यर्थी uppbpb.gov.in पर यूनिक मोबाइल, ईमेल व DigiLocker से OTR पूरा कर फॉर्म भरें। हस्ताक्षर काले स्याही से सफेद कागज पर 30–50 KB JPG में अपलोड करें।',
+      isHighlighted: false
+    }
+  ],
+  selectionProcess: [
+    'One Time Registration (OTR) & Online Application Submission at uppbpb.gov.in',
+    'Written Examination (400 Marks, 160 Questions, 2 Hours - min 35% per section & 50% overall)',
+    'Document Verification & Physical Standard Test (DV / PST)',
+    'Physical Efficiency Test / Running (Male: 4.8 km in 28 min, Female: 2.4 km in 16 min)',
+    'Medical Examination & Character Verification'
+  ],
+  selectionProcessHi: [
+    'One Time Registration (OTR) पूर्ण कर ऑनलाइन आवेदन फॉर्म भरना',
+    'ऑफलाइन OMR आधारित लिखित परीक्षा (400 अंक, 160 प्रश्न — विषयवार 35% व कुल 50% अंक अनिवार्य)',
+    'अभिलेखों की संवीक्षा एवं शारीरिक मानक परीक्षण (DV / PST — ऊंचाई, सीना/वजन)',
+    'शारीरिक दक्षता परीक्षा (PET दौड़: पुरुष 4.8 किमी 28 मिनट में, महिला 2.4 किमी 16 मिनट में)',
+    'अंतिम चयन सूची, चिकित्सा परीक्षण एवं चरित्र सत्यापन'
+  ],
+  requiredDocumentsHi: [
+    'One Time Registration (OTR) पंजीकरण संख्या, सक्रिय यूनिक मोबाइल नंबर एवं ईमेल आईडी',
+    'DigiLocker खाता (शैक्षिक व आरक्षण प्रमाण पत्र सत्यापन हेतु)',
+    'हाईस्कूल (10वीं) व स्नातक (Graduation) की अंकतालिका एवं उपाधि/प्रमाण पत्र',
+    'हस्ताक्षर की स्कैन कॉपी: सादे सफेद कागज पर काली स्याही से (50mm × 20mm या 140 × 60 पिक्सेल, 30 KB – 50 KB JPG/JPEG; केवल कैपिटल लेटर में न हों) तथा फॉर्म भरते समय लाइव फोटो',
+    'आरक्षण / निवास / जाति / EWS प्रमाण पत्र (उत्तर प्रदेश के मूल निवासियों हेतु नियमानुसार, EWS व OBC नॉन-क्रीमीलेयर निर्धारित अवधि के अनुसार)',
+    'अधिमानी अर्हता प्रमाण पत्र (यदि लागू हो): DOEACC/NIELIT "O" लेवल, NCC "B" या प्रादेशिक सेना प्रमाण पत्र'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड की आधिकारिक वेबसाइट https://uppbpb.gov.in/ पर जाएं और "Home Page / Notice Board — आवेदन हेतु LINK" पर क्लिक करें।',
+    'चरण 2: यदि आपने पहले से One Time Registration (OTR) नहीं किया है, तो अपने यूनिक मोबाइल नंबर, ईमेल आईडी और DigiLocker विवरण के माध्यम से OTR पंजीकरण पूरा करें।',
+    'चरण 3: OTR लॉगिन करने के बाद "उप निरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती–2026" आवेदन लिंक खोलें और पदों की वरीयता (SI Civil Police / Platoon Commander PAC / SSF) सावधानीपूर्वक चुनें।',
+    'चरण 4: आवेदन भरते समय लाइव वेबकैम/कैमरे से स्पष्ट फोटो कैप्चर करें तथा सफेद कागज पर काले पेन से किया गया हस्ताक्षर (30 KB से 50 KB JPG) अपलोड करें।',
+    'चरण 5: निर्धारित आवेदन शुल्क (सामान्य/EWS/OBC ₹500 तथा SC/ST ₹400) का ऑनलाइन भुगतान 04-01-2027 तक करें (शुल्क समायोजन अंतिम तिथि 07-01-2027) और अंतिम सबमिटेड प्रिंटआउट सुरक्षित रखें।'
+  ],
+  directLinks: [
+    {
+      label: 'UP Police SI 2026 OTR Registration & Apply Online (आधिकारिक पोर्टल)',
+      actionText: 'Apply / OTR Online',
+      url: 'https://uppbpb.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'UP Police SI 2026 Official Notification PDF (आधिकारिक विज्ञप्ति 35 पेज PDF)',
+      actionText: 'Download PDF',
+      url: '/assets/aistudio/UP_Police_SI_2026_Notification_d3f15bba.pdf',
+      fileName: 'UP-Police-SI-2026-Official-Notification-1668-Posts.pdf',
+      fileSize: '11.9 MB',
+      isPdf: true,
+      isPrimary: true
+    },
+    {
+      label: 'Photo & Signature Resize Tool (30–50 KB JPG हस्ताक्षर तैयार करें)',
+      actionText: 'Resize Tool',
+      url: '/photo-signature-resize-tool'
+    },
+    {
+      label: 'UPPRPB Official Website & Notice Board (uppbpb.gov.in)',
+      actionText: 'Official Portal',
+      url: 'https://uppbpb.gov.in/'
+    },
+    {
+      label: 'Join Official WhatsApp Channel (भर्ती अपडेट)',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/jobalert2027'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://uppbpb.gov.in/',
+    notificationPdfUrl: '/assets/aistudio/UP_Police_SI_2026_Notification_d3f15bba.pdf',
+    officialWebsiteUrl: 'https://uppbpb.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'How many total posts are released in UP Police SI Recruitment 2026?',
+      qHi: 'UP Police SI भर्ती 2026 में कुल कितने पद हैं?',
+      a: 'UPPRPB has released a total of 1,668 vacancies: 115 Sub-Inspector Civil Police (Male & Female), 1,513 Platoon Commander PAC / SI Armed Police (Male only), and 40 Platoon Commander / SI SSF (Male only).',
+      aHi: 'कुल 1,668 पद हैं: उप निरीक्षक नागरिक पुलिस (पुरुष/महिला) के 115 पद, प्लाटून कमाण्डर पीएसी / उप निरीक्षक सशस्त्र पुलिस (केवल पुरुष) के 1,513 पद तथा प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (केवल पुरुष) के 40 पद।'
+    },
+    {
+      q: 'What are the online application and fee adjustment dates for UP Police SI 2026?',
+      qHi: 'UP Police SI 2026 ऑनलाइन आवेदन और शुल्क समायोजन की तिथियां क्या हैं?',
+      a: 'Online applications run from 05 December 2026 to 04 January 2027. The last date for fee adjustment is 07 January 2027.',
+      aHi: 'ऑनलाइन आवेदन 05-12-2026 से 04-01-2027 तक चलेंगे तथा जमा किए गए शुल्क के समायोजन की अंतिम तिथि 07-01-2027 है।'
+    },
+    {
+      q: 'What is the application fee and age limit for UP Police SI 2026?',
+      qHi: 'UP Police SI 2026 का आवेदन शुल्क और आयु सीमा क्या है?',
+      a: 'Application fee is ₹500 for General/EWS/OBC and ₹400 for SC/ST. Age limit is 21 to 28 years as on 01-07-2026 (5 years relaxation for UP SC/ST/OBC and State Govt employees).',
+      aHi: 'सामान्य, EWS और OBC के लिए आवेदन शुल्क ₹500/- तथा SC और ST वर्ग के लिए ₹400/- है। 01-07-2026 को आयु 21 से 28 वर्ष के बीच होनी चाहिए (उ.प्र. के SC/ST/OBC व राज्य कर्मियों को 5 वर्ष छूट)।'
+    },
+    {
+      q: 'Are final year appearing graduation students eligible for UP Police SI 2026?',
+      qHi: 'क्या स्नातक अंतिम वर्ष (Appearing) के छात्र UP Police SI 2026 के लिए आवेदन कर सकते हैं?',
+      a: 'No. As per official UPPRPB notification, appeared or appearing candidates are not eligible; candidates must already hold a Bachelor degree before applying.',
+      aHi: 'नहीं, आधिकारिक विज्ञप्ति के अनुसार परीक्षा में सम्मिलित हुए या सम्मिलित होने वाले (Appeared/Appearing) अभ्यर्थी पात्र नहीं होंगे। आवेदन से पूर्व स्नातक उपाधि होना अनिवार्य है।'
+    }
+  ],
+  status: 'active',
+  createdAt: '2026-12-05',
+  updatedAt: '2026-12-05'
+};
+
 export const UPTET_2026_NOTIFICATION_VACANCY: VacancyItem = {
   id: 'uptet-2026-notification-online-form',
   title: 'UPTET 2026 Notification Out (Advt. No. 10/2026): UPESSC Online OTR & Form Apply Started from 24 Nov, Exam on 26–27 Feb 2027',
@@ -770,6 +1059,7 @@ export const SSC_GD_CONSTABLE_RECRUITMENT_2026_VACANCY: VacancyItem = {
 };
 
 export const EIGHT_LATEST_VACANCIES: VacancyItem[] = [
+  UP_POLICE_SI_RECRUITMENT_2026_VACANCY,
   UPTET_2026_NOTIFICATION_VACANCY,
   RRC_NR_APPRENTICE_RECRUITMENT_2026_VACANCY,
   DSSSB_SWEEPER_CHOWKIDAR_RECRUITMENT_2026_VACANCY,

@@ -49,6 +49,7 @@ const KNOWN_CATEGORIES = new Set([
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
+  'up-police-si-recruitment-2026',
   'uptet-2026-notification-online-form',
   'rrc-nr-apprentice-recruitment-2026',
   'dsssb-sweeper-chowkidar-recruitment-2026',

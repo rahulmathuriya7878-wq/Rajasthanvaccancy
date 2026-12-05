@@ -128,7 +128,7 @@ export default function PhotoSignatureResizeToolPage() {
     <article className="w-full space-y-8 pb-6">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA_JSON_LD) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA_JSON_LD).replace(/</g, '\\u003c') }}
       />
 
       {/* Breadcrumb & Page Hero */}
