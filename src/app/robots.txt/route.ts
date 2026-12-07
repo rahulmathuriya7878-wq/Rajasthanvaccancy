@@ -6,11 +6,13 @@ export async function GET() {
 Allow: /
 Disallow: /admin
 Disallow: /api/
+Disallow: /*?search=
 
 User-agent: Googlebot
 Allow: /
 Disallow: /admin
 Disallow: /api/
+Disallow: /*?search=
 
 User-agent: Googlebot-Image
 Allow: /
@@ -19,6 +21,7 @@ User-agent: Googlebot-Mobile
 Allow: /
 Disallow: /admin
 Disallow: /api/
+Disallow: /*?search=
 
 User-agent: Mediapartners-Google
 Allow: /
@@ -32,6 +35,7 @@ User-agent: Bingbot
 Allow: /
 Disallow: /admin
 Disallow: /api/
+Disallow: /*?search=
 
 Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/sitemap.xml
 `;

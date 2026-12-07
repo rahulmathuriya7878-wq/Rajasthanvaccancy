@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { PortalHomeClient } from '@/components/PortalHomeClient';
 import { INITIAL_VACANCIES } from '@/data/mockVacancies';
 import { filterVacanciesByCategory } from '@/utils/categoryFilter';
@@ -61,9 +62,16 @@ const POLICY_META: Record<string, { title: string; desc: string; noindex?: boole
   sitemap: {
     title: 'HTML Sitemap Directory - Rajasthan Vacancy 2026',
     desc: 'Rajasthan Vacancy 2026 पोर्टल के सभी सक्रिय पेज, श्रेणियां एवं पोस्ट्स की सूची।',
-    noindex: true,
   },
 };
+
+const REMOVED_STATIC_VACANCY_IDS = new Set([
+  'ugc-net-2026-june',
+  'ugc-net-2026-dec',
+  'bsf-si-ldce-recruitment-2026',
+  'rajasthan-cet-2027-updated-recruitment',
+  'csir-npl-mts-recruitment-2026',
+]);
 
 interface PageSearchParams {
   vacancy?: string;
@@ -175,6 +183,12 @@ export async function generateMetadata({
       };
     }
 
+    if (REMOVED_STATIC_VACANCY_IDS.has(vacancyParam.toLowerCase())) {
+      return {
+        title: 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026',
+      };
+    }
+
     return {
       title: 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026',
       robots: { index: false, follow: true },
@@ -281,6 +295,10 @@ export default async function HomePage({
     ? activeVacancies.find((v) => v.id.toLowerCase() === vacancyParam.toLowerCase()) || null
     : null;
 
+  if (vacancyParam && !matchedVacancy && REMOVED_STATIC_VACANCY_IDS.has(vacancyParam.toLowerCase())) {
+    notFound();
+  }
+
   const normalizedCat =
     !matchedVacancy && !policyParam && categoryParam && categoryParam.toUpperCase() !== 'ALL'
       ? normalizeBreadcrumbCategoryKey(categoryParam)
@@ -342,6 +360,21 @@ export default async function HomePage({
           '@type': 'ImageObject',
           url: `${CANONICAL_ORIGIN}/og-preview.png`,
         },
+      },
+    }).replace(/</g, '\\u003c');
+  } else if (policyParam && POLICY_META[policyParam]) {
+    const pMeta = POLICY_META[policyParam];
+    const policyUrl = `${CANONICAL_ORIGIN}/?policy=${encodeURIComponent(policyParam)}`;
+    ssrPageEntityJson = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': `${policyUrl}#webpage`,
+      url: policyUrl,
+      name: pMeta.title,
+      description: pMeta.desc,
+      inLanguage: 'hi-IN',
+      isPartOf: {
+        '@id': `${CANONICAL_ORIGIN}/#website`,
       },
     }).replace(/</g, '\\u003c');
   } else if (!policyParam) {

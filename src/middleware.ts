@@ -49,6 +49,7 @@ const KNOWN_CATEGORIES = new Set([
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
+  'rajasthan-home-guard-recruitment-2026',
   'up-police-si-recruitment-2026',
   'uptet-2026-notification-online-form',
   'rrc-nr-apprentice-recruitment-2026',
@@ -102,6 +103,13 @@ const NOISE_QUERY_PARAMS = new Set([
   'si',
   'source',
   '_ga',
+  'srsltid',
+  'gbraid',
+  'wbraid',
+  'feature',
+  'trk',
+  'ref_src',
+  'hsctatracking',
 ]);
 
 export async function middleware(request: NextRequest) {
@@ -219,9 +227,52 @@ export async function middleware(request: NextRequest) {
         }
       }
 
+      const queryVacancy = nextUrl.searchParams.get('vacancy');
+      if (queryVacancy !== null) {
+        const trimmedVacancy = queryVacancy.trim();
+        if (!trimmedVacancy) {
+          return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+        }
+        const canonicalVacancy = ACTIVE_VACANCY_SLUG_MAP.get(trimmedVacancy.toLowerCase());
+        if (canonicalVacancy && canonicalVacancy !== queryVacancy) {
+          return NextResponse.redirect(
+            buildSameHostRedirect('/', `?vacancy=${encodeURIComponent(canonicalVacancy)}`),
+            301
+          );
+        }
+      }
+
+      const queryPolicy = nextUrl.searchParams.get('policy');
+      if (queryPolicy !== null) {
+        const trimmedPolicy = queryPolicy.trim().toLowerCase();
+        const canonicalPolicy = KNOWN_POLICY_ALIASES[trimmedPolicy];
+        if (!trimmedPolicy) {
+          return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+        }
+        if (canonicalPolicy && canonicalPolicy !== queryPolicy) {
+          return NextResponse.redirect(
+            buildSameHostRedirect('/', `?policy=${encodeURIComponent(canonicalPolicy)}`),
+            301
+          );
+        }
+      }
+
       const queryCategory = nextUrl.searchParams.get('category');
-      if (queryCategory && queryCategory.toUpperCase() === 'ALL') {
-        return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+      if (queryCategory !== null) {
+        const trimmedCategory = queryCategory.trim();
+        const lowerCategory = trimmedCategory.toLowerCase();
+        if (!trimmedCategory || lowerCategory === 'all') {
+          return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+        }
+        if (KNOWN_CATEGORIES.has(lowerCategory)) {
+          const normCat = normalizeCategoryKey(lowerCategory);
+          if (normCat !== queryCategory) {
+            return NextResponse.redirect(
+              buildSameHostRedirect('/', `?category=${encodeURIComponent(normCat)}`),
+              301
+            );
+          }
+        }
       }
 
       // Strip tracking noise params on homepage
@@ -237,6 +288,10 @@ export async function middleware(request: NextRequest) {
           return NextResponse.redirect(target, 301);
         }
       }
+    } else if (rawPath === '/' && !nextUrl.searchParams.get('search')?.trim()) {
+      const target = buildSameHostRedirect('/', nextUrl.search);
+      target.searchParams.delete('search');
+      return NextResponse.redirect(target, 301);
     }
   }
 
