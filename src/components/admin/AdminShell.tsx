@@ -76,7 +76,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ children }) => {
           className="text-sm font-bold tracking-tight text-neutral-900 whitespace-nowrap no-underline"
           style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
-          Rajasthan Vacancy Admin
+          sarkarivacancynews.com Admin
         </Link>
         {onNavigate && (
           <button
@@ -156,7 +156,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ children }) => {
               <span>सुरक्षित एडमिन डैशबोर्ड (Protected Admin Panel)</span>
             </div>
             <h1 className="text-xl font-bold text-neutral-900 tracking-tight">
-              Rajasthan Vacancy Admin (/admin)
+              sarkarivacancynews.com Admin (/admin)
             </h1>
             <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
               नई पोस्ट जोड़ने, एडिट/डिलीट करने और JSON/Markdown जनरेट करने के लिए अपना एडमिन पासवर्ड/पिन दर्ज करें।

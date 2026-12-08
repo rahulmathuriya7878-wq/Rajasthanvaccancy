@@ -206,17 +206,11 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
         <div className="space-y-5">
           <div className="pt-1 pb-1 space-y-2">
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-              Rajasthan Vacancy 2026
+              Sarkari <span className="text-[#15803d]">Vacancy News</span>
             </h1>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-4xl">
               सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।
             </p>
-            <div className="inline-flex items-start sm:items-center gap-2 text-[11px] sm:text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#15803d] shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" />
-              <span>
-                <strong>स्वतंत्र सूचना पोर्टल:</strong> यह कोई आधिकारिक सरकारी वेबसाइट नहीं है। आवेदन से पूर्व प्रत्येक पोस्ट में दिए गए मूल सरकारी पोर्टल लिंक से विवरण अवश्य सत्यापित करें।
-              </span>
-            </div>
           </div>
 
           <FastUpdatesGrid

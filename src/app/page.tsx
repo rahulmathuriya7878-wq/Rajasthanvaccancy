@@ -40,28 +40,28 @@ const CATEGORY_TITLES: Record<string, string> = {
 
 const POLICY_META: Record<string, { title: string; desc: string; noindex?: boolean }> = {
   about: {
-    title: 'About Us (हमारे बारे में) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy (rajasthanvacancy.online) के बारे में जानें: राजस्थान एवं केंद्र सरकार की सभी भर्तियों, एडमिट कार्ड, रिजल्ट व सरकारी योजनाओं की सटीक जानकारी।',
+    title: 'About Us (हमारे बारे में) - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com के बारे में जानें: राजस्थान एवं केंद्र सरकार की सभी भर्तियों, एडमिट कार्ड, रिजल्ट व सरकारी योजनाओं की सटीक जानकारी।',
   },
   contact: {
-    title: 'Contact Us (संपर्क करें) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy टीम से संपर्क करें: किसी भर्ती अपडेट, त्रुटि सुधार या सुझाव के लिए आधिकारिक ईमेल व सहायता माध्यम।',
+    title: 'Contact Us (संपर्क करें) - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com टीम से संपर्क करें: किसी भर्ती अपडेट, त्रुटि सुधार या सुझाव के लिए आधिकारिक ईमेल व सहायता माध्यम।',
   },
   privacy: {
-    title: 'Privacy Policy (गोपनीयता नीति) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy गोपनीयता नीति: उपयोगकर्ता की गोपनीयता, ब्राउज़र स्टोरेज, कुकीज़ तथा Google AdSense विज्ञापन मानकों की पूरी जानकारी।',
+    title: 'Privacy Policy (गोपनीयता नीति) - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com गोपनीयता नीति: उपयोगकर्ता की गोपनीयता, ब्राउज़र स्टोरेज, कुकीज़ तथा Google AdSense विज्ञापन मानकों की पूरी जानकारी।',
   },
   terms: {
-    title: 'Terms & Conditions (नियम एवं शर्तें) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy पोर्टल के उपयोग की नियम एवं शर्तें। आधिकारिक वेबसाइट सत्यापन व सामग्री उपयोग दिशा-निर्देश।',
+    title: 'Terms & Conditions (नियम एवं शर्तें) - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com पोर्टल के उपयोग की नियम एवं शर्तें। आधिकारिक वेबसाइट सत्यापन व सामग्री उपयोग दिशा-निर्देश।',
   },
   disclaimer: {
-    title: 'Disclaimer (अस्वीकरण) - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy अस्वीकरण: यह एक स्वतंत्र सूचनात्मक रोजगार समाचार पोर्टल है, किसी सरकारी संस्था से संबद्ध नहीं है।',
+    title: 'Disclaimer (अस्वीकरण) - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com अस्वीकरण: यह एक स्वतंत्र सूचनात्मक रोजगार समाचार पोर्टल है, किसी सरकारी संस्था से संबद्ध नहीं है।',
   },
   sitemap: {
-    title: 'HTML Sitemap Directory - Rajasthan Vacancy 2026',
-    desc: 'Rajasthan Vacancy 2026 पोर्टल के सभी सक्रिय पेज, श्रेणियां एवं पोस्ट्स की सूची।',
+    title: 'HTML Sitemap Directory - sarkarivacancynews.com',
+    desc: 'sarkarivacancynews.com पोर्टल के सभी सक्रिय पेज, श्रेणियां एवं पोस्ट्स की सूची।',
   },
 };
 
@@ -128,7 +128,7 @@ export async function generateMetadata({
       alternates: { canonical },
       robots: pMeta.noindex ? { index: false, follow: true } : INDEXABLE_ROBOTS,
       openGraph: {
-        siteName: 'Rajasthan Vacancy',
+        siteName: 'sarkarivacancynews.com',
         locale: 'hi_IN',
         type: 'website',
         title: pMeta.title,
@@ -151,7 +151,7 @@ export async function generateMetadata({
     );
     if (matched) {
       const postTitle = matched.titleHi || matched.title;
-      const title = `${postTitle} - Rajasthan Vacancy 2026`;
+      const title = `${postTitle} - sarkarivacancynews.com`;
       const isAdmitPost = matched.category === 'admit_card' || matched.status === 'admit_card_out';
       const isResultPost = matched.category === 'result' || matched.status === 'result_declared';
       const fallbackDesc = isAdmitPost
@@ -169,7 +169,7 @@ export async function generateMetadata({
         alternates: { canonical },
         robots: INDEXABLE_ROBOTS,
         openGraph: {
-          siteName: 'Rajasthan Vacancy',
+          siteName: 'sarkarivacancynews.com',
           locale: 'hi_IN',
           title,
           description,
@@ -188,19 +188,19 @@ export async function generateMetadata({
 
     if (REMOVED_STATIC_VACANCY_IDS.has(vacancyParam.toLowerCase())) {
       return {
-        title: 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026',
+        title: 'पोस्ट उपलब्ध नहीं है (404) - sarkarivacancynews.com',
       };
     }
 
     return {
-      title: 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026',
+      title: 'पोस्ट उपलब्ध नहीं है (404) - sarkarivacancynews.com',
       robots: { index: false, follow: true },
     };
   }
 
   if (categoryParam && categoryParam.toUpperCase() !== 'ALL') {
     const normCat = normalizeBreadcrumbCategoryKey(categoryParam);
-    const catTitle = `${CATEGORY_TITLES[normCat] || getBreadcrumbCategoryLabel(normCat, 'hi')} - Rajasthan Vacancy`;
+    const catTitle = `${CATEGORY_TITLES[normCat] || getBreadcrumbCategoryLabel(normCat, 'hi')} - sarkarivacancynews.com`;
     const catDesc = `सभी ${getBreadcrumbCategoryLabel(normCat, 'hi')} की नवीनतम सूची, ऑनलाइन आवेदन, महत्वपूर्ण तिथियां व आधिकारिक अधिसूचना पीडीएफ यहां देखें।`;
     const canonical = `${CANONICAL_ORIGIN}/?category=${encodeURIComponent(normCat)}`;
     return {
@@ -209,7 +209,7 @@ export async function generateMetadata({
       alternates: { canonical },
       robots: INDEXABLE_ROBOTS,
       openGraph: {
-        siteName: 'Rajasthan Vacancy',
+        siteName: 'sarkarivacancynews.com',
         locale: 'hi_IN',
         type: 'website',
         title: catTitle,
@@ -227,26 +227,26 @@ export async function generateMetadata({
   }
 
   return {
-    title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+    title: 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
     description:
-      'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
+      'sarkarivacancynews.com: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
     alternates: { canonical: `${CANONICAL_ORIGIN}/` },
     robots: INDEXABLE_ROBOTS,
     openGraph: {
-      siteName: 'Rajasthan Vacancy',
+      siteName: 'sarkarivacancynews.com',
       locale: 'hi_IN',
       type: 'website',
-      title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+      title: 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
       description:
-        'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
+        'sarkarivacancynews.com: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
       url: `${CANONICAL_ORIGIN}/`,
       images: [{ url: `${CANONICAL_ORIGIN}/og-preview.png` }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+      title: 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
       description:
-        'Rajasthan Vacancy 2026: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
+        'sarkarivacancynews.com: सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।',
       images: [`${CANONICAL_ORIGIN}/og-preview.png`],
     },
   };
@@ -352,12 +352,12 @@ export default async function HomePage({
       inLanguage: 'hi-IN',
       author: {
         '@type': 'Organization',
-        name: 'Rajasthan Vacancy Editorial Team',
+        name: 'sarkarivacancynews.com Editorial Team',
         url: `${CANONICAL_ORIGIN}/?policy=about`,
       },
       publisher: {
         '@type': 'Organization',
-        name: 'Rajasthan Vacancy',
+        name: 'sarkarivacancynews.com',
         url: `${CANONICAL_ORIGIN}/`,
         logo: {
           '@type': 'ImageObject',
@@ -388,8 +388,8 @@ export default async function HomePage({
       ? `${CANONICAL_ORIGIN}/?category=${encodeURIComponent(normalizedCat)}`
       : `${CANONICAL_ORIGIN}/`;
     const pageTitle = normalizedCat
-      ? `${CATEGORY_TITLES[normalizedCat] || getBreadcrumbCategoryLabel(normalizedCat, 'hi')} - Rajasthan Vacancy`
-      : 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
+      ? `${CATEGORY_TITLES[normalizedCat] || getBreadcrumbCategoryLabel(normalizedCat, 'hi')} - sarkarivacancynews.com`
+      : 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
     ssrPageEntityJson = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

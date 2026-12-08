@@ -41,12 +41,12 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-            {isHi ? 'गोपनीयता नीति (Privacy Policy) – Rajasthan Vacancy' : 'Privacy Policy – Rajasthan Vacancy'}
+            {isHi ? 'गोपनीयता नीति (Privacy Policy) – sarkarivacancynews.com' : 'Privacy Policy – sarkarivacancynews.com'}
           </h1>
           <p className="text-xs text-slate-600 font-medium">
             {isHi
-              ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://rajasthanvacancy.online'
-              : 'Last Updated: 28 November 2026 | https://rajasthanvacancy.online'}
+              ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://sarkarivacancynews.com'
+              : 'Last Updated: 28 November 2026 | https://sarkarivacancynews.com'}
           </p>
         </div>
       </header>
@@ -55,8 +55,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
         <section className="space-y-2">
           <p>
             {isHi
-              ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) पर हमारे सभी पाठकों और विज़िटर्स की गोपनीयता (Privacy) हमारे लिए सर्वोच्च प्राथमिकता है। इस गोपनीयता नीति में विस्तार से बताया गया है कि हमारी वेबसाइट किस प्रकार की जानकारी एकत्र करती है, कुकीज़ व Google AdSense विज्ञापन सेवाओं का उपयोग कैसे किया जाता है, और उपयोगकर्ताओं के पास अपनी गोपनीयता नियंत्रित करने के कौन-से अधिकार हैं।'
-              : 'At Rajasthan Vacancy (https://rajasthanvacancy.online), the privacy of our visitors is our top priority. This Privacy Policy explains what information we collect, how cookies and Google AdSense advertising services work, and how you can control your privacy preferences.'}
+              ? 'sarkarivacancynews.com (https://sarkarivacancynews.com) पर हमारे सभी पाठकों और विज़िटर्स की गोपनीयता (Privacy) हमारे लिए सर्वोच्च प्राथमिकता है। इस गोपनीयता नीति में विस्तार से बताया गया है कि हमारी वेबसाइट किस प्रकार की जानकारी एकत्र करती है, कुकीज़ व Google AdSense विज्ञापन सेवाओं का उपयोग कैसे किया जाता है, और उपयोगकर्ताओं के पास अपनी गोपनीयता नियंत्रित करने के कौन-से अधिकार हैं।'
+              : 'At sarkarivacancynews.com (https://sarkarivacancynews.com), the privacy of our visitors is our top priority. This Privacy Policy explains what information we collect, how cookies and Google AdSense advertising services work, and how you can control your privacy preferences.'}
           </p>
         </section>
 
@@ -84,8 +84,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </h2>
           <p>
             {isHi
-              ? 'अन्य मानक वेबसाइटों की तरह, Rajasthan Vacancy सर्वर लॉग फ़ाइलों एवं Google Analytics / Google Tag Manager का उपयोग करती है। इनमें इंटरनेट प्रोटोकॉल (IP) पता, ब्राउज़र का प्रकार, डिवाइस श्रेणी, रेफरिंग/एग्जिट पेज, दिनांक व समय और विज़िट किए गए पेजों की संख्या जैसी सामान्य गैर-व्यक्तिगत तकनीकी जानकारी शामिल होती है। इसका उपयोग केवल वेबसाइट की गति, सुरक्षा और पाठक अनुभव बेहतर बनाने के लिए किया जाता है।'
-              : 'Like standard websites, Rajasthan Vacancy uses log files and Google Analytics / Tag Manager to measure site performance, traffic trends, and security. Collected technical metrics (browser type, device type, timestamps, referring pages) are not linked to personally identifiable information.'}
+              ? 'अन्य मानक वेबसाइटों की तरह, sarkarivacancynews.com सर्वर लॉग फ़ाइलों एवं Google Analytics / Google Tag Manager का उपयोग करती है। इनमें इंटरनेट प्रोटोकॉल (IP) पता, ब्राउज़र का प्रकार, डिवाइस श्रेणी, रेफरिंग/एग्जिट पेज, दिनांक व समय और विज़िट किए गए पेजों की संख्या जैसी सामान्य गैर-व्यक्तिगत तकनीकी जानकारी शामिल होती है। इसका उपयोग केवल वेबसाइट की गति, सुरक्षा और पाठक अनुभव बेहतर बनाने के लिए किया जाता है।'
+              : 'Like standard websites, sarkarivacancynews.com uses log files and Google Analytics / Tag Manager to measure site performance, traffic trends, and security. Collected technical metrics (browser type, device type, timestamps, referring pages) are not linked to personally identifiable information.'}
           </p>
         </section>
 
@@ -108,8 +108,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </h2>
           <p>
             {isHi
-              ? 'Google हमारी वेबसाइट पर एक तृतीय-पक्ष विज्ञापन विक्रेता (Third-Party Vendor) के रूप में विज्ञापन प्रदर्शित करता है। Google तथा अन्य तृतीय-पक्ष विक्रेता https://rajasthanvacancy.online अथवा इंटरनेट की अन्य वेबसाइटों पर आपकी पिछली विज़िट के आधार पर प्रासंगिक विज्ञापन दिखाने के लिए विज्ञापन कुकीज़ (जिसमें Google DoubleClick / DART Cookie शामिल है) का उपयोग करते हैं।'
-              : 'Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to https://rajasthanvacancy.online or other websites on the Internet. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to our site and/or other sites.'}
+              ? 'Google हमारी वेबसाइट पर एक तृतीय-पक्ष विज्ञापन विक्रेता (Third-Party Vendor) के रूप में विज्ञापन प्रदर्शित करता है। Google तथा अन्य तृतीय-पक्ष विक्रेता https://sarkarivacancynews.com अथवा इंटरनेट की अन्य वेबसाइटों पर आपकी पिछली विज़िट के आधार पर प्रासंगिक विज्ञापन दिखाने के लिए विज्ञापन कुकीज़ (जिसमें Google DoubleClick / DART Cookie शामिल है) का उपयोग करते हैं।'
+              : 'Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to https://sarkarivacancynews.com or other websites on the Internet. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to our site and/or other sites.'}
           </p>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>
@@ -199,8 +199,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </ul>
           <p className="text-xs text-slate-600">
             {isHi
-              ? 'नोट: Rajasthan Vacancy का तृतीय-पक्ष विज्ञापनदाताओं द्वारा उपयोग की जाने वाली कुकीज़ पर सीधा नियंत्रण नहीं होता है।'
-              : 'Note: Rajasthan Vacancy has no direct access to or control over cookies set by third-party advertisers.'}
+              ? 'नोट: sarkarivacancynews.com का तृतीय-पक्ष विज्ञापनदाताओं द्वारा उपयोग की जाने वाली कुकीज़ पर सीधा नियंत्रण नहीं होता है।'
+              : 'Note: sarkarivacancynews.com has no direct access to or control over cookies set by third-party advertisers.'}
           </p>
         </section>
 
@@ -223,7 +223,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </h2>
           <p>
             {isHi
-              ? 'Rajasthan Vacancy की गोपनीयता नीति हमारे लेखों में दिए गए बाहरी आधिकारिक सरकारी पोर्टल्स (जैसे sso.rajasthan.gov.in, rpsc.rajasthan.gov.in, rssb.rajasthan.gov.in, ssc.gov.in) या अन्य विज्ञापनदाताओं पर लागू नहीं होती है। किसी भी बाहरी वेबसाइट पर आवेदन करने से पहले उनकी आधिकारिक गोपनीयता नीति अवश्य पढ़ें।'
+              ? 'sarkarivacancynews.com की गोपनीयता नीति हमारे लेखों में दिए गए बाहरी आधिकारिक सरकारी पोर्टल्स (जैसे sso.rajasthan.gov.in, rpsc.rajasthan.gov.in, rssb.rajasthan.gov.in, ssc.gov.in) या अन्य विज्ञापनदाताओं पर लागू नहीं होती है। किसी भी बाहरी वेबसाइट पर आवेदन करने से पहले उनकी आधिकारिक गोपनीयता नीति अवश्य पढ़ें।'
               : 'This Privacy Policy does not apply to external official government portals or other advertisers linked from our articles. Please review the respective privacy policies of those external websites.'}
           </p>
         </section>
@@ -235,8 +235,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </h2>
           <p>
             {isHi
-              ? 'Rajasthan Vacancy जानबूझकर 13 वर्ष से कम आयु के बच्चों से कोई भी व्यक्तिगत पहचान योग्य जानकारी एकत्र नहीं करती है। यदि किसी अभिभावक को लगता है कि उनके बच्चे ने हमें कोई व्यक्तिगत जानकारी ईमेल की है, तो कृपया तुरंत सूचित करें ताकि हम उसे अविलंब हटा सकें।'
-              : 'Rajasthan Vacancy does not knowingly collect any personally identifiable information from children under the age of 13. If a parent believes such information was shared, please contact us immediately for prompt removal.'}
+              ? 'sarkarivacancynews.com जानबूझकर 13 वर्ष से कम आयु के बच्चों से कोई भी व्यक्तिगत पहचान योग्य जानकारी एकत्र नहीं करती है। यदि किसी अभिभावक को लगता है कि उनके बच्चे ने हमें कोई व्यक्तिगत जानकारी ईमेल की है, तो कृपया तुरंत सूचित करें ताकि हम उसे अविलंब हटा सकें।'
+              : 'sarkarivacancynews.com does not knowingly collect any personally identifiable information from children under the age of 13. If a parent believes such information was shared, please contact us immediately for prompt removal.'}
           </p>
         </section>
 
@@ -247,8 +247,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ lang, onBack }) =>
           </h2>
           <p>
             {isHi
-              ? 'हमारी वेबसाइट https://rajasthanvacancy.online का उपयोग करके आप हमारी इस गोपनीयता नीति और इसकी शर्तों से सहमत होते हैं। नीति में किया गया कोई भी अद्यतन इसी पृष्ठ पर नवीनतम तिथि के साथ प्रकाशित किया जाएगा।'
-              : 'By using https://rajasthanvacancy.online, you consent to our Privacy Policy and agree to its terms. Any updates to this policy will be posted clearly on this page with a revised date.'}
+              ? 'हमारी वेबसाइट https://sarkarivacancynews.com का उपयोग करके आप हमारी इस गोपनीयता नीति और इसकी शर्तों से सहमत होते हैं। नीति में किया गया कोई भी अद्यतन इसी पृष्ठ पर नवीनतम तिथि के साथ प्रकाशित किया जाएगा।'
+              : 'By using https://sarkarivacancynews.com, you consent to our Privacy Policy and agree to its terms. Any updates to this policy will be posted clearly on this page with a revised date.'}
           </p>
         </section>
 

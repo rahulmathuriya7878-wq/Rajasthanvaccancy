@@ -3,9 +3,13 @@ import {
   deleteDoc,
   doc,
   getDoc,
+  getDocs,
+  limit,
   onSnapshot,
+  query,
   serverTimestamp,
   setDoc,
+  type QuerySnapshot,
   type Unsubscribe,
 } from 'firebase/firestore';
 import { auth, db, handleFirestoreError, OperationType } from '../lib/firebase';
@@ -202,6 +206,129 @@ export function mapVacancyToFirestoreJobDoc(
   };
 }
 
+const CLOUD_QUERY_LIMIT = 200;
+
+function parseJobsSnapshot(snapshot: QuerySnapshot): Record<string, VacancyItem> {
+  const nextJobs: Record<string, VacancyItem> = {};
+  snapshot.forEach((docSnap) => {
+    const raw = docSnap.data();
+    const jobId = typeof raw.jobId === 'string' ? raw.jobId : docSnap.id;
+    if (!jobId) return;
+
+    if (raw.payload && typeof raw.payload === 'object') {
+      const decoded = decodeValueFromFirestore(raw.payload) as VacancyItem;
+      if (decoded && typeof decoded === 'object') {
+        nextJobs[jobId] = {
+          ...decoded,
+          id: jobId,
+          title: typeof raw.title === 'string' && raw.title ? raw.title : decoded.title,
+          titleHi: typeof raw.titleHi === 'string' && raw.titleHi ? raw.titleHi : decoded.titleHi,
+          category: sanitizeCategory(typeof raw.category === 'string' ? raw.category : decoded.category),
+        };
+      }
+    }
+  });
+  return nextJobs;
+}
+
+function parseOverridesSnapshot(snapshot: QuerySnapshot): {
+  overrides: Record<string, VacancyItem>;
+  deletedIds: string[];
+} {
+  const overrides: Record<string, VacancyItem> = {};
+  const deletedIds: string[] = [];
+
+  snapshot.forEach((docSnap) => {
+    const raw = docSnap.data();
+    const vacancyId = typeof raw.vacancyId === 'string' ? raw.vacancyId : docSnap.id;
+    if (!vacancyId) return;
+
+    if (raw.isDeleted === true) {
+      deletedIds.push(vacancyId);
+      return;
+    }
+
+    if (raw.payload && typeof raw.payload === 'object') {
+      const decoded = decodeValueFromFirestore(raw.payload) as VacancyItem;
+      if (decoded && typeof decoded === 'object') {
+        overrides[vacancyId] = {
+          ...decoded,
+          id: vacancyId,
+        };
+      }
+    }
+  });
+
+  return { overrides, deletedIds };
+}
+
+function mergeJobsAndOverrides(
+  jobsMap: Record<string, VacancyItem>,
+  overridesMap: Record<string, VacancyItem>,
+  deletedIdsList: string[]
+): CloudVacancyOverridesMap {
+  const mergedOverrides: Record<string, VacancyItem> = {
+    ...overridesMap,
+    ...jobsMap,
+  };
+  const deletedSet = new Set(deletedIdsList);
+  for (const delId of deletedSet) {
+    delete mergedOverrides[delId];
+  }
+  return {
+    overrides: mergedOverrides,
+    deletedIds: Array.from(deletedSet),
+  };
+}
+
+export async function fetchVacancyOverridesOnce(): Promise<CloudVacancyOverridesMap | null> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return null;
+  }
+
+  let jobsMap: Record<string, VacancyItem> = {};
+  let overridesMap: Record<string, VacancyItem> = {};
+  let deletedIdsList: string[] = [];
+
+  try {
+    const jobsQuery = query(collection(db, JOBS_COLLECTION), limit(CLOUD_QUERY_LIMIT));
+    const jobsSnap = await getDocs(jobsQuery);
+    jobsMap = parseJobsSnapshot(jobsSnap);
+  } catch (error) {
+    const msg = error instanceof Error ? error.message.toLowerCase() : String(error).toLowerCase();
+    if (msg.includes('unavailable') || msg.includes('offline') || msg.includes('network')) {
+      return null;
+    }
+    try {
+      handleFirestoreError(error, OperationType.LIST, JOBS_COLLECTION);
+    } catch {
+      return null;
+    }
+  }
+
+  try {
+    const overridesQuery = query(
+      collection(db, VACANCY_OVERRIDES_COLLECTION),
+      limit(CLOUD_QUERY_LIMIT)
+    );
+    const overridesSnap = await getDocs(overridesQuery);
+    const parsed = parseOverridesSnapshot(overridesSnap);
+    overridesMap = parsed.overrides;
+    deletedIdsList = parsed.deletedIds;
+  } catch (error) {
+    const msg = error instanceof Error ? error.message.toLowerCase() : String(error).toLowerCase();
+    if (!msg.includes('unavailable') && !msg.includes('offline') && !msg.includes('network')) {
+      try {
+        handleFirestoreError(error, OperationType.LIST, VACANCY_OVERRIDES_COLLECTION);
+      } catch {
+        // Fall back to whatever jobs were loaded
+      }
+    }
+  }
+
+  return mergeJobsAndOverrides(jobsMap, overridesMap, deletedIdsList);
+}
+
 export function subscribeVacancyOverrides(
   onUpdate: (data: CloudVacancyOverridesMap) => void,
   onError?: (err: Error) => void
@@ -211,44 +338,14 @@ export function subscribeVacancyOverrides(
   let deletedIdsList: string[] = [];
 
   const emitMerged = () => {
-    const mergedOverrides: Record<string, VacancyItem> = {
-      ...overridesMap,
-      ...jobsMap,
-    };
-    const deletedSet = new Set(deletedIdsList);
-    for (const delId of deletedSet) {
-      delete mergedOverrides[delId];
-    }
-    onUpdate({
-      overrides: mergedOverrides,
-      deletedIds: Array.from(deletedSet),
-    });
+    onUpdate(mergeJobsAndOverrides(jobsMap, overridesMap, deletedIdsList));
   };
 
-  const jobsColRef = collection(db, JOBS_COLLECTION);
+  const jobsQuery = query(collection(db, JOBS_COLLECTION), limit(CLOUD_QUERY_LIMIT));
   const unsubJobs = onSnapshot(
-    jobsColRef,
+    jobsQuery,
     (snapshot) => {
-      const nextJobs: Record<string, VacancyItem> = {};
-      snapshot.forEach((docSnap) => {
-        const raw = docSnap.data();
-        const jobId = typeof raw.jobId === 'string' ? raw.jobId : docSnap.id;
-        if (!jobId) return;
-
-        if (raw.payload && typeof raw.payload === 'object') {
-          const decoded = decodeValueFromFirestore(raw.payload) as VacancyItem;
-          if (decoded && typeof decoded === 'object') {
-            nextJobs[jobId] = {
-              ...decoded,
-              id: jobId,
-              title: typeof raw.title === 'string' && raw.title ? raw.title : decoded.title,
-              titleHi: typeof raw.titleHi === 'string' && raw.titleHi ? raw.titleHi : decoded.titleHi,
-              category: sanitizeCategory(typeof raw.category === 'string' ? raw.category : decoded.category),
-            };
-          }
-        }
-      });
-      jobsMap = nextJobs;
+      jobsMap = parseJobsSnapshot(snapshot);
       emitMerged();
     },
     (error) => {
@@ -260,36 +357,16 @@ export function subscribeVacancyOverrides(
     }
   );
 
-  const overridesColRef = collection(db, VACANCY_OVERRIDES_COLLECTION);
+  const overridesQuery = query(
+    collection(db, VACANCY_OVERRIDES_COLLECTION),
+    limit(CLOUD_QUERY_LIMIT)
+  );
   const unsubOverrides = onSnapshot(
-    overridesColRef,
+    overridesQuery,
     (snapshot) => {
-      const nextOverrides: Record<string, VacancyItem> = {};
-      const nextDeleted: string[] = [];
-
-      snapshot.forEach((docSnap) => {
-        const raw = docSnap.data();
-        const vacancyId = typeof raw.vacancyId === 'string' ? raw.vacancyId : docSnap.id;
-        if (!vacancyId) return;
-
-        if (raw.isDeleted === true) {
-          nextDeleted.push(vacancyId);
-          return;
-        }
-
-        if (raw.payload && typeof raw.payload === 'object') {
-          const decoded = decodeValueFromFirestore(raw.payload) as VacancyItem;
-          if (decoded && typeof decoded === 'object') {
-            nextOverrides[vacancyId] = {
-              ...decoded,
-              id: vacancyId,
-            };
-          }
-        }
-      });
-
-      overridesMap = nextOverrides;
-      deletedIdsList = nextDeleted;
+      const parsed = parseOverridesSnapshot(snapshot);
+      overridesMap = parsed.overrides;
+      deletedIdsList = parsed.deletedIds;
       emitMerged();
     },
     (error) => {

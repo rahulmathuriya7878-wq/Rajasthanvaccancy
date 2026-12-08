@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { ADMIN_SESSION_COOKIE, verifyAdminSessionToken } from '@/lib/adminSessionEdge';
 
 const CANONICAL_ORIGIN = (() => {
-  const fallback = 'https://rajasthanvacancy.online';
+  const fallback = 'https://sarkarivacancynews.com';
   const raw = (process.env.NEXT_PUBLIC_SITE_URL || '').trim().replace(/\/+$/, '');
   if (!raw) return fallback;
   try {
@@ -49,6 +49,7 @@ const KNOWN_CATEGORIES = new Set([
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
+  'rajasthan-whatsapp-e-mitra-2026',
   'ugc-net-december-2026-admit-card',
   'rajasthan-home-guard-recruitment-2026',
   'up-police-si-recruitment-2026',
@@ -175,11 +176,11 @@ export async function middleware(request: NextRequest) {
     return NextResponse.redirect(buildSameHostRedirect('/', nextUrl.search), 301);
   }
 
-  let canonicalHost = 'rajasthanvacancy.online';
+  let canonicalHost = 'sarkarivacancynews.com';
   try {
     canonicalHost = new URL(CANONICAL_ORIGIN).hostname.toLowerCase();
   } catch {
-    canonicalHost = 'rajasthanvacancy.online';
+    canonicalHost = 'sarkarivacancynews.com';
   }
   const alternateHost = canonicalHost.startsWith('www.')
     ? canonicalHost.slice(4)

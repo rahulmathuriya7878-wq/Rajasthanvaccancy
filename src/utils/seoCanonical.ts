@@ -7,11 +7,11 @@
  * 2. Unifies URL formats: canonicalizes ?vacancy=id across sitemaps, RSS, pushState, and social shares.
  * 3. Sanitizes tracking parameters (utm_*, fbclid, gclid, etc.) from canonical links.
  * 4. Ensures exactly one <link rel="canonical"> tag in <head>.
- * 5. Enforces the single authoritative production domain from NEXT_PUBLIC_SITE_URL (default: https://rajasthanvacancy.online).
+ * 5. Enforces the single authoritative production domain from NEXT_PUBLIC_SITE_URL (default: https://sarkarivacancynews.com).
  */
 
 function resolveProductionOrigin(raw?: string): string {
-  const fallback = 'https://rajasthanvacancy.online';
+  const fallback = 'https://sarkarivacancynews.com';
   const trimmed = (raw || '').trim().replace(/\/+$/, '');
   if (!trimmed) return fallback;
   const candidate = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;

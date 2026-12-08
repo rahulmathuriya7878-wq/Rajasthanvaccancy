@@ -32,7 +32,7 @@ export function useDynamicJobSchema({
       (isHi
         ? vacancy.briefSummaryHi || vacancy.descriptionHi
         : vacancy.briefSummary || vacancy.description) ||
-      `${title} - Rajasthan Vacancy 2026`;
+      `${title} - sarkarivacancynews.com`;
 
     const { datePosted, validThrough } = resolveJobSchemaDates(vacancy);
     const orgName =
@@ -54,12 +54,12 @@ export function useDynamicJobSchema({
           dateModified: datePosted,
           author: {
             '@type': 'Organization',
-            name: 'Rajasthan Vacancy Editorial Team',
+            name: 'sarkarivacancynews.com Editorial Team',
             url: `${baseOrigin}/`,
           },
           publisher: {
             '@type': 'Organization',
-            name: 'Rajasthan Vacancy',
+            name: 'sarkarivacancynews.com',
             url: `${baseOrigin}/`,
           },
           mainEntityOfPage: {

@@ -7,7 +7,7 @@ import { DEFAULT_PRODUCTION_ORIGIN as SITE_URL } from '@/utils/seoCanonical';
 const CANONICAL_URL = `${SITE_URL}/photo-signature-resize-tool`;
 
 export const metadata: Metadata = {
-  title: 'Photo & Signature Resize Tool Online Free (20KB, 50KB) - SSC, UPSC, RPSC, RSSB | Rajasthan Vacancy',
+  title: 'Photo & Signature Resize Tool Online Free (20KB, 50KB) - SSC, UPSC, RPSC, RSSB | sarkarivacancynews.com',
   description:
     'Free online Photo and Signature Resize Tool for Rajasthan RPSC, RSSB, SSO, REET, SSC, UPSC and Railway forms. Resize passport photo to 20KB–50KB and signature to 10KB–20KB instantly in your browser.',
   keywords: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'hi_IN',
     url: CANONICAL_URL,
-    siteName: 'Rajasthan Vacancy',
+    siteName: 'sarkarivacancynews.com',
     title: 'Photo & Signature Resize Tool Online Free — SSC, UPSC, Rajasthan Exams',
     description:
       'सरकारी नौकरी फॉर्म (RPSC, RSSB, SSO, SSC, UPSC, Railway) के लिए पासपोर्ट फोटो और हस्ताक्षर का सटीक साइज़ (KB व Pixel) तुरंत बनाएं।',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Photo & Signature Resize Tool Online Free — Rajasthan Vacancy',
+    title: 'Photo & Signature Resize Tool Online Free — sarkarivacancynews.com',
     description:
       'Resize Passport Photo (20KB–50KB) & Signature (10KB–20KB) for Rajasthan SSO, RPSC, RSSB, SSC, UPSC & Railway forms.',
     images: [`${SITE_URL}/og-preview.png`],
@@ -96,7 +96,7 @@ const TOOL_SCHEMA_JSON_LD = {
     },
     {
       '@type': 'WebApplication',
-      name: 'Rajasthan Vacancy Photo & Signature Resize Tool',
+      name: 'sarkarivacancynews.com Photo & Signature Resize Tool',
       url: CANONICAL_URL,
       applicationCategory: 'UtilitiesApplication',
       operatingSystem: 'All',
@@ -139,7 +139,7 @@ export default function PhotoSignatureResizeToolPage() {
             className="inline-flex items-center gap-1 text-[#15803d] font-semibold hover:underline"
           >
             <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>होम पेज (Rajasthan Vacancy)</span>
+            <span>होम पेज (sarkarivacancynews.com)</span>
           </Link>
           <span aria-hidden="true">/</span>
           <span className="text-slate-700 font-medium">Photo &amp; Signature Resize Tool</span>

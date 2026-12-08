@@ -3,8 +3,8 @@ import type { MetadataRoute } from 'next';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'Rajasthan Vacancy Portal',
-    short_name: 'RajVacancy',
+    name: 'sarkarivacancynews.com Portal',
+    short_name: 'SarkariVacancy',
     description: 'Latest Rajasthan Government Jobs, Admit Cards, Results and Sarkari Yojana Portal.',
     start_url: '/',
     scope: '/',

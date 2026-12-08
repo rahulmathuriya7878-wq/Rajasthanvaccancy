@@ -529,7 +529,7 @@ export const PhotoSignResizeTool: React.FC = () => {
 
       sCtx.fillStyle = '#64748B';
       sCtx.font = '600 22px sans-serif';
-      sCtx.fillText('Rajasthan Vacancy - Passport Photo Printable Sheet (4x6")', 60, 50);
+      sCtx.fillText('sarkarivacancynews.com - Passport Photo Printable Sheet (4x6")', 60, 50);
 
       const cols = 4;
       const rows = 2;

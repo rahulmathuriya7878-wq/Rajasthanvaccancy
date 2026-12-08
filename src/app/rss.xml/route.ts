@@ -8,7 +8,7 @@ export async function GET() {
   const activeVacancies = filterActivePostsWithinDays(INITIAL_VACANCIES);
 
   let rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n`;
-  rss += `  <title>Rajasthan Vacancy 2026 - Sarkari Job Alerts</title>\n`;
+  rss += `  <title>sarkarivacancynews.com - Sarkari Job Alerts</title>\n`;
   rss += `  <link>${baseUrl}/</link>\n`;
   rss += `  <description>Latest Rajasthan Government Job Notifications, Admit Cards, Results, and Sarkari Yojana</description>\n`;
   rss += `  <language>hi-IN</language>\n`;

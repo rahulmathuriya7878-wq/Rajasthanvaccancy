@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { AdminShell } from '@/components/admin/AdminShell';
 
 export const metadata: Metadata = {
-  title: 'Admin Workspace — Rajasthan Vacancy',
-  description: 'Protected recruitment publishing and SEO indexing workspace for Rajasthan Vacancy.',
+  title: 'Admin Workspace — sarkarivacancynews.com',
+  description: 'Protected recruitment publishing and SEO indexing workspace for sarkarivacancynews.com.',
   robots: {
     index: false,
     follow: false,

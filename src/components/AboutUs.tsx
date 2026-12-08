@@ -29,12 +29,12 @@ export const AboutUs: React.FC<AboutUsProps> = ({ lang, onBack }) => {
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-            {isHi ? 'हमारे बारे में (About Us) – Rajasthan Vacancy' : 'About Us – Rajasthan Vacancy'}
+            {isHi ? 'हमारे बारे में (About Us) – sarkarivacancynews.com' : 'About Us – sarkarivacancynews.com'}
           </h1>
           <p className="text-xs text-slate-600 font-medium">
             {isHi
-              ? 'https://rajasthanvacancy.online | स्वतंत्र शैक्षणिक एवं करियर सूचना पोर्टल'
-              : 'https://rajasthanvacancy.online | Independent Educational & Career Information Portal'}
+              ? 'https://sarkarivacancynews.com | स्वतंत्र शैक्षणिक एवं करियर सूचना पोर्टल'
+              : 'https://sarkarivacancynews.com | Independent Educational & Career Information Portal'}
           </p>
         </div>
       </header>
@@ -43,8 +43,8 @@ export const AboutUs: React.FC<AboutUsProps> = ({ lang, onBack }) => {
         <section className="space-y-2">
           <p className="text-sm font-medium leading-relaxed text-slate-800">
             {isHi
-              ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) पर आपका स्वागत है। यह राजस्थान और भारत के विद्यार्थियों व प्रतियोगी परीक्षा अभ्यर्थियों के लिए बनाया गया एक स्वतंत्र शैक्षणिक (Educational) एवं करियर सूचना पोर्टल है। हमारी संपादकीय टीम राजस्थान राज्य तथा केंद्र सरकार की भर्तियों, प्रवेश पत्रों, परीक्षा परिणामों और जनकल्याणकारी योजनाओं की आधिकारिक अधिसूचनाओं का विश्लेषण कर उन्हें सरल, स्पष्ट और पठनीय हिंदी में प्रस्तुत करती है।'
-              : 'Welcome to Rajasthan Vacancy (https://rajasthanvacancy.online). We are an independent educational and career information portal dedicated to students and competitive exam aspirants across Rajasthan and India. Our editorial team reviews official recruitment notifications, admit cards, exam results, and public welfare schemes and summarizes them in clear, structured Hindi.'}
+              ? 'sarkarivacancynews.com (https://sarkarivacancynews.com) पर आपका स्वागत है। यह राजस्थान और भारत के विद्यार्थियों व प्रतियोगी परीक्षा अभ्यर्थियों के लिए बनाया गया एक स्वतंत्र शैक्षणिक (Educational) एवं करियर सूचना पोर्टल है। हमारी संपादकीय टीम राजस्थान राज्य तथा केंद्र सरकार की भर्तियों, प्रवेश पत्रों, परीक्षा परिणामों और जनकल्याणकारी योजनाओं की आधिकारिक अधिसूचनाओं का विश्लेषण कर उन्हें सरल, स्पष्ट और पठनीय हिंदी में प्रस्तुत करती है।'
+              : 'Welcome to sarkarivacancynews.com (https://sarkarivacancynews.com). We are an independent educational and career information portal dedicated to students and competitive exam aspirants across Rajasthan and India. Our editorial team reviews official recruitment notifications, admit cards, exam results, and public welfare schemes and summarizes them in clear, structured Hindi.'}
           </p>
         </section>
 
@@ -55,8 +55,8 @@ export const AboutUs: React.FC<AboutUsProps> = ({ lang, onBack }) => {
           </h2>
           <p>
             {isHi
-              ? 'आधिकारिक भर्ती पीडीएफ कई बार 20 से 60 पृष्ठों के जटिल विधिक प्रारूप में होते हैं। Rajasthan Vacancy पर हम RPSC, RSSB (RSMSSB), राजस्थान पुलिस, राजस्थान हाई कोर्ट, SSC, रेलवे (RRB), IBPS एवं केंद्र सरकार के विभागों के मूल नोटिफिकेशन से महत्वपूर्ण बिंदु निकालकर अभ्यर्थियों के लिए आसान सारांश तैयार करते हैं:'
-              : 'Official recruitment PDFs are often lengthy and complex. At Rajasthan Vacancy, we distill key details from RPSC, RSSB (RSMSSB), Rajasthan Police, High Court, SSC, RRB, IBPS, and Central Government notices into easy-to-verify guides:'}
+              ? 'आधिकारिक भर्ती पीडीएफ कई बार 20 से 60 पृष्ठों के जटिल विधिक प्रारूप में होते हैं। sarkarivacancynews.com पर हम RPSC, RSSB (RSMSSB), राजस्थान पुलिस, राजस्थान हाई कोर्ट, SSC, रेलवे (RRB), IBPS एवं केंद्र सरकार के विभागों के मूल नोटिफिकेशन से महत्वपूर्ण बिंदु निकालकर अभ्यर्थियों के लिए आसान सारांश तैयार करते हैं:'
+              : 'Official recruitment PDFs are often lengthy and complex. At sarkarivacancynews.com, we distill key details from RPSC, RSSB (RSMSSB), Rajasthan Police, High Court, SSC, RRB, IBPS, and Central Government notices into easy-to-verify guides:'}
           </p>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>{isHi ? 'नवीनतम राज्य और केंद्र सरकार की भर्ती अधिसूचनाएं, पात्रता व आयु सीमा (Latest Vacancy Notifications)' : 'Latest State & Central Government Vacancy Notifications, Eligibility & Age Limits'}</li>
@@ -118,8 +118,8 @@ export const AboutUs: React.FC<AboutUsProps> = ({ lang, onBack }) => {
             <p>
               <strong>{isHi ? 'महत्वपूर्ण घोषणा:' : 'Important Notice:'}</strong>{' '}
               {isHi
-                ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) एक निजी व स्वतंत्र सूचनात्मक वेबसाइट है। हमारा राजस्थान सरकार, भारत सरकार, RPSC, RSSB या किसी भी सरकारी संस्था से कोई संबंध नहीं है। हम कभी भी किसी अभ्यर्थी से आवेदन शुल्क या नौकरी के नाम पर कोई राशि नहीं लेते।'
-                : 'Rajasthan Vacancy (https://rajasthanvacancy.online) is a private, independent informational website with no affiliation to the Government of Rajasthan, Government of India, RPSC, RSSB, or any recruitment agency. We never collect application fees or money from candidates.'}
+                ? 'sarkarivacancynews.com (https://sarkarivacancynews.com) एक निजी व स्वतंत्र सूचनात्मक वेबसाइट है। हमारा राजस्थान सरकार, भारत सरकार, RPSC, RSSB या किसी भी सरकारी संस्था से कोई संबंध नहीं है। हम कभी भी किसी अभ्यर्थी से आवेदन शुल्क या नौकरी के नाम पर कोई राशि नहीं लेते।'
+                : 'sarkarivacancynews.com (https://sarkarivacancynews.com) is a private, independent informational website with no affiliation to the Government of Rajasthan, Government of India, RPSC, RSSB, or any recruitment agency. We never collect application fees or money from candidates.'}
             </p>
           </div>
         </section>
@@ -132,14 +132,14 @@ export const AboutUs: React.FC<AboutUsProps> = ({ lang, onBack }) => {
           <p>
             {isHi ? (
               <>
-                संपादक / संचालक (Publisher): <strong>Rajasthan Vacancy Editorial Team (Rajasthan, India)</strong>। किसी भी सुझाव, भर्ती सुधार या शिकायत के लिए हमें ईमेल करें:{' '}
+                संपादक / संचालक (Publisher): <strong>sarkarivacancynews.com Editorial Team (Rajasthan, India)</strong>। किसी भी सुझाव, भर्ती सुधार या शिकायत के लिए हमें ईमेल करें:{' '}
                 <a href="mailto:rahulmathuriya7878@gmail.com" className="font-mono font-bold text-emerald-800 hover:underline">
                   rahulmathuriya7878@gmail.com
                 </a>
               </>
             ) : (
               <>
-                Publisher: <strong>Rajasthan Vacancy Editorial Team (Rajasthan, India)</strong>. For suggestions, corrections, or inquiries, email:{' '}
+                Publisher: <strong>sarkarivacancynews.com Editorial Team (Rajasthan, India)</strong>. For suggestions, corrections, or inquiries, email:{' '}
                 <a href="mailto:rahulmathuriya7878@gmail.com" className="font-mono font-bold text-emerald-800 hover:underline">
                   rahulmathuriya7878@gmail.com
                 </a>

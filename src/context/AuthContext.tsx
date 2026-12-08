@@ -201,7 +201,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     } catch (err: any) {
       console.error('Google sign-in error:', err);
       const code = err?.code || '';
-      const currentHost = typeof window !== 'undefined' ? window.location.hostname : 'rajasthanvacancy.online';
+      const currentHost = typeof window !== 'undefined' ? window.location.hostname : 'sarkarivacancynews.com';
       const isInIframe = typeof window !== 'undefined' && window.self !== window.top;
       const msg =
         code === 'auth/unauthorized-domain'

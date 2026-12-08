@@ -18,7 +18,7 @@ export const ContactUs: React.FC<ContactUsProps> = ({ lang, onBack }) => {
   const [submitted, setSubmitted] = useState(false);
 
   const buildMailtoHref = () => {
-    const mailSubject = `[Rajasthan Vacancy] ${subject} - ${name}`;
+    const mailSubject = `[sarkarivacancynews.com] ${subject} - ${name}`;
     const mailBody = `नाम / Name: ${name}\nईमेल / Email: ${email}\nविषय / Subject: ${subject}\n\nसंदेश / Message:\n${message}`;
     return `mailto:rahulmathuriya7878@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
   };
@@ -53,18 +53,18 @@ export const ContactUs: React.FC<ContactUsProps> = ({ lang, onBack }) => {
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-            {isHi ? 'संपर्क करें (Contact Us) – Rajasthan Vacancy' : 'Contact Us – Rajasthan Vacancy'}
+            {isHi ? 'संपर्क करें (Contact Us) – sarkarivacancynews.com' : 'Contact Us – sarkarivacancynews.com'}
           </h1>
           <p className="text-xs text-slate-600 font-medium">
-            {isHi ? 'हमसे संपर्क करें | https://rajasthanvacancy.online' : 'Get in Touch | https://rajasthanvacancy.online'}
+            {isHi ? 'हमसे संपर्क करें | https://sarkarivacancynews.com' : 'Get in Touch | https://sarkarivacancynews.com'}
           </p>
         </div>
       </header>
 
       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-6">
         {isHi
-          ? 'यदि आपके पास Rajasthan Vacancy (https://rajasthanvacancy.online) पर प्रकाशित किसी भर्ती अधिसूचना, परीक्षा तिथि, एडमिट कार्ड, परिणाम, कॉपीराइट/DMCA अनुरोध या गोपनीयता नीति से जुड़ा कोई प्रश्न या त्रुटि सुधार (Correction) सुझाव है, तो आप नीचे दिए गए ईमेल या फ़ॉर्म द्वारा हमसे सीधे संपर्क कर सकते हैं।'
-          : 'If you have any question, correction request, copyright/DMCA notice, or privacy inquiry regarding Rajasthan Vacancy (https://rajasthanvacancy.online), please contact our editorial team using the email or form below.'}
+          ? 'यदि आपके पास sarkarivacancynews.com (https://sarkarivacancynews.com) पर प्रकाशित किसी भर्ती अधिसूचना, परीक्षा तिथि, एडमिट कार्ड, परिणाम, कॉपीराइट/DMCA अनुरोध या गोपनीयता नीति से जुड़ा कोई प्रश्न या त्रुटि सुधार (Correction) सुझाव है, तो आप नीचे दिए गए ईमेल या फ़ॉर्म द्वारा हमसे सीधे संपर्क कर सकते हैं।'
+          : 'If you have any question, correction request, copyright/DMCA notice, or privacy inquiry regarding sarkarivacancynews.com (https://sarkarivacancynews.com), please contact our editorial team using the email or form below.'}
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
@@ -88,10 +88,10 @@ export const ContactUs: React.FC<ContactUsProps> = ({ lang, onBack }) => {
             <div>
               <strong className="block text-slate-900 font-bold">{isHi ? 'वेबसाइट (Website):' : 'Website:'}</strong>
               <a
-                href="https://rajasthanvacancy.online/"
+                href="https://sarkarivacancynews.com/"
                 className="text-sky-700 hover:underline break-all font-medium"
               >
-                https://rajasthanvacancy.online
+                https://sarkarivacancynews.com
               </a>
             </div>
           </div>

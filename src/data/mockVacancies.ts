@@ -184,7 +184,7 @@ export const KALI_BAI_SCOOTY_YOJANA_2026_FULL_VACANCY: VacancyItem = {
     '#HigherEducationRajasthan',
     '#SSORajasthan',
     '#ScootyDistribution2026',
-    '#RajasthanVacancy2026',
+    '#SarkariVacancyNews',
     '#SarkariResult'
   ],
   yojanaOverview: {

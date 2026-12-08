@@ -2,7 +2,8 @@
 
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import type { CloudSyncResult } from '../services/vacancyCloudSync';
+import type { CloudSyncResult, CloudVacancyOverridesMap } from '../services/vacancyCloudSync';
+import { useAuth } from './AuthContext';
 import { buildCanonicalUrl, applyCanonicalTag, getCanonicalOrigin } from '../utils/seoCanonical';
 import { useDynamicBreadcrumbSchema } from '../hooks/useDynamicBreadcrumbSchema';
 import { useDynamicJobSchema } from '../hooks/useDynamicJobSchema';
@@ -74,6 +75,7 @@ const PortalContext = createContext<PortalContextType | null>(null);
 export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const pathname = usePathname();
   const router = useRouter();
+  const { isCloudAdmin } = useAuth();
   const isHomeRoute = !pathname || pathname === '/';
   const [lang] = useState<LanguageMode>('hi');
   const [deletedIds, setDeletedIds] = useState<string[]>([]);
@@ -292,78 +294,105 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     };
   }, []);
 
-  // Real-time Firestore listener for vacancy_overrides across all devices (client-only dynamic import for Cloudflare Workers SSR safety)
+  // Cloud vacancy sync: one-time bounded getDocs for public readers, live onSnapshot only for authenticated cloud admins
   useEffect(() => {
     let isMounted = true;
     let unsubscribe: (() => void) | null = null;
+    let hasLoadedOnce = false;
 
-    (async () => {
+    const applyCloudSnapshot = ({ overrides, deletedIds: remoteDeleted }: CloudVacancyOverridesMap) => {
+      if (!isMounted) return;
+      if (remoteDeleted.length > 0) {
+        setDeletedIds((prev) => {
+          const combined = Array.from(new Set([...prev, ...remoteDeleted]));
+          deletedIdsRef.current = combined;
+          return combined.length === prev.length ? prev : combined;
+        });
+      }
+
+      const combinedDeleted = Array.from(new Set([...deletedIdsRef.current, ...remoteDeleted]));
+      const mergedSnapshot = mergeVacanciesWithCloud(vacanciesRef.current, overrides, combinedDeleted);
+      vacanciesRef.current = mergedSnapshot;
+      setVacancies(mergedSnapshot);
+
+      const currentSelected = selectedVacancyRef.current;
+      if (currentSelected) {
+        if (combinedDeleted.includes(currentSelected.id)) {
+          setSelectedVacancy(null);
+        } else if (overrides[currentSelected.id]) {
+          const updatedCurrent = overrides[currentSelected.id];
+          setSelectedVacancy(updatedCurrent);
+          try {
+            localStorage.setItem(`raj_offline_job_${updatedCurrent.id}`, JSON.stringify(updatedCurrent));
+          } catch {}
+        }
+      } else if (isUnresolvedInitialUrlRef.current) {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const cleanPath = window.location.pathname.replace(/^\/|\/+$/g, '');
+          const vacancyParam =
+            params.get('vacancy') || (cleanPath && cleanPath !== '' && !cleanPath.includes('.') ? cleanPath : null);
+          if (vacancyParam) {
+            const lowerParam = vacancyParam.toLowerCase();
+            const cloudMatch =
+              overrides[vacancyParam] ||
+              Object.values(overrides).find((v) => v.id?.toLowerCase() === lowerParam) ||
+              mergedSnapshot.find((v) => v.id.toLowerCase() === lowerParam);
+            if (cloudMatch && !combinedDeleted.includes(cloudMatch.id)) {
+              isUnresolvedInitialUrlRef.current = false;
+              setSelectedVacancy(cloudMatch);
+              setActivePolicyView(null);
+            }
+          }
+        } catch {}
+      }
+    };
+
+    const startSync = async () => {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
       try {
-        const { subscribeVacancyOverrides } = await import('../services/vacancyCloudSync');
+        const { fetchVacancyOverridesOnce, subscribeVacancyOverrides } = await import('../services/vacancyCloudSync');
         if (!isMounted) return;
 
-        unsubscribe = subscribeVacancyOverrides(
-          ({ overrides, deletedIds: remoteDeleted }) => {
-            if (!isMounted) return;
-            if (remoteDeleted.length > 0) {
-              setDeletedIds((prev) => {
-                const combined = Array.from(new Set([...prev, ...remoteDeleted]));
-                deletedIdsRef.current = combined;
-                return combined.length === prev.length ? prev : combined;
-              });
-            }
-
-            const combinedDeleted = Array.from(new Set([...deletedIdsRef.current, ...remoteDeleted]));
-            const mergedSnapshot = mergeVacanciesWithCloud(vacanciesRef.current, overrides, combinedDeleted);
-            vacanciesRef.current = mergedSnapshot;
-            setVacancies(mergedSnapshot);
-
-            const currentSelected = selectedVacancyRef.current;
-            if (currentSelected) {
-              if (combinedDeleted.includes(currentSelected.id)) {
-                setSelectedVacancy(null);
-              } else if (overrides[currentSelected.id]) {
-                const updatedCurrent = overrides[currentSelected.id];
-                setSelectedVacancy(updatedCurrent);
-                try {
-                  localStorage.setItem(`raj_offline_job_${updatedCurrent.id}`, JSON.stringify(updatedCurrent));
-                } catch {}
-              }
-            } else if (isUnresolvedInitialUrlRef.current) {
-              try {
-                const params = new URLSearchParams(window.location.search);
-                const cleanPath = window.location.pathname.replace(/^\/|\/+$/g, '');
-                const vacancyParam =
-                  params.get('vacancy') || (cleanPath && cleanPath !== '' && !cleanPath.includes('.') ? cleanPath : null);
-                if (vacancyParam) {
-                  const lowerParam = vacancyParam.toLowerCase();
-                  const cloudMatch =
-                    overrides[vacancyParam] ||
-                    Object.values(overrides).find((v) => v.id?.toLowerCase() === lowerParam) ||
-                    mergedSnapshot.find((v) => v.id.toLowerCase() === lowerParam);
-                  if (cloudMatch && !combinedDeleted.includes(cloudMatch.id)) {
-                    isUnresolvedInitialUrlRef.current = false;
-                    setSelectedVacancy(cloudMatch);
-                    setActivePolicyView(null);
-                  }
-                }
-              } catch {}
-            }
-          },
-          (err) => {
-            console.warn('Firestore real-time vacancy override listener warning:', err);
+        if (isCloudAdmin) {
+          if (unsubscribe) {
+            unsubscribe();
+            unsubscribe = null;
           }
-        );
+          unsubscribe = subscribeVacancyOverrides(
+            applyCloudSnapshot,
+            (err) => {
+              console.warn('Firestore real-time vacancy override listener warning:', err);
+            }
+          );
+          hasLoadedOnce = true;
+        } else if (!hasLoadedOnce) {
+          const cloudData = await fetchVacancyOverridesOnce();
+          if (!isMounted || !cloudData) return;
+          hasLoadedOnce = true;
+          applyCloudSnapshot(cloudData);
+        }
       } catch (err) {
-        console.warn('Failed to initialize Firestore listener:', err);
+        console.warn('Failed to initialize Firestore sync:', err);
       }
-    })();
+    };
+
+    void startSync();
+
+    const handleOnline = () => {
+      if (!isCloudAdmin) {
+        hasLoadedOnce = false;
+      }
+      void startSync();
+    };
+    window.addEventListener('online', handleOnline);
 
     return () => {
       isMounted = false;
+      window.removeEventListener('online', handleOnline);
       if (unsubscribe) unsubscribe();
     };
-  }, [mergeVacanciesWithCloud]);
+  }, [isCloudAdmin, mergeVacanciesWithCloud]);
 
   const hydrateInitialParams = useCallback(
     (params: {
@@ -462,7 +491,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           url.searchParams.delete('policy');
           window.history.replaceState({ vacancyId: selectedVacancy.id }, '', url.toString());
         }
-        const titleText = `${isHi ? selectedVacancy.titleHi || selectedVacancy.title : selectedVacancy.title} - Rajasthan Vacancy 2026`;
+        const titleText = `${isHi ? selectedVacancy.titleHi || selectedVacancy.title : selectedVacancy.title} - sarkarivacancynews.com`;
         const descText =
           selectedVacancy.briefSummaryHi ||
           selectedVacancy.briefSummary ||
@@ -503,7 +532,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           window.history.replaceState({ category: selectedCategory }, '', url.toString());
         }
 
-        const catTitle = `${getPortalSectionTitle(selectedCategory, lang)} 2026 - Rajasthan Vacancy`;
+        const catTitle = `${getPortalSectionTitle(selectedCategory, lang)} 2026 - sarkarivacancynews.com`;
         const catDesc = `सभी ${getPortalSectionTitle(selectedCategory, lang)} की नवीनतम सूची, ऑनलाइन आवेदन, महत्वपूर्ण तिथियां व आधिकारिक अधिसूचना पीडीएफ यहां देखें।`;
         document.title = catTitle;
         if (metaDescEl) metaDescEl.setAttribute('content', catDesc);
@@ -517,18 +546,18 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           window.history.replaceState({ policy: activePolicyView }, '', url.toString());
         }
         const policyTitles: Record<PolicyViewType, string> = {
-          about: 'About Us (हमारे बारे में) - Rajasthan Vacancy 2026',
-          contact: 'Contact Us (संपर्क करें) - Rajasthan Vacancy 2026',
-          privacy: 'Privacy Policy (गोपनीयता नीति) - Rajasthan Vacancy 2026',
-          terms: 'Terms & Conditions (नियम एवं शर्तें) - Rajasthan Vacancy 2026',
-          disclaimer: 'Disclaimer (अस्वीकरण) - Rajasthan Vacancy 2026',
-          sitemap: 'HTML Sitemap Directory - Rajasthan Vacancy 2026',
+          about: 'About Us (हमारे बारे में) - sarkarivacancynews.com',
+          contact: 'Contact Us (संपर्क करें) - sarkarivacancynews.com',
+          privacy: 'Privacy Policy (गोपनीयता नीति) - sarkarivacancynews.com',
+          terms: 'Terms & Conditions (नियम एवं शर्तें) - sarkarivacancynews.com',
+          disclaimer: 'Disclaimer (अस्वीकरण) - sarkarivacancynews.com',
+          sitemap: 'HTML Sitemap Directory - sarkarivacancynews.com',
         };
-        document.title = policyTitles[activePolicyView] || 'Rajasthan Vacancy 2026';
+        document.title = policyTitles[activePolicyView] || 'sarkarivacancynews.com';
         applyCanonicalTag(buildCanonicalUrl({ policy: activePolicyView }));
       } else {
         if (isUnresolvedInitialUrlRef.current) {
-          document.title = 'पोस्ट उपलब्ध नहीं है (404) - Rajasthan Vacancy 2026';
+          document.title = 'पोस्ट उपलब्ध नहीं है (404) - sarkarivacancynews.com';
           return;
         }
         // If URL has initial query params that haven't committed state yet, hydrate them instead of stripping them
@@ -543,7 +572,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           });
           return;
         }
-        document.title = 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
+        document.title = 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal';
         applyCanonicalTag(buildCanonicalUrl({}));
       }
     } catch (e) {

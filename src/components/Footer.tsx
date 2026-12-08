@@ -47,19 +47,17 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Column 1: Brand & Official Non-Government Disclaimer */}
           <div className="md:col-span-5 space-y-2.5">
             <div className="text-base font-black text-slate-900">
-              Rajasthan <span className="text-[#15803d]">Vacancy</span>
+              sarkarivacancynews<span className="text-[#15803d]">.com</span>
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
               {isHi
-                ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) — सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।'
-                : 'Rajasthan Vacancy (https://rajasthanvacancy.online) — Verified information on all major latest recruitment exams and public welfare government schemes.'}
+                ? 'sarkarivacancynews.com (https://sarkarivacancynews.com) — सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।'
+                : 'sarkarivacancynews.com (https://sarkarivacancynews.com) — Verified information on all major latest recruitment exams and public welfare government schemes.'}
             </p>
-            <div className="flex items-start gap-2 text-[11px] text-slate-600 bg-white border border-slate-200 rounded-lg p-2.5">
+            <div className="flex items-start gap-2 text-[11px] text-slate-700 bg-white border border-slate-200 rounded-lg p-3 leading-relaxed">
               <ShieldCheck className="w-4 h-4 text-[#15803d] shrink-0 mt-0.5" aria-hidden="true" />
               <span>
-                {isHi
-                  ? 'अस्वीकरण: हम किसी भी सरकारी विभाग, RPSC या RSSB से संबद्ध नहीं हैं। आवेदन से पूर्व आधिकारिक पोर्टल से अवश्य पुष्टि करें।'
-                  : 'Disclaimer: Not affiliated with any government agency, RPSC, or RSSB. Always verify details on official portals.'}
+                <strong>स्वतंत्र सूचना पोर्टल:</strong> यह कोई आधिकारिक सरकारी वेबसाइट नहीं है। आवेदन से पूर्व प्रत्येक पोस्ट में दिए गए मूल सरकारी पोर्टल लिंक से विवरण अवश्य सत्यापित करें।
               </span>
             </div>
           </div>
@@ -202,7 +200,7 @@ export const Footer: React.FC<FooterProps> = ({
         {/* Bottom Copyright Row */}
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-slate-600">
           <div>
-            © {new Date().getFullYear()} Rajasthan Vacancy (rajasthanvacancy.online) —{' '}
+            © {new Date().getFullYear()} sarkarivacancynews.com —{' '}
             {isHi ? 'सर्वाधिकार सुरक्षित।' : 'All Rights Reserved.'}
           </div>
           {isAdmin && (

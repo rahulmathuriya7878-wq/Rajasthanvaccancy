@@ -176,8 +176,8 @@ function generateSvgFallback(options: ThumbnailOptions): string {
     </defs>
     <rect width="${width}" height="${height}" fill="url(#bg)" />
     <!-- Top Bar -->
-    <rect x="40" y="32" width="220" height="36" rx="6" fill="#f59e0b" />
-    <text x="54" y="55" font-family="'Mangal', sans-serif" font-size="14" font-weight="bold" fill="#000000">RAJASTHAN VACANCY</text>
+    <rect x="40" y="32" width="260" height="36" rx="6" fill="#f59e0b" />
+    <text x="54" y="55" font-family="'Mangal', sans-serif" font-size="14" font-weight="bold" fill="#000000">SARKARIVACANCYNEWS.COM</text>
     <rect x="540" y="32" width="220" height="36" rx="6" fill="${theme.badgeBg}" />
     <text x="554" y="55" font-family="'Mangal', sans-serif" font-size="13" font-weight="bold" fill="${theme.badgeText}">${theme.labelHi.substring(0, 22)}</text>
     <!-- Title -->
@@ -276,7 +276,7 @@ function generateJobThumbnail(options: ThumbnailOptions): string {
     const paddingX = 44;
 
     // Brand Badge (Left)
-    roundRect(ctx, paddingX, 32, 220, 38, 6);
+    roundRect(ctx, paddingX, 32, 260, 38, 6);
     ctx.fillStyle = '#f59e0b';
     ctx.fill();
 
@@ -284,7 +284,7 @@ function generateJobThumbnail(options: ThumbnailOptions): string {
     ctx.fillStyle = '#090d16';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText('🏛️ RAJASTHAN VACANCY', paddingX + 14, 32 + 19);
+    ctx.fillText('🏛️ SARKARIVACANCYNEWS.COM', paddingX + 14, 32 + 19);
 
     // Category Badge (Right)
     const categoryBadgeText = theme.labelHi;

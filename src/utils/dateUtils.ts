@@ -1,5 +1,5 @@
 /**
- * Date formatting and normalization utilities for Rajasthan Vacancy portal.
+ * Date formatting and normalization utilities for sarkarivacancynews.com portal.
  * Ensures all dates (Notification date, Apply Start date, Apply Last date,
  * Admit card date, Exam date, Fee payment last date) are synchronized across all sections.
  */

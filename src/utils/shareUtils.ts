@@ -42,7 +42,7 @@ export function getSocialOgImageUrl(vacancy?: VacancyItem | null): string {
  * formatted with WhatsApp friendly bolding and emojis.
  *
  * Standard Format across all posts:
- * https://www.rajasthanvacancy.online/?vacancy=[post-slug]
+ * https://sarkarivacancynews.com/?vacancy=[post-slug]
  */
 function generateHindiShareText(item: VacancyItem, customUrl?: string): string {
   const cleanId = (item.id || '').replace(/^\/+|\/+$/g, '').trim();
@@ -95,7 +95,7 @@ export function getTelegramShareUrl(item: VacancyItem, customUrl?: string): stri
   const shareUrl = customUrl && !customUrl.includes('localhost') && !customUrl.includes('.run.app')
     ? customUrl
     : getVacancyShareUrl(cleanId);
-  const title = (item.titleHi || item.title || 'Rajasthan Vacancy 2026').trim();
+  const title = (item.titleHi || item.title || 'sarkarivacancynews.com 2026').trim();
   return `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(`🚨 ${title}`)}`;
 }
 

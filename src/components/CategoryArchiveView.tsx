@@ -195,7 +195,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                             href="/?policy=about"
                             className="font-bold text-[#0056b3] hover:underline"
                           >
-                            Rajasthan Vacancy Editorial
+                            sarkarivacancynews.com Editorial
                           </a>
                         </span>
                         {item.organization && (

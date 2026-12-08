@@ -29,10 +29,10 @@ export const TermsAndConditions: React.FC<TermsAndConditionsProps> = ({ lang, on
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-            {isHi ? 'नियम व शर्तें (Terms & Conditions) – Rajasthan Vacancy' : 'Terms & Conditions – Rajasthan Vacancy'}
+            {isHi ? 'नियम व शर्तें (Terms & Conditions) – sarkarivacancynews.com' : 'Terms & Conditions – sarkarivacancynews.com'}
           </h1>
           <p className="text-xs text-slate-600 font-medium">
-            {isHi ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://rajasthanvacancy.online' : 'Last Updated: 28 November 2026 | https://rajasthanvacancy.online'}
+            {isHi ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://sarkarivacancynews.com' : 'Last Updated: 28 November 2026 | https://sarkarivacancynews.com'}
           </p>
         </div>
       </header>
@@ -41,8 +41,8 @@ export const TermsAndConditions: React.FC<TermsAndConditionsProps> = ({ lang, on
         <section className="space-y-2">
           <p>
             {isHi
-              ? 'Rajasthan Vacancy पोर्टल (https://rajasthanvacancy.online) पर आपका स्वागत है। इस वेबसाइट का उपयोग करने से पहले कृपया इन नियमों और शर्तों को ध्यानपूर्वक पढ़ें। इस पोर्टल का उपयोग जारी रखकर आप इन शर्तों तथा हमारी गोपनीयता नीति से पूर्णतः सहमत होते हैं।'
-              : 'Welcome to Rajasthan Vacancy (https://rajasthanvacancy.online). Please read these Terms & Conditions carefully before using our website. By continuing to use this site, you agree to be bound by these terms and our Privacy Policy.'}
+              ? 'sarkarivacancynews.com पोर्टल (https://sarkarivacancynews.com) पर आपका स्वागत है। इस वेबसाइट का उपयोग करने से पहले कृपया इन नियमों और शर्तों को ध्यानपूर्वक पढ़ें। इस पोर्टल का उपयोग जारी रखकर आप इन शर्तों तथा हमारी गोपनीयता नीति से पूर्णतः सहमत होते हैं।'
+              : 'Welcome to sarkarivacancynews.com (https://sarkarivacancynews.com). Please read these Terms & Conditions carefully before using our website. By continuing to use this site, you agree to be bound by these terms and our Privacy Policy.'}
           </p>
         </section>
 
@@ -77,8 +77,8 @@ export const TermsAndConditions: React.FC<TermsAndConditionsProps> = ({ lang, on
           </h2>
           <p>
             {isHi
-              ? 'इस वेबसाइट पर प्रस्तुत सभी मूल हिंदी सारांश, गाइड, लेआउट और टूल कोड https://rajasthanvacancy.online के स्वामित्व में हैं। बिना लिखित अनुमति के स्वचालित स्क्रेपिंग (Scraping) या वाणिज्यिक कॉपी वर्जित है। यदि किसी अधिकार धारक को लगता है कि साइट की किसी सामग्री से उनके कॉपीराइट का उल्लंघन हुआ है, तो वे rahulmathuriya7878@gmail.com पर विवरण भेज सकते हैं — जांच के उपरांत सामग्री को शीघ्र हटा दिया जाएगा।'
-              : 'Original Hindi summaries, guides, layouts, and utilities on https://rajasthanvacancy.online are our intellectual property. Automated scraping or commercial reproduction without permission is prohibited. Copyright/DMCA notices may be sent to rahulmathuriya7878@gmail.com for prompt review and removal.'}
+              ? 'इस वेबसाइट पर प्रस्तुत सभी मूल हिंदी सारांश, गाइड, लेआउट और टूल कोड https://sarkarivacancynews.com के स्वामित्व में हैं। बिना लिखित अनुमति के स्वचालित स्क्रेपिंग (Scraping) या वाणिज्यिक कॉपी वर्जित है। यदि किसी अधिकार धारक को लगता है कि साइट की किसी सामग्री से उनके कॉपीराइट का उल्लंघन हुआ है, तो वे rahulmathuriya7878@gmail.com पर विवरण भेज सकते हैं — जांच के उपरांत सामग्री को शीघ्र हटा दिया जाएगा।'
+              : 'Original Hindi summaries, guides, layouts, and utilities on https://sarkarivacancynews.com are our intellectual property. Automated scraping or commercial reproduction without permission is prohibited. Copyright/DMCA notices may be sent to rahulmathuriya7878@gmail.com for prompt review and removal.'}
           </p>
         </section>
 
@@ -113,8 +113,8 @@ export const TermsAndConditions: React.FC<TermsAndConditionsProps> = ({ lang, on
           </h2>
           <p>
             {isHi
-              ? 'इस पोर्टल पर दी गई सूचनाओं के आधार पर लिए गए किसी भी निर्णय, आवेदन विलंब या वित्तीय लेन-देन से होने वाले किसी भी प्रत्यक्ष या अप्रत्यक्ष नुकसान के लिए Rajasthan Vacancy (https://rajasthanvacancy.online) उत्तरदायी नहीं होगा। ये नियम भारत के लागू कानूनों के अधीन होंगे।'
-              : 'Rajasthan Vacancy (https://rajasthanvacancy.online) shall not be liable for any direct or indirect loss arising from reliance on site content. These terms are governed by the applicable laws of India.'}
+              ? 'इस पोर्टल पर दी गई सूचनाओं के आधार पर लिए गए किसी भी निर्णय, आवेदन विलंब या वित्तीय लेन-देन से होने वाले किसी भी प्रत्यक्ष या अप्रत्यक्ष नुकसान के लिए sarkarivacancynews.com (https://sarkarivacancynews.com) उत्तरदायी नहीं होगा। ये नियम भारत के लागू कानूनों के अधीन होंगे।'
+              : 'sarkarivacancynews.com (https://sarkarivacancynews.com) shall not be liable for any direct or indirect loss arising from reliance on site content. These terms are governed by the applicable laws of India.'}
           </p>
         </section>
       </div>

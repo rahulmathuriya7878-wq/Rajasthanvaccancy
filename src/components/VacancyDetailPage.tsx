@@ -77,7 +77,7 @@ export const normalizePost = (v: VacancyItem): any => {
           label: 'Official Website',
           actionText: 'Click Here',
           type: 'official',
-          url: v.officialLinks?.officialWebsiteUrl || 'https://www.rajasthanvacancy.online/'
+          url: v.officialLinks?.officialWebsiteUrl || 'https://sarkarivacancynews.com/'
         }
       ];
 
@@ -548,7 +548,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
       ? editablePost.tags
       : vacancy.tags && Array.isArray(vacancy.tags) && vacancy.tags.length > 0
       ? vacancy.tags
-      : ['#RajasthanVacancy2026', '#SarkariResult2026', '#GovtJobsAlert', '#SarkariBharti'];
+      : ['#SarkariVacancyNews', '#SarkariResult2026', '#GovtJobsAlert', '#SarkariBharti'];
 
   const handleTagClick = (tag: string) => {
     const clean = tag.replace(/^#/, '');
@@ -685,7 +685,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
 
     // Dynamic Title & SEO
     const originalTitle = document.title;
-    const cleanTitle = `${postTitle} - Rajasthan Vacancy 2026`;
+    const cleanTitle = `${postTitle} - sarkarivacancynews.com`;
     document.title = cleanTitle;
 
     // Dynamic Meta Description & OpenGraph Tags
@@ -721,7 +721,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
     // Meta keywords & viral tags injection for search engines & web crawlers
     const activeTagsList = (editablePost.tags && Array.isArray(editablePost.tags) && editablePost.tags.length > 0)
       ? editablePost.tags.map(t => t.replace(/^#/, ''))
-      : [cleanTitle, editablePost.organization || 'Rajasthan Govt', 'Rajasthan Vacancy 2026', 'Sarkari Result', 'RPSC', 'RSMSSB'];
+      : [cleanTitle, editablePost.organization || 'Rajasthan Govt', 'sarkarivacancynews.com', 'Sarkari Result', 'RPSC', 'RSMSSB'];
     const keywordsStr = activeTagsList.join(', ');
 
     let metaKeywords = document.querySelector('meta[name="keywords"]');
@@ -1079,7 +1079,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                       className="font-bold text-[#0073aa] hover:underline cursor-pointer transition"
                       title={isHi ? 'लेटेस्ट न्यूज़ (Latest News) खोलें' : 'Open Latest News'}
                     >
-                      RajasthanVacancy
+                      sarkarivacancynews.com
                     </a>
                   </span>
                   <span className="text-slate-300">•</span>
@@ -3040,6 +3040,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                                     if (
                                       resolvedUrl.startsWith('/?') ||
                                       resolvedUrl.startsWith('?vacancy=') ||
+                                      resolvedUrl.includes('sarkarivacancynews.com/?vacancy=') ||
                                       resolvedUrl.includes('rajasthanvacancy.online/?vacancy=')
                                     ) {
                                       const parsed = new URL(resolvedUrl, SHARE_BASE_URL);
@@ -3460,8 +3461,8 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                   </p>
                   <p>
                     {isHi
-                      ? 'यह विवरण Rajasthan Vacancy Editorial Team द्वारा संबंधित विभाग की आधिकारिक अधिसूचना एवं सार्वजनिक पोर्टल के आधार पर अभ्यर्थियों की सुविधा के लिए तैयार किया गया है। यह कोई आधिकारिक सरकारी वेबसाइट नहीं है — आवेदन या शुल्क भुगतान से पूर्व ऊपर दिए गए Official Website लिंक से मूल नोटिफिकेशन की पुष्टि अवश्य करें। किसी भी त्रुटि सुधार हेतु rahulmathuriya7878@gmail.com पर संपर्क करें।'
-                      : 'Prepared by the Rajasthan Vacancy Editorial Team from official public notices for candidate convenience. We are not a government agency — please verify all terms on the official department website before applying.'}
+                      ? 'यह विवरण sarkarivacancynews.com Editorial Team द्वारा संबंधित विभाग की आधिकारिक अधिसूचना एवं सार्वजनिक पोर्टल के आधार पर अभ्यर्थियों की सुविधा के लिए तैयार किया गया है। यह कोई आधिकारिक सरकारी वेबसाइट नहीं है — आवेदन या शुल्क भुगतान से पूर्व ऊपर दिए गए Official Website लिंक से मूल नोटिफिकेशन की पुष्टि अवश्य करें। किसी भी त्रुटि सुधार हेतु rahulmathuriya7878@gmail.com पर संपर्क करें।'
+                      : 'Prepared by the sarkarivacancynews.com Editorial Team from official public notices for candidate convenience. We are not a government agency — please verify all terms on the official department website before applying.'}
                   </p>
                 </div>
               </div>

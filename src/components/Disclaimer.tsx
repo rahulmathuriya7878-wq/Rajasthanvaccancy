@@ -29,12 +29,12 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ lang, onBack }) => {
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-            {isHi ? 'अस्वीकरण (Disclaimer) – Rajasthan Vacancy' : 'Disclaimer – Rajasthan Vacancy'}
+            {isHi ? 'अस्वीकरण (Disclaimer) – sarkarivacancynews.com' : 'Disclaimer – sarkarivacancynews.com'}
           </h1>
           <p className="text-xs text-slate-600 font-medium">
             {isHi
-              ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://rajasthanvacancy.online'
-              : 'Last Updated: 28 November 2026 | https://rajasthanvacancy.online'}
+              ? 'अंतिम अपडेट: 28 नवंबर 2026 | https://sarkarivacancynews.com'
+              : 'Last Updated: 28 November 2026 | https://sarkarivacancynews.com'}
           </p>
         </div>
       </header>
@@ -47,8 +47,8 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ lang, onBack }) => {
           </h2>
           <p>
             {isHi
-              ? 'Rajasthan Vacancy (https://rajasthanvacancy.online) एक निजी और स्वतंत्र शैक्षणिक (Educational) तथा सूचनात्मक वेबसाइट है। हमारा राजस्थान सरकार, भारत सरकार, या किसी भी सरकारी विभाग, आयोग, बोर्ड या भर्ती एजेंसी (जैसे RPSC, RSSB/RSMSSB, SSC, UPSC, RRB, IBPS आदि) से कोई संबंध नहीं है और न ही हम इनके द्वारा अधिकृत हैं।'
-              : 'Rajasthan Vacancy (https://rajasthanvacancy.online) is a private, independent educational and informational website. We are not affiliated with, endorsed by, or authorized by the Government of Rajasthan, Government of India, RPSC, RSSB/RSMSSB, SSC, UPSC, RRB, IBPS, or any government recruitment board.'}
+              ? 'sarkarivacancynews.com (https://sarkarivacancynews.com) एक निजी और स्वतंत्र शैक्षणिक (Educational) तथा सूचनात्मक वेबसाइट है। हमारा राजस्थान सरकार, भारत सरकार, या किसी भी सरकारी विभाग, आयोग, बोर्ड या भर्ती एजेंसी (जैसे RPSC, RSSB/RSMSSB, SSC, UPSC, RRB, IBPS आदि) से कोई संबंध नहीं है और न ही हम इनके द्वारा अधिकृत हैं।'
+              : 'sarkarivacancynews.com (https://sarkarivacancynews.com) is a private, independent educational and informational website. We are not affiliated with, endorsed by, or authorized by the Government of Rajasthan, Government of India, RPSC, RSSB/RSMSSB, SSC, UPSC, RRB, IBPS, or any government recruitment board.'}
           </p>
         </section>
 
@@ -71,8 +71,8 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ lang, onBack }) => {
           </h2>
           <p>
             {isHi
-              ? 'हम प्रत्येक जानकारी को सटीक और समय पर प्रकाशित करने का पूरा प्रयास करते हैं, लेकिन मानवीय त्रुटि या आधिकारिक नियमों/तिथियों में अंतिम समय पर बदलाव संभव है। https://rajasthanvacancy.online पर दी गई किसी भी जानकारी के आधार पर आवेदन करने से पहले, उपयोगकर्ताओं को सलाह दी जाती है कि वे संबंधित विभाग की आधिकारिक वेबसाइट और मूल अधिसूचना (Official PDF) से सभी विवरणों की पुष्टि अवश्य करें।'
-              : 'While we strive for accuracy, human error or last-minute official revisions are possible. Before applying or acting on any post on https://rajasthanvacancy.online, users must verify all terms directly on the official department website and original notification PDF.'}
+              ? 'हम प्रत्येक जानकारी को सटीक और समय पर प्रकाशित करने का पूरा प्रयास करते हैं, लेकिन मानवीय त्रुटि या आधिकारिक नियमों/तिथियों में अंतिम समय पर बदलाव संभव है। https://sarkarivacancynews.com पर दी गई किसी भी जानकारी के आधार पर आवेदन करने से पहले, उपयोगकर्ताओं को सलाह दी जाती है कि वे संबंधित विभाग की आधिकारिक वेबसाइट और मूल अधिसूचना (Official PDF) से सभी विवरणों की पुष्टि अवश्य करें।'
+              : 'While we strive for accuracy, human error or last-minute official revisions are possible. Before applying or acting on any post on https://sarkarivacancynews.com, users must verify all terms directly on the official department website and original notification PDF.'}
           </p>
         </section>
 
@@ -95,8 +95,8 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ lang, onBack }) => {
           </h2>
           <p>
             {isHi
-              ? 'इस वेबसाइट के निःशुल्क संचालन हेतु Google AdSense के माध्यम से विज्ञापन प्रदर्शित किए जा सकते हैं। विज्ञापनों में दिखाए गए किसी भी उत्पाद या सेवा का किसी सरकारी विभाग से कोई संबंध नहीं होता और न ही Rajasthan Vacancy उनकी गारंटी देता है।'
-              : 'To keep this portal free for students, advertisements may be served via Google AdSense. Advertised third-party products or services are independent and do not imply endorsement by Rajasthan Vacancy or any government agency.'}
+              ? 'इस वेबसाइट के निःशुल्क संचालन हेतु Google AdSense के माध्यम से विज्ञापन प्रदर्शित किए जा सकते हैं। विज्ञापनों में दिखाए गए किसी भी उत्पाद या सेवा का किसी सरकारी विभाग से कोई संबंध नहीं होता और न ही sarkarivacancynews.com उनकी गारंटी देता है।'
+              : 'To keep this portal free for students, advertisements may be served via Google AdSense. Advertised third-party products or services are independent and do not imply endorsement by sarkarivacancynews.com or any government agency.'}
           </p>
         </section>
 
@@ -107,8 +107,8 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ lang, onBack }) => {
           </h2>
           <p>
             {isHi
-              ? 'इस वेबसाइट पर प्रकाशित जानकारी पर भरोसा करने से होने वाले किसी भी नुकसान, अंतिम तिथि चूकने या असुविधा के लिए https://rajasthanvacancy.online और इसकी टीम जिम्मेदार नहीं होगी। हम किसी भी प्रकार का आवेदन शुल्क या धनराशि सीधे स्वीकार नहीं करते; सभी शुल्क केवल संबंधित सरकारी पोर्टल पर ही जमा किए जाने चाहिए।'
-              : 'https://rajasthanvacancy.online and its editorial team shall not be liable for any loss, missed deadline, or inconvenience resulting from reliance on site content. We never collect application fees directly; fees must only be paid on official government portals.'}
+              ? 'इस वेबसाइट पर प्रकाशित जानकारी पर भरोसा करने से होने वाले किसी भी नुकसान, अंतिम तिथि चूकने या असुविधा के लिए https://sarkarivacancynews.com और इसकी टीम जिम्मेदार नहीं होगी। हम किसी भी प्रकार का आवेदन शुल्क या धनराशि सीधे स्वीकार नहीं करते; सभी शुल्क केवल संबंधित सरकारी पोर्टल पर ही जमा किए जाने चाहिए।'
+              : 'https://sarkarivacancynews.com and its editorial team shall not be liable for any loss, missed deadline, or inconvenience resulting from reliance on site content. We never collect application fees directly; fees must only be paid on official government portals.'}
           </p>
         </section>
       </div>

@@ -277,7 +277,7 @@ export const PostBuilderClient: React.FC = () => {
   // SEO & Indexing
   const [metaTitle, setMetaTitle] = useState('');
   const [metaDescription, setMetaDescription] = useState('');
-  const [focusKeywords, setFocusKeywords] = useState('rajasthan vacancy 2026, sarkari job');
+  const [focusKeywords, setFocusKeywords] = useState('sarkarivacancynews.com, sarkari job 2026');
   const [isNew, setIsNew] = useState(true);
   const [isHot, setIsHot] = useState(true);
 
@@ -459,7 +459,7 @@ export const PostBuilderClient: React.FC = () => {
 
   // Live Google SERP Preview calculations
   const previewTitle =
-    metaTitle.trim() || `${titleHi.trim() || titleEn.trim() || 'Rajasthan Vacancy 2026 Notification'} - Rajasthan Vacancy`;
+    metaTitle.trim() || `${titleHi.trim() || titleEn.trim() || 'Sarkari Vacancy News 2026 Notification'} - sarkarivacancynews.com`;
   const previewDescription =
     metaDescription.trim() ||
     `${department.trim() || organization} has released ${titleHi.trim() || titleEn.trim() || 'a new recruitment notification'}. Check total posts (${totalPosts || 'Various'}), eligibility, last date, and official apply links.`;
@@ -903,7 +903,7 @@ export const PostBuilderClient: React.FC = () => {
       jobLocation: jobLocation.trim() || 'Rajasthan',
       selectionProcess: parsedSelection.length ? parsedSelection : ['Written Exam & Document Verification'],
       selectionProcessHi: parsedSelection.length ? parsedSelection : ['लिखित परीक्षा एवं दस्तावेज़ सत्यापन'],
-      tags: parsedTags.length ? parsedTags : ['rajasthan vacancy 2026'],
+      tags: parsedTags.length ? parsedTags : ['sarkarivacancynews.com'],
       officialLinks: {
         applyOnlineUrl: category === 'result' ? undefined : cleanApplyUrl || undefined,
         resultPdfUrl:
@@ -2179,7 +2179,7 @@ export const PostBuilderClient: React.FC = () => {
                     type="url"
                     value={featuredImageUrl}
                     onChange={(e) => setFeaturedImageUrl(e.target.value)}
-                    placeholder="https://rajasthanvacancy.online/og-preview.png"
+                    placeholder="https://sarkarivacancynews.com/og-preview.png"
                     className="w-full px-3 py-2 rounded-lg border border-neutral-300 text-sm font-mono text-neutral-900 focus:outline-none focus:border-[#15803d]"
                   />
                 </div>
@@ -3014,7 +3014,7 @@ export const PostBuilderClient: React.FC = () => {
                   type="text"
                   value={focusKeywords}
                   onChange={(e) => setFocusKeywords(e.target.value)}
-                  placeholder="jodhpur ration dealer, rajasthan vacancy 2026, sarkari naukri"
+                  placeholder="jodhpur ration dealer, sarkarivacancynews.com, sarkari naukri"
                   className="w-full px-3.5 py-2 rounded-lg border border-neutral-300 text-sm text-neutral-900 focus:outline-none focus:border-[#15803d]"
                 />
               </div>

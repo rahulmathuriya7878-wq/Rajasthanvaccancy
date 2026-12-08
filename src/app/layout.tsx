@@ -15,12 +15,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Rajasthan Vacancy 2026 - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
+  title: 'sarkarivacancynews.com - Latest Govt Jobs, RPSC, RSMSSB & Sarkari Result Portal',
   description:
-    'Rajasthan Vacancy 2026: Latest Rajasthan & Central Govt job alerts, RSMSSB, RPSC, Rajasthan Police, Patwari, REET, Pashu Parichar, Admit Cards, Answer Keys, and Sarkari Results.',
+    'sarkarivacancynews.com: Latest Rajasthan & Central Govt job alerts, RSMSSB, RPSC, Rajasthan Police, Patwari, REET, Pashu Parichar, Admit Cards, Answer Keys, and Sarkari Results.',
   keywords: [
-    'rajasthan vacancy',
-    'rajasthan vacancy 2026',
+    'sarkarivacancynews.com',
+    'sarkari vacancy news',
     'rajasthan govt jobs',
     'rsmssb recruitment',
     'rpsc vacancy',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     'answer key',
     'rojgar samachar',
   ],
-  authors: [{ name: 'Rajasthan Vacancy Portal' }],
+  authors: [{ name: 'sarkarivacancynews.com Portal' }],
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -44,22 +44,22 @@ export const metadata: Metadata = {
   alternates: {
     types: {
       'application/rss+xml': [
-        { url: '/rss.xml', title: 'Rajasthan Vacancy 2026 RSS Feed' },
+        { url: '/rss.xml', title: 'sarkarivacancynews.com RSS Feed' },
       ],
     },
   },
   openGraph: {
-    siteName: 'Rajasthan Vacancy',
+    siteName: 'sarkarivacancynews.com',
     locale: 'hi_IN',
     type: 'website',
-    title: 'Rajasthan Vacancy 2026 - Govt Job Notifications, Admit Cards & Sarkari Results',
+    title: 'sarkarivacancynews.com - Govt Job Notifications, Admit Cards & Sarkari Results',
     description:
       'Rajasthan & Central Govt job alerts 2026: RSMSSB, RPSC, Rajasthan Police, REET, Patwari, Pashu Parichar, Admit Card, Answer Key & Sarkari Results.',
     images: [{ url: `${SITE_URL}/og-preview.png` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rajasthan Vacancy 2026 - Govt Job Notifications & Sarkari Results',
+    title: 'sarkarivacancynews.com - Govt Job Notifications & Sarkari Results',
     description:
       'Rajasthan & Central Govt job alerts: RSMSSB, RPSC, Rajasthan Police, REET, Patwari, Admit Card, Answer Key & Sarkari Result.',
     images: [`${SITE_URL}/og-preview.png`],
@@ -81,9 +81,9 @@ const BASE_GRAPH_JSON_LD = {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
-      name: 'Rajasthan Vacancy - Sarkari Job Alerts & Recruitment Portal',
+      name: 'sarkarivacancynews.com - Sarkari Job Alerts & Recruitment Portal',
       description:
-        'Latest Rajasthan Government Job Notifications, Admit Cards, Results, Syllabus, and Sarkari Yojana.',
+        'Latest Rajasthan & Central Government Job Notifications, Admit Cards, Results, Syllabus, and Sarkari Yojana.',
       inLanguage: ['hi-IN', 'en-US'],
       potentialAction: {
         '@type': 'SearchAction',
@@ -97,7 +97,7 @@ const BASE_GRAPH_JSON_LD = {
     {
       '@type': 'WebApplication',
       '@id': `${SITE_URL}/#application`,
-      name: 'Rajasthan Vacancy Portal',
+      name: 'sarkarivacancynews.com Portal',
       applicationCategory: 'EducationalApplication',
       operatingSystem: 'All',
       offers: {

@@ -200,25 +200,26 @@ export const Header: React.FC<HeaderProps> = ({
                   onGoHome();
                 }
               }}
-              className="no-link-color flex items-center gap-2.5 cursor-pointer hover:opacity-90 transition no-underline"
-              title="Rajasthan Vacancy Home"
+              className="no-link-color flex items-center gap-2.5 sm:gap-3 cursor-pointer hover:opacity-90 transition no-underline min-w-0"
+              title="Sarkari Vacancy News (sarkarivacancynews.com)"
             >
-              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-[#15803d] flex items-center justify-center text-white font-extrabold shadow-xs" aria-hidden="true">
+              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-[#15803d] flex items-center justify-center text-white font-extrabold shadow-xs shrink-0" aria-hidden="true">
                 <div className="text-center leading-none">
-                  <span className="text-[9px] block font-mono text-white font-bold">RAJ</span>
-                  <span className="text-xs font-black tracking-tight text-white">JOBS</span>
+                  <span className="text-[9px] block font-mono text-white font-bold">SVN</span>
+                  <span className="text-xs font-black tracking-tight text-white">NEWS</span>
                 </div>
               </div>
 
-              <div>
-                <div className="flex items-center gap-1">
-                  <span className="text-lg sm:text-2xl font-black tracking-tight text-slate-900 flex items-center leading-tight">
-                    <span>Rajasthan</span>
-                    <span className="text-[#15803d] font-black ml-1">Vacancy</span>
+              <div className="min-w-0">
+                <div className="flex items-center">
+                  <span className="text-base sm:text-xl font-black tracking-tight text-slate-900 leading-tight truncate">
+                    Sarkari <span className="text-[#15803d]">Vacancy News</span>
                   </span>
                 </div>
-                <p className="text-[10px] sm:text-xs text-slate-600 font-medium">
-                  {isHi ? 'राजस्थान व केंद्र भर्ती, रिजल्ट एवं योजना पोर्टल' : 'Govt Jobs, Exam Alerts & Sarkari Result Portal'}
+                <p className="text-[10px] sm:text-xs text-slate-600 font-medium leading-snug">
+                  {isHi
+                    ? 'सरकारी नौकरी, रिजल्ट, एडमिट कार्ड व योजना पोर्टल'
+                    : 'Govt Jobs, Results, Admit Cards & Schemes'}
                 </p>
               </div>
             </a>

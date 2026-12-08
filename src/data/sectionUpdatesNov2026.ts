@@ -1,5 +1,259 @@
 import { VacancyItem } from '../types';
 
+export const RAJASTHAN_WHATSAPP_EMITRA_2026_NEWS: VacancyItem = {
+  id: 'rajasthan-whatsapp-e-mitra-2026',
+  title: 'Rajasthan WhatsApp e-Mitra 2026: व्हाट्सऐप नंबर +91 94610 62705 से डाउनलोड करें 10वीं-12वीं मार्कशीट, राशन व जन आधार कार्ड',
+  titleHi: 'Rajasthan WhatsApp e-Mitra 2026: व्हाट्सऐप से डाउनलोड करें 10वीं-12वीं मार्कशीट, सरकारी दस्तावेज व राशन कार्ड',
+  shortTitle: 'Rajasthan WhatsApp e-Mitra 2026',
+  shortTitleHi: 'राजस्थान व्हाट्सऐप ई-मित्र 2026 (मार्कशीट व दस्तावेज़)',
+  organization: 'Sarkari Yojana',
+  department: 'Department of Information Technology & Communication (DoIT&C), Rajasthan',
+  departmentHi: 'सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान सरकार',
+  advtNo: 'DoIT&C/e-Mitra-WhatsApp/2026',
+  category: 'news',
+  tags: [
+    'news',
+    'rajasthan whatsapp e-mitra 2026',
+    'whatsapp emitra number 9461062705',
+    'rbse marksheet download whatsapp',
+    'ration card download rajasthan',
+    'jan aadhar download whatsapp'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 28400,
+  savesCount: 6420,
+  totalPosts: '103+ नागरिक सेवाएं (व्हाट्सऐप चैट पर)',
+  postName: 'Rajasthan WhatsApp e-Mitra Citizen Services (+91 94610 62705)',
+  postNameHi: 'राजस्थान व्हाट्सऐप ई-मित्र डिजिटल सेवाएं (+91 94610 62705)',
+  qualification: ['10th', '12th'],
+  qualificationDetails: 'All Rajasthan residents using WhatsApp on mobile can access 103 e-Mitra citizen services in Hindi & English.',
+  qualificationDetailsHi: 'राजस्थान के सभी नागरिक अपने मोबाइल पर व्हाट्सऐप नंबर +91 94610 62705 पर "Hi" भेजकर हिंदी व अंग्रेजी में 103 सरकारी सेवाओं का लाभ उठा सकते हैं।',
+  briefSummary: 'Rajasthan Government DoIT&C offers 103 e-Mitra services directly on WhatsApp (+91 94610 62705). Send "Hi" to download RBSE 10th/12th marksheets, Ration Card, NFSA certificate, Jan Aadhaar e-Card, Jamabandi, apply for certificates, pay utility bills, and track application/transaction status.',
+  briefSummaryHi: 'राजस्थान सरकार के सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C) की व्हाट्सऐप ई-मित्र सेवा (+91 94610 62705) के जरिए नागरिक अब घर बैठे मोबाइल से 103 सरकारी सेवाओं का लाभ ले सकते हैं। नंबर सेव कर व्हाट्सऐप पर "Hi" भेजने के बाद हिंदी या अंग्रेजी भाषा चुनकर RBSE 10वीं-12वीं की मार्कशीट, राशन कार्ड व NFSA प्रमाणपत्र, जन आधार ई-कार्ड, मूल निवास, जमाबंदी डाउनलोड करने के साथ-साथ जाति/मूल निवास/EWS आवेदन, बिजली-पानी बिल भुगतान और स्टेटस चेक किया जा सकता है।',
+  description: 'Complete guide to Rajasthan WhatsApp e-Mitra 2026 (+91 94610 62705): how to start chat, 103 available services across Application, Download, Payment & Status Check, RBSE marksheet & Ration Card download steps, kiosk fee check, and helpline numbers.',
+  descriptionHi: 'राजस्थान में व्हाट्सऐप ई-मित्र सेवा की शुरुआत 1 जुलाई 2026 को हुई थी तथा अगस्त 2026 में इसका विस्तार कर 103 सेवाएं जोड़ी गईं। दिसंबर 2026 की ताज़ा जानकारी के अनुसार छात्र व नागरिक बोर्ड मार्कशीट, राशन कार्ड दस्तावेज़, जन आधार तथा जन्म-मृत्यु-विवाह प्रमाणपत्र से जुड़े विकल्प सीधे चैट मेन्यू से देख सकते हैं।\n\n• आधिकारिक व्हाट्सऐप नंबर: +91 94610 62705 (चैट में "Hi" लिखकर भेजें)।\n• उपलब्ध भाषाएं: हिंदी और अंग्रेजी।\n• चार मुख्य मेन्यू: Application (32 सेवाएं), Download (36 सेवाएं), Payment (6 सेवाएं) एवं Status Check (29 सेवाएं)।\n• मार्कशीट व जन आधार नोट: यदि किसी परीक्षा वर्ष की RBSE मार्कशीट चैट में न दिखे तो DigiLocker या Raj e-Vault पर जांचें; राशन कार्ड न मिलने पर खाद्य विभाग पोर्टल तथा जन आधार के लिए SSO पोर्टल का विकल्प भी उपलब्ध है।',
+  jobLocation: 'Rajasthan (All 41 Districts — Mobile WhatsApp Service)',
+  salary: 'सरकारी नियमानुसार निर्धारित ई-मित्र सेवा शुल्क (दस्तावेज़ डाउनलोड व स्टेटस चेक सेवा अनुसार)',
+  salaryHi: 'संबंधित सेवा के सरकारी नियमानुसार ई-मित्र शुल्क (भुगतान से पहले कुल देय राशि स्क्रीन पर दिखाई जाती है)',
+  applicationMode: 'WhatsApp Chat (+91 94610 62705) एवं emitra.rajasthan.gov.in',
+  ageLimit: {
+    min: 14,
+    max: 99,
+    asOnDate: '2026-12-08',
+    relaxationNotes: 'Available to all Rajasthan citizens and students.',
+    relaxationNotesHi: 'राजस्थान के सभी नागरिकों, विद्यार्थियों एवं परिवारों के लिए उपलब्ध।'
+  },
+  applicationFee: [
+    { category: 'सेवा उपयोग / स्टेटस चेक', amount: 'व्हाट्सऐप चैट निःशुल्क; सशुल्क सेवाओं का तय शुल्क भुगतान से पहले दिखता है' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'सेवा प्रारंभ तिथि (Launch Date)', value: '01-07-2026' },
+    { key: 'admitCardDate', label: '103 सेवाओं का विस्तार (Expansion)', value: 'अगस्त 2026' },
+    { key: 'examDate', label: 'ताज़ा अपडेट (Latest Update)', value: '08-12-2026' }
+  ],
+  overviewRows: [
+    { label: 'सेवा का नाम (Service)', val: 'राजस्थान व्हाट्सऐप ई-मित्र (WhatsApp e-Mitra)' },
+    { label: 'संचालक विभाग (Department)', val: 'सूचना प्रौद्योगिकी एवं संचार विभाग (DoIT&C), राजस्थान' },
+    { label: 'आधिकारिक व्हाट्सऐप नंबर', val: '+91 94610 62705' },
+    { label: 'सेवा शुरू करने का संदेश', val: 'Hi (चैट में लिखकर भेजें)' },
+    { label: 'सेवा प्रारंभ तिथि (Launch)', val: '1 जुलाई 2026' },
+    { label: 'उपलब्ध भाषाएं (Languages)', val: 'हिंदी और अंग्रेज़ी' },
+    { label: 'कुल उपलब्ध सेवाएं', val: '103 सेवाएं (अगस्त 2026 विस्तार के अनुसार)' },
+    { label: 'प्रमुख सुविधाएं', val: 'आवेदन (32), दस्तावेज़ डाउनलोड (36), बिल भुगतान (6) और स्टेटस चेक (29)' },
+    { label: 'तकनीकी हेल्पडेस्क नंबर', val: '0141-2922238, 0141-2922241' },
+    { label: 'अधिक शुल्क शिकायत टोल-फ्री', val: '1800-180-6127 (ई-मित्र हेल्पलाइन)' }
+  ],
+  sectionOrder: [
+    'overview',
+    'latest_news',
+    'custom_emitra_103_services',
+    'custom_emitra_documents_guide',
+    'custom_emitra_helpline_safety',
+    'documents',
+    'how_to_apply',
+    'important_links',
+    'faqs'
+  ],
+  deletedSectionKeys: [
+    'dates',
+    'application_fee',
+    'post_breakdown',
+    'qualification',
+    'age_limit',
+    'selection_process',
+    'postal_address',
+    'official_notification'
+  ],
+  latestNews: [
+    {
+      id: 'emitra-whatsapp-dec-2026-update',
+      date: '08 दिसंबर 2026',
+      badge: 'LATEST SERVICE UPDATE',
+      headline: 'WhatsApp पर +91 94610 62705 से 103 ई-मित्र सेवाएं सक्रिय — मार्कशीट, राशन कार्ड व प्रमाणपत्र डाउनलोड करें',
+      details: 'अभ्यर्थी व नागरिक व्हाट्सऐप पर "Hi" भेजकर RBSE 10वीं-12वीं की अंकतालिका, जन आधार ई-कार्ड, राशन कार्ड/NFSA प्रमाणपत्र, जमाबंदी और मूल निवास प्रमाणपत्र प्राप्त कर सकते हैं तथा बिजली-पानी बिल भुगतान व ट्रांजैक्शन स्टेटस भी देख सकते हैं।',
+      linkUrl: 'https://wa.me/919461062705?text=Hi',
+      linkText: 'WhatsApp e-Mitra चैट खोलें',
+      isHighlighted: true
+    }
+  ],
+  customSections: [
+    {
+      id: 'emitra_103_services',
+      title: 'WhatsApp e-Mitra 103 Services Category-wise Breakdown',
+      titleHi: 'WhatsApp e-Mitra की 103 सेवाओं का मेन्यू अनुसार विवरण',
+      content: 'After sending "Hi" to +91 94610 62705 and choosing Hindi or English, four main categories appear:',
+      contentHi: 'चैट में भाषा चुनने के बाद स्क्रीन पर 4 प्रमुख विकल्प दिखाई देते हैं, जिनमें कुल 103 जनसुविधाएं शामिल हैं:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['चैट मेन्यू विकल्प', 'सेवाओं की संख्या', 'प्रमुख कार्य व उपलब्ध सुविधाएं'],
+        rows: [
+          ['Application (आवेदन)', '32 सेवाएं', 'जाति प्रमाणपत्र, मूल निवास, EWS आय एवं संपत्ति प्रमाणपत्र, नया बिजली कनेक्शन आदि हेतु आवेदन'],
+          ['Download (डाउनलोड)', '36 सेवाएं', 'RBSE 10वीं-12वीं मार्कशीट, जन आधार ई-कार्ड, जारी मूल निवास, राशन कार्ड, NFSA प्रमाणपत्र, जमाबंदी व बिजली बिल'],
+          ['Payment (भुगतान)', '6 सेवाएं', 'बिजली बिल, पानी बिल एवं बिजली विभाग की डिमांड राशि का ऑनलाइन भुगतान'],
+          ['Status Check (स्टेटस चेक)', '29 सेवाएं', 'ई-मित्र ट्रांजैक्शन स्थिति, जन आधार आवेदन स्टेटस, बिजली शिकायत, जॉब कार्ड एवं योजनाओं की स्थिति']
+        ]
+      }
+    },
+    {
+      id: 'emitra_documents_guide',
+      title: 'How to Access Marksheet, Ration Card, Jan Aadhaar, Birth/Marriage, FIR, Maa Yojana & Jamabandi',
+      titleHi: 'प्रमुख दस्तावेज़ व प्रमाणपत्र निकालने तथा बिल भुगतान की प्रक्रिया',
+      content: 'Department-wise quick guide for certificates, records, and utility bill payments:',
+      contentHi: 'विभिन्न दस्तावेज़ डाउनलोड करने और बिल या स्टेटस जांचने से पहले संबंधित पंजीकरण/आवेदन नंबर तैयार रखें:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['दस्तावेज़ / सेवा', 'WhatsApp e-Mitra व विभागीय विकल्प'],
+        rows: [
+          ['RBSE 10वीं व 12वीं मार्कशीट', 'Download मेन्यू में शिक्षा/RBSE चुनकर कक्षा, परीक्षा वर्ष व रोल नंबर भरें (2015–2025 रिकॉर्ड DigiLocker व Raj e-Vault पर भी उपलब्ध)'],
+          ['राशन कार्ड व NFSA प्रमाणपत्र', 'Download में खाद्य एवं नागरिक आपूर्ति विभाग चुनें, राशन कार्ड नंबर व OTP सत्यापन से PDF डाउनलोड करें (अन्यथा खाद्य पोर्टल पर देखें)'],
+          ['जन आधार ई-कार्ड व स्टेटस', 'Download में जन आधार चुनकर ई-कार्ड लें; नए आवेदन/संशोधन की स्थिति Status Check या SSO पोर्टल पर OTP से देखें'],
+          ['जन्म, मृत्यु एवं विवाह प्रमाणपत्र', 'जारी प्रमाणपत्र के लिए Download में संबंधित विकल्प देखें (पंजीकरण संख्या व वर्ष साथ रखें; पहचान पोर्टल से भी उपलब्ध)'],
+          ['FIR की कॉपी व माँ योजना', 'FIR हेतु राजस्थान पुलिस की View FIR सेवा (जिला, थाना, वर्ष, FIR नंबर) तथा माँ योजना हेतु चैट या मुख्यमंत्री आयुष्मान आरोग्य पोर्टल देखें'],
+          ['जमाबंदी की नकल', 'Download मेन्यू में जमाबंदी देखें अथवा अपना खाता पोर्टल पर जिला, तहसील व गांव चुनकर भू-अभिलेख प्राप्त करें'],
+          ['जाति, मूल निवास व EWS आवेदन', 'Application मेन्यू में प्रमाणपत्र चुनें, पात्रता जांचें, विवरण भरकर आवेदन क्रमांक व रसीद सुरक्षित रखें'],
+          ['बिजली-पानी बिल व ट्रांजैक्शन', 'Payment में कंपनी/विभाग व उपभोक्ता संख्या से बिल भरें; पैसे कटने पर दोबारा पेमेंट से पहले Status Check या ई-मित्र पोर्टल पर वेरिफिकेशन देखें']
+        ]
+      }
+    },
+    {
+      id: 'emitra_helpline_safety',
+      title: 'e-Mitra Helpline, Overcharging Complaint & Security Guidelines',
+      titleHi: 'सुरक्षा सावधानियां, शिकायत एवं हेल्पडेस्क नंबर',
+      content: 'Important safety rules and official Rajasthan e-Mitra helpline contacts:',
+      contentHi: 'किसी भी सेवा का उपयोग करते समय आधिकारिक नंबर की पुष्टि अवश्य करें और नीचे दिए सुरक्षा निर्देशों का पालन करें:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['सहायता / सावधानी बिंदु', 'आधिकारिक विवरण'],
+        rows: [
+          ['आधिकारिक नंबर सत्यापन', 'केवल +91 94610 62705 नंबर से ही चैट करें; जवाब न आने पर इंटरनेट व +91 कोड जांचकर दोबारा "Hi" भेजें'],
+          ['OTP व भुगतान सुरक्षा', 'OTP केवल चैट/पोर्टल के तय सत्यापन चरण में दर्ज करें; किसी कॉल या अनजान नंबर पर OTP, UPI PIN या बैंक पासवर्ड साझा न करें'],
+          ['OTP न मिलने की समस्या', 'संबंधित विभाग/रिकॉर्ड में लिंक मोबाइल नंबर व SMS नेटवर्क जांचें; नंबर बदलने पर पहले मोबाइल अपडेट करवाएं'],
+          ['कियोस्क दर व रसीद', 'भुगतान से पहले कुल देय राशि जांचें; ई-मित्र केंद्र पर काम करवाते समय आधिकारिक दर सूची (Rate List) मिलाकर रसीद अवश्य लें'],
+          ['तकनीकी हेल्पडेस्क', '0141-2922238 एवं 0141-2922241 (तकनीकी समस्या सहायता)'],
+          ['टोल-फ्री शिकायत नंबर', '1800-180-6127 (ई-मित्र कियोस्क पर तय दर से अधिक शुल्क मांगने की शिकायत हेतु)']
+        ]
+      }
+    }
+  ],
+  selectionProcess: [
+    'Save Official WhatsApp e-Mitra Number (+91 94610 62705)',
+    'Send "Hi" & Select Language (Hindi / English)',
+    'Choose Service Menu (Application / Download / Payment / Status Check)',
+    'Complete OTP Verification & Save PDF / Receipt / Transaction ID'
+  ],
+  selectionProcessHi: [
+    'आधिकारिक व्हाट्सऐप नंबर +91 94610 62705 सेव करें',
+    'चैट में "Hi" भेजें और हिंदी या अंग्रेजी भाषा चुनें',
+    'Application, Download, Payment या Status Check विकल्प चुनें',
+    'OTP सत्यापन पूरा कर PDF, आवेदन क्रमांक या रसीद सेव करें'
+  ],
+  requiredDocumentsHi: [
+    'विभाग/सेवा से लिंक सक्रिय मोबाइल नंबर (OTP सत्यापन हेतु)',
+    'जन आधार संख्या / राशन कार्ड नंबर / आवेदन क्रमांक (संबंधित सेवा अनुसार)',
+    'RBSE 10वीं-12वीं मार्कशीट डाउनलोड के लिए कक्षा, परीक्षा वर्ष व रोल नंबर',
+    'बिजली या पानी बिल भुगतान हेतु बिल पर अंकित उपभोक्ता संख्या (Consumer / K Number)',
+    'ई-मित्र ट्रांजैक्शन स्टेटस जांचने हेतु ट्रांजैक्शन आईडी, तारीख और रसीद नंबर'
+  ],
+  howToApplyHi: [
+    'चरण 1: अपने फोन में राजस्थान ई-मित्र का आधिकारिक नंबर +91 94610 62705 सेव करें या नीचे दिए "WhatsApp e-Mitra चैट खोलें" लिंक पर क्लिक करें।',
+    'चरण 2: व्हाट्सऐप चैट में "Hi" लिखकर भेजें और स्क्रीन पर आए विकल्पों में से अपनी पसंद की भाषा (हिंदी या English) चुनें।',
+    'चरण 3: मुख्य मेन्यू में से अपनी आवश्यकता अनुसार Application (32 सेवाएं), Download (36 सेवाएं), Payment (6 सेवाएं) या Status Check (29 सेवाएं) पर टैप करें।',
+    'चरण 4: विभाग और वांछित सेवा चुनकर मांगी गई जानकारी (जैसे रोल नंबर, जन आधार, राशन कार्ड नंबर या उपभोक्ता संख्या) भरें और पंजीकृत मोबाइल पर आए OTP से सत्यापन पूरा करें।',
+    'चरण 5: प्रक्रिया पूरी होने पर प्राप्त दस्तावेज़ की PDF, आवेदन क्रमांक या भुगतान रसीद व ट्रांजैक्शन आईडी को भविष्य के संदर्भ के लिए सुरक्षित सेव कर लें।'
+  ],
+  directLinks: [
+    {
+      label: 'WhatsApp e-Mitra आधिकारिक नंबर (+91 94610 62705 पर "Hi" भेजें)',
+      actionText: 'Open WhatsApp Chat',
+      url: 'https://wa.me/919461062705?text=Hi',
+      isPrimary: true
+    },
+    {
+      label: 'ई-मित्र ट्रांजैक्शन व रसीद स्टेटस जांचें (Online Verification)',
+      actionText: 'Check Transaction',
+      url: 'https://emitra.rajasthan.gov.in/emitra/online-verification',
+      isPrimary: true
+    },
+    {
+      label: 'ई-मित्र कियोस्क आधिकारिक सेवा शुल्क सूची देखें (Rate List)',
+      actionText: 'View Rate List',
+      url: 'https://emitra.rajasthan.gov.in/emitra/rate'
+    },
+    {
+      label: 'राजस्थान ई-मित्र आधिकारिक पोर्टल (emitra.rajasthan.gov.in)',
+      actionText: 'Official Website',
+      url: 'https://emitra.rajasthan.gov.in/'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/jobalert2027'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://wa.me/919461062705?text=Hi',
+    notificationPdfUrl: 'https://emitra.rajasthan.gov.in/emitra/rate',
+    officialWebsiteUrl: 'https://emitra.rajasthan.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'Do I need to install a separate app for Rajasthan WhatsApp e-Mitra?',
+      qHi: 'क्या WhatsApp e-Mitra के लिए कोई अलग ऐप डाउनलोड करना पड़ता है?',
+      a: 'No. You can use the existing WhatsApp on your smartphone by messaging "Hi" to +91 94610 62705 and completing the required verification/OTP steps.',
+      aHi: 'नहीं, इसके लिए किसी अलग ऐप की आवश्यकता नहीं है। आप अपने फोन में पहले से मौजूद WhatsApp से +91 94610 62705 पर "Hi" भेजकर सेवाओं का उपयोग कर सकते हैं।'
+    },
+    {
+      q: 'Are RBSE marksheets of all exam years available on WhatsApp e-Mitra?',
+      qHi: 'क्या WhatsApp पर सभी परीक्षा वर्षों की RBSE मार्कशीट उपलब्ध हैं?',
+      a: 'Your exam year record must be digitally available with RBSE. Enter the correct board, class, exam year, and roll number; if unavailable in chat, you can also check DigiLocker or Raj e-Vault (2015–2025 records).',
+      aHi: 'संबंधित परीक्षा वर्ष की अंकतालिका का डिजिटल रिकॉर्ड उपलब्ध होना आवश्यक है। बोर्ड, कक्षा, परीक्षा वर्ष व रोल नंबर सही भरें; चैट में न मिलने पर आप DigiLocker या Raj e-Vault (2015 से 2025 रिकॉर्ड) पर भी देख सकते हैं।'
+    },
+    {
+      q: 'Does downloading a Ration Card via WhatsApp automatically add a name to NFSA?',
+      qHi: 'क्या राशन कार्ड डाउनलोड होने से NFSA (खाद्य सुरक्षा) में नाम अपने आप जुड़ जाता है?',
+      a: 'No. Downloading an existing card or certificate only provides a digital copy. Adding a name under NFSA follows Food & Civil Supplies Department eligibility rules and application approval.',
+      aHi: 'नहीं, राशन कार्ड डाउनलोड करने से केवल जारी कार्ड की कॉपी मिलती है। राष्ट्रीय खाद्य सुरक्षा योजना (NFSA) में नाम जोड़ने की प्रक्रिया खाद्य विभाग के नियमों व आवेदन पात्रता के अनुसार अलग से होती है।'
+    },
+    {
+      q: 'What should I do if a particular service is not visible in WhatsApp e-Mitra chat?',
+      qHi: 'यदि ई-मित्र चैट मेन्यू में कोई सेवा दिखाई न दे तो क्या करें?',
+      a: 'Search for that service on the official e-Mitra portal (emitra.rajasthan.gov.in), use the concerned department portal, or visit your nearest e-Mitra kiosk.',
+      aHi: 'यदि कोई सेवा चैट मेन्यू में न दिखे तो आप आधिकारिक ई-मित्र पोर्टल (emitra.rajasthan.gov.in) की सेवा सूची देखें या संबंधित विभाग के पोर्टल / नजदीकी ई-मित्र केंद्र का उपयोग करें।'
+    }
+  ],
+  status: 'active',
+  createdAt: '2026-12-08',
+  updatedAt: '2026-12-08'
+};
+
 export const UGC_NET_DECEMBER_2026_ADMIT_CARD: VacancyItem = {
   id: 'ugc-net-december-2026-admit-card',
   title: 'UGC NET December 2026 Admit Card Released: NTA एडमिट कार्ड जारी, 14 से 21 दिसंबर परीक्षा शेड्यूल व डाउनलोड लिंक',
@@ -2086,6 +2340,7 @@ export const RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026: VacancyItem 
 };
 
 export const ALL_SECTION_UPDATES_NOV_2026: VacancyItem[] = [
+  RAJASTHAN_WHATSAPP_EMITRA_2026_NEWS,
   UGC_NET_DECEMBER_2026_ADMIT_CARD,
   RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026,
   RPSC_RAS_PRELIMS_ADMIT_CARD_2026,

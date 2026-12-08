@@ -710,8 +710,8 @@ export const getDefaultHomeFaqs = (lang: LanguageMode = 'hi'): DynamicFaqItem[] 
       {
         q: 'How can I download Rajasthan & Central Govt Admit Cards and Results?',
         qHi: 'राजस्थान व केंद्रीय भर्तियों के एडमिट कार्ड और रिजल्ट कैसे डाउनलोड करें?',
-        a: 'Visit the Admit Card or Result section on Rajasthan Vacancy Portal, open the official exam post, and use the verified portal or direct PDF links.',
-        aHi: 'Rajasthan Vacancy पोर्टल के Admit Card या Result सेक्शन में जाकर संबंधित परीक्षा पोस्ट खोलें और दिए गए आधिकारिक डायरेक्ट लिंक से प्रवेश पत्र या मेरिट लिस्ट PDF डाउनलोड करें।',
+        a: 'Visit the Admit Card or Result section on sarkarivacancynews.com, open the official exam post, and use the verified portal or direct PDF links.',
+        aHi: 'sarkarivacancynews.com पोर्टल के Admit Card या Result सेक्शन में जाकर संबंधित परीक्षा पोस्ट खोलें और दिए गए आधिकारिक डायरेक्ट लिंक से प्रवेश पत्र या मेरिट लिस्ट PDF डाउनलोड करें।',
       },
     ];
   }
