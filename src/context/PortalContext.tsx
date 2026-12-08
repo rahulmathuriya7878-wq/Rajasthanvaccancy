@@ -207,7 +207,10 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
             v.id !== 'ugc-net-2026-dec' &&
             v.id !== 'bsf-si-ldce-recruitment-2026' &&
             v.id !== 'rajasthan-cet-2027-updated-recruitment' &&
-            v.id !== 'csir-npl-mts-recruitment-2026'
+            v.id !== 'csir-npl-mts-recruitment-2026' &&
+            v.id !== 'indian-army-tes-57-recruitment-2026' &&
+            v.id !== 'rajasthan-police-constable-recruitment-2026' &&
+            v.id !== 'rajasthan-high-court-system-assistant-clerk-2026'
         ),
         AUTO_DELETE_MAX_AGE_DAYS
       );

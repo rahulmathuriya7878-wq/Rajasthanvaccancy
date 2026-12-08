@@ -1,5 +1,246 @@
 import { VacancyItem } from '../types';
 
+export const UGC_NET_DECEMBER_2026_ADMIT_CARD: VacancyItem = {
+  id: 'ugc-net-december-2026-admit-card',
+  title: 'UGC NET December 2026 Admit Card Released: NTA एडमिट कार्ड जारी, 14 से 21 दिसंबर परीक्षा शेड्यूल व डाउनलोड लिंक',
+  titleHi: 'UGC NET दिसंबर 2026 एडमिट कार्ड जारी: 14 से 18 व 21 दिसंबर परीक्षा हॉल टिकट लिंक-1 व लिंक-2 से डाउनलोड करें',
+  shortTitle: 'UGC NET December 2026 Admit Card',
+  shortTitleHi: 'UGC NET दिसंबर 2026 एडमिट कार्ड जारी',
+  organization: 'UGC NET',
+  department: 'National Testing Agency (NTA) — University Grants Commission',
+  departmentHi: 'नेशनल टेस्टिंग एजेंसी (NTA) — विश्वविद्यालय अनुदान आयोग (UGC NET)',
+  advtNo: 'NTA/UGC-NET/DEC-2026/ADMIT-CARD',
+  category: 'admit_card',
+  tags: [
+    'ugc net december 2026 admit card',
+    'ugc net admit card 2026',
+    'nta ugc net dec 2026 hall ticket',
+    'ugcnet.nta.nic.in',
+    'ugc net exam schedule 14 to 21 dec 2026'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 39800,
+  savesCount: 8940,
+  totalPosts: 'JRF, Assistant Professor एवं Ph.D. प्रवेश परीक्षा (85+ विषय)',
+  postName: 'UGC-NET December 2026 Examination (CBT)',
+  postNameHi: 'यूजीसी नेट दिसंबर 2026 कंप्यूटर आधारित परीक्षा (JRF, असिस्टेंट प्रोफेसर व Ph.D. प्रवेश)',
+  qualification: ['PostGraduate'],
+  qualificationDetails: 'Registered candidates for UGC NET December 2026 examination (Master Degree / appearing candidates as per NTA information bulletin).',
+  qualificationDetailsHi: 'UGC NET दिसंबर 2026 परीक्षा हेतु सफलतापूर्वक आवेदन करने वाले स्नातकोत्तर / पात्र अभ्यर्थी।',
+  briefSummary: 'National Testing Agency (NTA) has released the UGC NET December 2026 Admit Card on 8 December 2026 at ugcnet.nta.nic.in. Examinations will be held in CBT mode from 14 to 18 December and on 21 December 2026 in two shifts (9 AM–12 PM and 3 PM–6 PM).',
+  briefSummaryHi: 'नेशनल टेस्टिंग एजेंसी (NTA) द्वारा यूजीसी नेट (UGC NET) दिसंबर 2026 परीक्षा का एडमिट कार्ड 8 दिसंबर 2026 को आधिकारिक पोर्टल ugcnet.nta.nic.in पर जारी कर दिया गया है। कंप्यूटर आधारित परीक्षा (CBT) 14 से 18 दिसंबर तथा 21 दिसंबर 2026 को दो शिफ्टों (सुबह 9:00 से 12:00 व दोपहर 3:00 से शाम 6:00 बजे) में आयोजित की जाएगी। अभ्यर्थी अपना एप्लीकेशन नंबर, पासवर्ड और सिक्योरिटी पिन दर्ज करके लिंक-1 व लिंक-2 से हॉल टिकट डाउनलोड कर सकते हैं।',
+  description: 'Download UGC NET December 2026 Admit Card via Link 1 & Link 2, check subject-wise exam dates (14–18 Dec & 21 Dec 2026), Shift 1 & Shift 2 timings, 150-question 300-mark exam pattern, exam day guidelines, required ID documents, and NTA helpdesk details.',
+  descriptionHi: 'यूजीसी नेट दिसंबर 2026 परीक्षा के लिए एग्जाम सिटी स्लिप 25 नवंबर 2026 को जारी होने के बाद अब 8 दिसंबर 2026 को मुख्य एडमिट कार्ड जारी कर दिए गए हैं। अभ्यर्थी समय रहते अपना एडमिट कार्ड व स्व-घोषणा पत्र (Self-Declaration) A4 साइज में प्रिंट कर लें।\n\n• परीक्षा तिथियां: 14, 15, 16, 17, 18 एवं 21 दिसंबर 2026 (21 दिसंबर की परीक्षा का एडमिट कार्ड भी सक्रिय है)।\n• शिफ्ट समय: पहली शिफ्ट सुबह 09:00 बजे से दोपहर 12:00 बजे तक तथा दूसरी शिफ्ट दोपहर 03:00 बजे से शाम 06:00 बजे तक।\n• परीक्षा केंद्र निर्देश: NTA द्वारा परीक्षा शुरू होने से 2 घंटे पहले केंद्र पहुंचने की सलाह दी गई है; परीक्षा प्रारंभ होने से 30 मिनट पूर्व प्रवेश द्वार बंद कर दिए जाएंगे।\n• परीक्षा पैटर्न: पेपर-1 (50 प्रश्न, 100 अंक) व पेपर-2 (100 प्रश्न, 200 अंक) — कुल 150 प्रश्न, 300 अंक, अवधि 180 मिनट (बिना ब्रेक), कोई नेगेटिव मार्किंग नहीं।',
+  jobLocation: 'All India Exam Centres (NTA CBT Centres)',
+  salary: 'Junior Research Fellowship (JRF), Assistant Professor Eligibility & Ph.D. Admission',
+  salaryHi: 'जूनियर रिसर्च फेलोशिप (JRF), असिस्टेंट प्रोफेसर पात्रता एवं Ph.D. प्रवेश पात्रता',
+  applicationMode: 'Online Admit Card Download (Application No. + Password + Security Pin)',
+  ageLimit: {
+    min: 18,
+    max: 30,
+    asOnDate: '2026-12-01',
+    relaxationNotes: 'JRF upper age limit as per NTA UGC NET Dec 2026 bulletin; no upper age limit for Assistant Professor & Ph.D. admission.',
+    relaxationNotesHi: 'JRF हेतु अधिकतम आयु सीमा NTA बुलेटिन अनुसार (आरक्षित वर्गों को छूट); असिस्टेंट प्रोफेसर एवं Ph.D. प्रवेश हेतु कोई अधिकतम आयु सीमा नहीं।'
+  },
+  applicationFee: [
+    { category: 'Admit Card Download Fee', amount: 'निःशुल्क (Application No. + Password से लॉगिन करें)' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'एग्जाम सिटी स्लिप जारी तिथि (Exam City Slip)', value: '25-11-2026' },
+    { key: 'admitCardDate', label: 'एडमिट कार्ड जारी तिथि (Admit Card Released)', value: '08-12-2026' },
+    { key: 'examDate', label: 'UGC NET परीक्षा तिथियां (Exam Dates)', value: '14 से 18 दिसंबर व 21 दिसंबर 2026' }
+  ],
+  officialNotificationExcerpt: {
+    authority: 'National Testing Agency (NTA) — UGC-NET December 2026 Examination',
+    refNo: 'परीक्षा माध्यम: कंप्यूटर आधारित टेस्ट (CBT) | कुल अवधि: 3 घंटे (180 मिनट)',
+    date: 'एडमिट कार्ड जारी: 08 दिसम्बर, 2026',
+    titleRed: 'UGC-NET दिसंबर 2026 एडमिट कार्ड जारी (14 से 21 दिसंबर परीक्षा)',
+    titleSubtitle: 'पहली शिफ्ट: सुबह 09:00 – दोपहर 12:00 | दूसरी शिफ्ट: दोपहर 03:00 – शाम 06:00 | गेट क्लोज़: परीक्षा से 30 मिनट पूर्व',
+    body: 'नेशनल टेस्टिंग एजेंसी (NTA) ने UGC NET दिसंबर 2026 की 14 से 18 दिसंबर और 21 दिसंबर 2026 को आयोजित होने वाली परीक्षाओं के एडमिट कार्ड ugcnet.nta.nic.in पर जारी कर दिए हैं। अभ्यर्थी अपने एप्लीकेशन नंबर, पासवर्ड और सिक्योरिटी पिन से एडमिट कार्ड व स्व-घोषणा पत्र डाउनलोड करें। परीक्षा केंद्र पर केवल एग्जाम सिटी स्लिप से प्रवेश नहीं मिलेगा; एडमिट कार्ड का साफ A4 प्रिंट, आवेदन वाली पासपोर्ट फोटो और एक वैध मूल फोटो पहचान पत्र लाना अनिवार्य है।'
+  },
+  examPattern: {
+    examMode: 'Computer Based Test (CBT) — 180 Minutes Single Sitting without Break',
+    examModeHi: 'कंप्यूटर आधारित ऑनलाइन परीक्षा (CBT) — 180 मिनट (बिना किसी ब्रेक के)',
+    totalMarks: 300,
+    duration: '3 Hours (180 Minutes)',
+    durationHi: '3 घंटे (180 मिनट)',
+    negativeMarking: 'No Negative Marking (+2 marks for each correct answer)',
+    negativeMarkingHi: 'कोई नेगेटिव मार्किंग नहीं (प्रत्येक सही उत्तर के +2 अंक)',
+    qualifyingMarks: 'As per NTA UGC NET category-wise & subject-wise cut-off',
+    qualifyingMarksHi: 'NTA UGC NET विषयवार एवं श्रेणीवार न्यूनतम अर्हता व कट-ऑफ अनुसार',
+    subjects: [
+      {
+        subject: 'Paper 1: Teaching & Research Aptitude, Reasoning, Comprehension & General Awareness',
+        subjectHi: 'पेपर 1: शिक्षण और शोध अभिक्षमता, तर्कशक्ति एवं सामान्य जागरूकता',
+        questions: 50,
+        marks: 100
+      },
+      {
+        subject: 'Paper 2: Candidate Selected Subject',
+        subjectHi: 'पेपर 2: अभ्यर्थी द्वारा चुना गया मुख्य विषय',
+        questions: 100,
+        marks: 200
+      }
+    ],
+    notesHi: [
+      'दोनों पेपर कुल 150 प्रश्नों (300 अंक) के होंगे और एक साथ 180 मिनट में बिना ब्रेक के हल करने होंगे।',
+      'प्रत्येक सही उत्तर पर 2 अंक मिलेंगे तथा गलत उत्तर पर कोई अंक नहीं काटा जाएगा।',
+      'दिव्यांग (PwD/PwBD) पात्र अभ्यर्थियों के लिए प्रति घंटे 20 मिनट अतिरिक्त समय का प्रावधान है।'
+    ]
+  },
+  customSections: [
+    {
+      id: 'ugc_net_dec_2026_subject_schedule',
+      title: 'UGC NET December 2026 Subject-wise Exam Date & Shift Schedule',
+      titleHi: 'UGC NET दिसंबर 2026 विषयवार परीक्षा तिथि एवं शिफ्ट शेड्यूल',
+      content: 'Shift 1 runs from 09:00 AM to 12:00 PM and Shift 2 runs from 03:00 PM to 06:00 PM:',
+      contentHi: 'पहली शिफ्ट सुबह 09:00 बजे से दोपहर 12:00 बजे तक तथा दूसरी शिफ्ट दोपहर 03:00 बजे से शाम 06:00 बजे तक आयोजित होगी (अपना सटीक समय और केंद्र एडमिट कार्ड पर जांचें):',
+      sectionType: 'table',
+      tableData: {
+        headers: ['परीक्षा तिथि (Exam Date)', 'पहली शिफ्ट के प्रमुख विषय (09:00 AM – 12:00 PM)', 'दूसरी शिफ्ट के प्रमुख विषय (03:00 PM – 06:00 PM)'],
+        rows: [
+          ['14 दिसंबर 2026 (सोमवार)', 'इतिहास (06)', 'कंप्यूटर साइंस एंड एप्लीकेशंस (87), गृह विज्ञान (12)'],
+          ['15 दिसंबर 2026 (मंगलवार)', 'शिक्षा (09), लोक प्रशासन (14), समाज कार्य (10)', 'मनोविज्ञान (04), प्रबंधन (17), शारीरिक शिक्षा (47)'],
+          ['16 दिसंबर 2026 (बुधवार)', 'राजनीति विज्ञान (02)', 'वाणिज्य (08), राजस्थानी (43)'],
+          ['17 दिसंबर 2026 (गुरुवार)', 'अंग्रेजी (30)', 'भूगोल (80), दृश्य कला (79)'],
+          ['18 दिसंबर 2026 (शुक्रवार)', 'हिंदी (20)', 'विधि (58), जनसंचार एवं पत्रकारिता (63), पुस्तकालय एवं सूचना विज्ञान (59)'],
+          ['21 दिसंबर 2026 (सोमवार)', 'अर्थशास्त्र (01), संस्कृत (25), पर्यावरण विज्ञान (89)', 'समाजशास्त्र (05), योग (100)']
+        ]
+      }
+    },
+    {
+      id: 'ugc_net_dec_2026_helpdesk',
+      title: 'NTA UGC NET Helpdesk & Exam Day Guidelines',
+      titleHi: 'NTA हेल्पडेस्क संपर्क एवं परीक्षा दिवस निर्देश',
+      content: 'If you face login errors or discrepancy in Name/Photo/Signature on Admit Card, contact NTA Helpdesk immediately:',
+      contentHi: 'यदि एडमिट कार्ड डाउनलोड करने में कठिनाई आए या नाम, फोटो, हस्ताक्षर में कोई अंतर हो तो तुरंत NTA हेल्पडेस्क से संपर्क करें (बुलेटिन अनुसार अंतर होने पर अभ्यर्थी डाउनलोड कार्ड से परीक्षा में शामिल हो सकते हैं और बाद में सुधार करवा सकते हैं):',
+      sectionType: 'table',
+      tableData: {
+        headers: ['NTA हेल्पडेस्क माध्यम', 'विवरण / समय'],
+        rows: [
+          ['हेल्पलाइन नंबर', '011-40759000 / 011-69227700 (सुबह 8:00 बजे से रात 10:00 बजे तक)'],
+          ['टोल-फ्री नंबर', '1800 180 4747 (चौबीसों घंटे)'],
+          ['आधिकारिक ईमेल', 'ugcnet@nta.ac.in (अपना नाम, आवेदन नंबर, विषय व समस्या लिखें)'],
+          ['रिपोर्टिंग व प्रतिबंधित वस्तुएं', 'परीक्षा से 2 घंटे पूर्व पहुंचें (गेट 30 मिनट पहले बंद)। मोबाइल, घड़ी, कैलकुलेटर, बैग व नोट्स वर्जित; पारदर्शी पानी की बोतल मान्य।']
+        ]
+      }
+    }
+  ],
+  latestNews: [
+    {
+      id: 'ugc-net-dec-2026-admit-out',
+      date: '08 दिसंबर 2026',
+      badge: 'ADMIT CARD OUT',
+      headline: 'UGC NET दिसंबर 2026 एडमिट कार्ड जारी: 14–18 व 21 दिसंबर परीक्षा हॉल टिकट लिंक सक्रिय',
+      details: 'अभ्यर्थी लिंक-1 व लिंक-2 पर एप्लीकेशन नंबर और पासवर्ड डालकर अपना एडमिट कार्ड व स्व-घोषणा पत्र डाउनलोड कर सकते हैं। 21 दिसंबर की परीक्षा वाले एडमिट कार्ड भी जारी हो चुके हैं।',
+      linkUrl: 'https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=',
+      linkText: 'Download Admit Card (Link-1)',
+      isHighlighted: true
+    },
+    {
+      id: 'ugc-net-dec-2026-city-slip',
+      date: '25 नवंबर 2026',
+      badge: 'EXAM CITY SLIP',
+      headline: 'एग्जाम सिटी स्लिप 25 नवंबर को जारी — प्रवेश हेतु मुख्य एडमिट कार्ड प्रिंट अनिवार्य',
+      details: 'परीक्षा केंद्र पर केवल एग्जाम सिटी स्लिप से प्रवेश नहीं मिलेगा। साफ A4 एडमिट कार्ड प्रिंट, स्व-घोषणा पत्र, एक पासपोर्ट फोटो और मूल फोटो पहचान पत्र साथ ले जाएं।',
+      isHighlighted: false
+    }
+  ],
+  selectionProcess: [
+    'Computer Based Examination (CBT — Paper 1 & Paper 2, Total 150 Questions / 300 Marks)',
+    'Provisional Answer Key & Response Sheet Challenge Window',
+    'Subject-wise & Category-wise Merit / Cut-off Declaration for JRF, Assistant Professor & Ph.D.',
+    'Issuance of UGC NET E-Certificate & JRF Award Letter by NTA'
+  ],
+  selectionProcessHi: [
+    'कंप्यूटर आधारित लिखित परीक्षा (CBT — पेपर 1 व पेपर 2, कुल 150 प्रश्न / 300 अंक)',
+    'प्रोविजनल उत्तर कुंजी एवं रिस्पॉन्स शीट आपत्ति निराकरण',
+    'विषयवार व श्रेणीवार कट-ऑफ के आधार पर JRF, असिस्टेंट प्रोफेसर व Ph.D. परिणाम घोषणा',
+    'NTA द्वारा ई-सर्टिफिकेट व JRF अवॉर्ड लेटर जारी किया जाना'
+  ],
+  requiredDocumentsHi: [
+    'UGC NET दिसंबर 2026 एडमिट कार्ड एवं स्व-घोषणा पत्र (Self-Declaration) का साफ A4 प्रिंटआउट',
+    'एक पासपोर्ट साइज रंगीन फोटो (आवेदन फॉर्म में अपलोड की गई वही फोटो, उपस्थिति पत्रक पर चिपकाने हेतु)',
+    'एक वैध मूल फोटो पहचान पत्र (आधार कार्ड / ई-आधार, पैन कार्ड, पासपोर्ट, कॉलेज आईडी या फोटो वाली बैंक पासबुक)',
+    'PwD / PwBD प्रमाणपत्र व UDID (यदि लेखक Scribe या अतिरिक्त समय सुविधा लागू हो)',
+    'नाम परिवर्तन का वैध दस्तावेज़ (विवाह प्रमाणपत्र / गजट / न्यायालय डिक्री, यदि नाम में बदलाव हुआ हो)'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले यूजीसी नेट की आधिकारिक वेबसाइट https://ugcnet.nta.nic.in/ पर जाएं या नीचे दिए गए Direct Link 1 / Link 2 पर क्लिक करें।',
+    'चरण 2: होमपेज के "Candidate Activity" सेक्शन में "UGC-NET December 2026 Admit Card" लिंक खोलें।',
+    'चरण 3: अपना Application Number, आवेदन के समय बनाया गया Password और स्क्रीन पर दिख रहा Security Pin दर्ज करके Submit करें।',
+    'चरण 4: यदि पासवर्ड भूल गए हैं तो "Forgot Password?" विकल्प का उपयोग करें; Session Expired दिखने पर होमपेज से लिंक दोबारा खोलें या दूसरा लिंक आजमाएं।',
+    'चरण 5: स्क्रीन पर प्रदर्शित एडमिट कार्ड में अपना नाम, फोटो, विषय कोड, परीक्षा तिथि, शिफ्ट और केंद्र का पता जांचें और दोनों पृष्ठ (एडमिट कार्ड + स्व-घोषणा पत्र) का A4 प्रिंट निकाल लें।'
+  ],
+  directLinks: [
+    {
+      label: 'Download UGC NET December 2026 Admit Card (Direct Link-1st)',
+      actionText: 'Download Link-1',
+      url: 'https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=',
+      isPrimary: true
+    },
+    {
+      label: 'Download UGC NET December 2026 Admit Card (Direct Link-2nd)',
+      actionText: 'Download Link-2',
+      url: 'https://cnr.nic.in/AdmitCard/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=',
+      isPrimary: true
+    },
+    {
+      label: 'UGC NET Official Portal & Notice Board (ugcnet.nta.nic.in)',
+      actionText: 'Official Website',
+      url: 'https://ugcnet.nta.nic.in/'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/jobalert2027'
+    }
+  ],
+  officialLinks: {
+    admitCardUrl: 'https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=',
+    applyOnlineUrl: 'https://cnr.nic.in/AdmitCard/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=',
+    notificationPdfUrl: 'https://ugcnet.nta.nic.in/',
+    officialWebsiteUrl: 'https://ugcnet.nta.nic.in/'
+  },
+  faqs: [
+    {
+      q: 'Has the admit card for the 21 December 2026 UGC NET exam also been released?',
+      qHi: 'क्या 21 दिसंबर 2026 की परीक्षा का एडमिट कार्ड भी जारी हो गया है?',
+      a: 'Yes, candidates scheduled for the 21 December 2026 exam can download their admit card from the same official NTA links (Link-1 and Link-2).',
+      aHi: 'हाँ, 21 दिसंबर की परीक्षा वाले अभ्यर्थी भी इसी आधिकारिक लिंक (Link-1 व Link-2) से अपना एडमिट कार्ड डाउनलोड कर सकते हैं।'
+    },
+    {
+      q: 'Will candidates be allowed inside the exam centre with only the Exam City Slip?',
+      qHi: 'क्या एग्जाम सिटी स्लिप से परीक्षा केंद्र में प्रवेश मिलेगा?',
+      a: 'No. Candidates must carry a printed A4 copy of the Admit Card with Self-Declaration, a valid original photo ID, and a passport-size photo matching the application form.',
+      aHi: 'नहीं, प्रवेश के लिए मुख्य एडमिट कार्ड व स्व-घोषणा पत्र का A4 प्रिंट, आवेदन वाली पासपोर्ट साइज फोटो और एक मान्य मूल फोटो पहचान पत्र साथ लाना अनिवार्य है।'
+    },
+    {
+      q: 'Will the UGC NET December 2026 Admit Card be sent by post or available at the centre?',
+      qHi: 'क्या एडमिट कार्ड डाक से आएगा या परीक्षा केंद्र पर मिलेगा?',
+      a: 'No. Admit cards must be downloaded online from ugcnet.nta.nic.in prior to the exam; duplicate admit cards are not issued at exam centres or sent by post.',
+      aHi: 'नहीं, एडमिट कार्ड ऑनलाइन ही डाउनलोड कर प्रिंट निकालना होगा। यह डाक से नहीं भेजा जाएगा और न ही परीक्षा केंद्र पर डुप्लीकेट कार्ड जारी किया जाएगा।'
+    },
+    {
+      q: 'Is there any negative marking in UGC NET December 2026?',
+      qHi: 'क्या UGC NET दिसंबर 2026 परीक्षा में नेगेटिव मार्किंग है?',
+      a: 'No, there is no negative marking for wrong answers. Each correct answer carries 2 marks across 150 questions (300 total marks in 180 minutes).',
+      aHi: 'नहीं, गलत उत्तर पर कोई नेगेटिव मार्किंग नहीं है। दोनों पेपर में कुल 150 प्रश्न (300 अंक) होंगे और प्रत्येक सही उत्तर के 2 अंक मिलेंगे।'
+    }
+  ],
+  status: 'admit_card_out',
+  createdAt: '2026-12-08',
+  updatedAt: '2026-12-08'
+};
+
 export const RPSC_RAS_PRELIMS_ADMIT_CARD_2026: VacancyItem = {
   id: 'rpsc-ras-prelims-admit-card-2026',
   title: 'RPSC RAS प्री भर्ती परीक्षा 2026 : Exam City (District Location) जारी, एडमिट कार्ड 03 दिसंबर को',
@@ -1845,6 +2086,7 @@ export const RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026: VacancyItem 
 };
 
 export const ALL_SECTION_UPDATES_NOV_2026: VacancyItem[] = [
+  UGC_NET_DECEMBER_2026_ADMIT_CARD,
   RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026,
   RPSC_RAS_PRELIMS_ADMIT_CARD_2026,
   RAJASTHAN_PALANHAR_YOJANA_2026,

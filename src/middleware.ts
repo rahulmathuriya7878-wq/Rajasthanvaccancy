@@ -49,15 +49,13 @@ const KNOWN_CATEGORIES = new Set([
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
+  'ugc-net-december-2026-admit-card',
   'rajasthan-home-guard-recruitment-2026',
   'up-police-si-recruitment-2026',
   'uptet-2026-notification-online-form',
   'rrc-nr-apprentice-recruitment-2026',
   'dsssb-sweeper-chowkidar-recruitment-2026',
-  'indian-army-tes-57-recruitment-2026',
   'ibps-so-specialist-officer-recruitment-2026',
-  'rajasthan-police-constable-recruitment-2026',
-  'rajasthan-high-court-system-assistant-clerk-2026',
   'ssc-gd-constable-recruitment-2026',
   'rajasthan-gargi-puraskar-balika-protsahan-yojana-2026',
   'rajasthan-palanhar-yojana-2026',

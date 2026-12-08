@@ -71,6 +71,9 @@ const REMOVED_STATIC_VACANCY_IDS = new Set([
   'bsf-si-ldce-recruitment-2026',
   'rajasthan-cet-2027-updated-recruitment',
   'csir-npl-mts-recruitment-2026',
+  'indian-army-tes-57-recruitment-2026',
+  'rajasthan-police-constable-recruitment-2026',
+  'rajasthan-high-court-system-assistant-clerk-2026',
 ]);
 
 interface PageSearchParams {
