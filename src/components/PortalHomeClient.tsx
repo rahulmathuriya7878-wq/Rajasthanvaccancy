@@ -204,15 +204,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
         />
       ) : (
         <div className="space-y-5">
-          <div className="pt-1 pb-1 space-y-2">
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-              Sarkari <span className="text-[#15803d]">Vacancy News</span>
-            </h1>
-            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-4xl">
-              सभी प्रमुख नवीनतम भर्ती परीक्षा एवं जनकल्याणकारी सरकारी योजनाओं की सत्यापित हिंदी जानकारी।
-            </p>
-          </div>
-
           <FastUpdatesGrid
             vacancies={filteredVacancies}
             lang={lang}
