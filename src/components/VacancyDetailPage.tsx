@@ -36,9 +36,25 @@ import {
   type AdmitCardSectionTitles,
   generateDynamicPostFaqs,
 } from '../utils/faqSchemaBuilder';
-import { parseTableCellLink } from '../utils/adminPostUtils';
-
 export { isRajasthanRelatedPost, getAdmitCardTitles, type AdmitCardSectionTitles };
+
+function parseTableCellLink(rawCell?: string | null): { label: string; url: string } | null {
+  if (!rawCell || typeof rawCell !== 'string') return null;
+  const trimmed = rawCell.trim();
+  if (!trimmed) return null;
+  const mdMatch = trimmed.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/i);
+  if (mdMatch) {
+    return { label: mdMatch[1].trim() || 'Link', url: mdMatch[2].trim() };
+  }
+  const pipeMatch = trimmed.match(/^([^|]+)\|\s*(https?:\/\/\S+)$/i);
+  if (pipeMatch) {
+    return { label: pipeMatch[1].trim() || 'Link', url: pipeMatch[2].trim() };
+  }
+  if (/^https?:\/\/\S+$/i.test(trimmed)) {
+    return { label: 'Click Here', url: trimmed };
+  }
+  return null;
+}
 
 interface VacancyDetailPageProps {
   vacancy: VacancyItem;
@@ -46,7 +62,6 @@ interface VacancyDetailPageProps {
   lang: LanguageMode;
   allVacancies: VacancyItem[];
   onSelectOtherVacancy: (item: VacancyItem) => void;
-  isAdmin?: boolean;
   onSelectCategory?: (category: string) => void;
   onSearchKeyword?: (keyword: string) => void;
 }
@@ -536,7 +551,6 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
   lang,
   allVacancies,
   onSelectOtherVacancy,
-  isAdmin = false,
   onSelectCategory,
   onSearchKeyword,
 }) => {
@@ -1014,26 +1028,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
           </span>
         </nav>
 
-        {/* Action Buttons (Admin Only) */}
-        {isAdmin && (
-          <div className="flex items-center gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={async () => {
-                const ok = await copyTextToClipboard(getVacancyShareUrl(editablePost.id));
-                if (ok) {
-                  setCopiedLink(true);
-                  setTimeout(() => setCopiedLink(false), 2000);
-                }
-              }}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-[11px] transition cursor-pointer"
-              title="इस पोस्ट का पूरा URL कॉपी करें"
-            >
-              <Copy className="w-3 h-3" />
-              <span>{copiedLink ? '✓ Copied' : 'Copy URL'}</span>
-            </button>
-          </div>
-        )}
+
       </div>
 
       {/* Full-Width Clean Card Layout for Optimal Readability */}
@@ -3211,56 +3206,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                 })}
               </div>
 
-              {/* Trending Viral Tags / SEO Related Searches Card - Hidden for normal user, accessible only to admin */}
-              {isAdmin ? (
-                <section className="bg-gradient-to-r from-slate-50 via-blue-50/40 to-slate-50 rounded-xl p-4 sm:p-5 border border-blue-200/80 my-6 shadow-2xs">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3 pb-3 border-b border-blue-100">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-lg bg-rose-50 border border-rose-200 flex items-center justify-center shrink-0">
-                        <Flame className="w-4 h-4 fill-rose-600 text-rose-600 animate-bounce" />
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-slate-900 text-sm sm:text-base flex items-center gap-2">
-                          <span>{isHi ? 'वायरल टैग्स (Admin View)' : 'Viral Tags (Admin View)'}</span>
-                          <span className="text-[10px] bg-amber-100 text-amber-800 font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">
-                            {isHi ? 'केवल एडमिन' : 'Admin Only'}
-                          </span>
-                        </h3>
-                        <p className="text-[11px] text-slate-500">
-                          {isHi ? 'यह सेक्शन सामान्य यूजर्स के लिए छिपा हुआ है, केवल एडमिन मोड में दिखाई देता है।' : 'Hidden for normal users, visible only in admin mode for SEO tag management.'}
-                        </p>
-                      </div>
-                    </div>
 
-                  </div>
-
-                  {/* Viral Tags Badges Cloud */}
-                  <div className="flex flex-wrap items-center gap-2 pt-1">
-                    {displayTags.map((tag, idx) => {
-                      const cleanTag = tag.startsWith('#') ? tag : `#${tag}`;
-                      return (
-                        <span
-                          key={idx}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white hover:bg-blue-50 text-[#0056b3] border border-blue-200 hover:border-blue-400 shadow-2xs group"
-                        >
-                          <button
-                            type="button"
-                            onClick={() => handleTagClick(cleanTag)}
-                            className="inline-flex items-center gap-1.5 cursor-pointer text-left focus:outline-none"
-                            title={`${cleanTag} से संबंधित अन्य भर्तियां खोजें`}
-                          >
-                            <Tag className="w-3.5 h-3.5 text-[#0056b3]/70 group-hover:text-blue-700 shrink-0" />
-                            <span className="group-hover:underline underline-offset-2">{cleanTag}</span>
-                          </button>
-                        </span>
-                      );
-                    })}
-                  </div>
-                </section>
-              ) : (
-                /* Hidden for normal user, available semantically for search bots without UI footprint */
-                <div className="hidden" aria-hidden="true" data-post-tags={displayTags.join(', ')}></div>
-              )}
 
               {/* Entry Footer Meta: Categories, Tags & Post Navigation */}
               <footer className="entry-meta border-t border-slate-200 pt-5 mt-8">
@@ -3327,29 +3273,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                   </a>
                 </div>
 
-                {/* Tags Metadata Line - Only visible for admin, hidden for normal user */}
-                {isAdmin && (
-                  <div className="flex items-center gap-2 mb-6 flex-wrap text-xs font-semibold">
-                    <Tag className="w-4 h-4 text-[#0056b3]" />
-                    <span className="text-slate-700 font-bold">Tags (Admin):</span>
-                    {displayTags.slice(0, 6).map((tag, idx) => {
-                      const cleanTag = tag.startsWith('#') ? tag : `#${tag}`;
-                      return (
-                        <React.Fragment key={idx}>
-                          <button
-                            type="button"
-                            onClick={() => handleTagClick(cleanTag)}
-                            className="text-[#0056b3] hover:text-blue-800 hover:underline cursor-pointer font-semibold transition"
-                            style={{ color: '#0056b3' }}
-                          >
-                            {cleanTag}
-                          </button>
-                          {idx < Math.min(displayTags.length, 6) - 1 && <span className="text-slate-400">,</span>}
-                        </React.Fragment>
-                      );
-                    })}
-                  </div>
-                )}
+
 
                 {/* Post Navigation: Previous & Next Post Links */}
                 <nav className="grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-slate-200 pt-4">

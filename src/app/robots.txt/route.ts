@@ -37,7 +37,11 @@ Disallow: /admin
 Disallow: /api/
 Disallow: /*?search=
 
+Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/sitemap_index.xml
 Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/sitemap.xml
+Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/post-sitemap.xml
+Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/news-sitemap.xml
+Sitemap: ${DEFAULT_PRODUCTION_ORIGIN}/rss.xml
 `;
 
   return new NextResponse(body, {

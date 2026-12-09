@@ -123,9 +123,19 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({
           </div>
         </div>
 
-        {/* XML Sitemap & RSS Quick Links (Hidden for normal users, Admin only) */}
+        {/* XML Sitemap, RSS & IndexNow Quick Links (Admin only) */}
         {isAdmin && (
           <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/sitemap_index.xml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition"
+            >
+              <Globe className="w-3.5 h-3.5 text-emerald-300" />
+              <span>sitemap_index.xml</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
             <a
               href="/sitemap.xml"
               target="_blank"
@@ -134,6 +144,26 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({
             >
               <Globe className="w-3.5 h-3.5 text-emerald-400" />
               <span>sitemap.xml</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href="/post-sitemap.xml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold transition"
+            >
+              <Globe className="w-3.5 h-3.5 text-blue-200" />
+              <span>post-sitemap.xml</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href="/news-sitemap.xml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-700 hover:bg-purple-800 text-white text-xs font-bold transition"
+            >
+              <Globe className="w-3.5 h-3.5 text-purple-200" />
+              <span>news-sitemap.xml</span>
               <ExternalLink className="w-3 h-3" />
             </a>
             <a
@@ -154,6 +184,16 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({
             >
               <FileText className="w-3.5 h-3.5 text-slate-600" />
               <span>robots.txt</span>
+            </a>
+            <a
+              href="/8f2c3a1e4d9b7e05a6c8b1d4e2f3a5b7.txt"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold transition"
+              title="IndexNow Key File"
+            >
+              <span>⚡ IndexNow Key</span>
+              <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         )}

@@ -13,6 +13,8 @@ export async function GET() {
   rss += `  <description>Latest Rajasthan Government Job Notifications, Admit Cards, Results, and Sarkari Yojana</description>\n`;
   rss += `  <language>hi-IN</language>\n`;
   rss += `  <atom:link href="${baseUrl}/rss.xml" rel="self" type="application/rss+xml" />\n`;
+  rss += `  <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />\n`;
+  rss += `  <atom:link rel="hub" href="https://superfeedr.com/hubbub" />\n`;
 
   activeVacancies.slice(0, 100).forEach((v) => {
     const safeIso = toIso8601DateString(v.createdAt || v.updatedAt, '2026-11-13');

@@ -64,6 +64,18 @@ export const metadata: Metadata = {
       'Rajasthan & Central Govt job alerts: RSMSSB, RPSC, Rajasthan Police, REET, Patwari, Admit Card, Answer Key & Sarkari Result.',
     images: [`${SITE_URL}/og-preview.png`],
   },
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   other: {
     'google-site-verification': [
       'AkqUWtVgC1HPENLj_SBrFv7PcJ9i71wEK34SbAbQiT0',
@@ -71,6 +83,10 @@ export const metadata: Metadata = {
       'bAKCo-Lc77-L8y34N_6hBGgCnBeCRLdCr8Ev1R6Wspc',
     ],
     'google-adsense-account': 'ca-pub-3176571184961509',
+    'revisit-after': '1 days',
+    'rating': 'general',
+    'distribution': 'global',
+    'bingbot': 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   },
 };
 
@@ -123,7 +139,10 @@ export default function RootLayout({
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
         />
-        <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+        <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap_index.xml" />
+        <link rel="sitemap" type="application/xml" title="Main Sitemap" href="/sitemap.xml" />
+        <link rel="sitemap" type="application/xml" title="Post Sitemap" href="/post-sitemap.xml" />
+        <link rel="sitemap" type="application/xml" title="News Sitemap" href="/news-sitemap.xml" />
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3176571184961509"
@@ -135,23 +154,6 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <Script
-          id="gtm-script"
-          async
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-K2W295VF"
-        />
-        <Script
-          id="gtm-datalayer-init"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-            `,
-          }}
-        />
         <ErrorBoundary>
           <AuthProvider>
             <PortalProvider>
