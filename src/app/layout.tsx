@@ -9,7 +9,7 @@ import { DEFAULT_PRODUCTION_ORIGIN as SITE_URL } from '@/utils/seoCanonical';
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#d97706',
+  themeColor: '#ffffff',
 };
 
 export const metadata: Metadata = {

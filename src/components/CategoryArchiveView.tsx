@@ -4,8 +4,6 @@ import React from 'react';
 import {
   ArrowLeft,
   ChevronRight,
-  Search,
-  ExternalLink,
   Trash2,
   ShieldCheck,
 } from 'lucide-react';
@@ -25,8 +23,6 @@ interface CategoryArchiveViewProps {
   onSelectVacancy: (item: VacancyItem) => void;
   onClearCategory: () => void;
   onSelectCategory: (catKey: string) => void;
-  searchQuery?: string;
-  setSearchQuery?: (q: string) => void;
   isAdmin?: boolean;
   onDeleteVacancy?: (id: string) => void;
 }
@@ -52,8 +48,6 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
   onSelectVacancy,
   onClearCategory,
   onSelectCategory,
-  searchQuery = '',
-  setSearchQuery,
   isAdmin = false,
   onDeleteVacancy,
 }) => {
@@ -74,38 +68,9 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
 
   return (
     <div className="w-full space-y-6">
-      {/* Breadcrumb Navigation */}
-      <nav aria-label="Breadcrumb" className="text-xs text-slate-500 flex items-center gap-1.5 flex-wrap">
-        <button
-          type="button"
-          onClick={onClearCategory}
-          className="text-[#15803d] hover:underline font-bold flex items-center gap-1 cursor-pointer"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-          <span>{isHi ? 'मुख्य पृष्ठ (होम)' : 'Home'}</span>
-        </button>
-        <ChevronRight className="w-3 h-3 text-slate-400" aria-hidden="true" />
-        <span className="text-slate-400">{isHi ? 'श्रेणी' : 'Category'}</span>
-        <ChevronRight className="w-3 h-3 text-slate-400" aria-hidden="true" />
-        <span className="text-slate-800 font-bold headlight">
-          {isHi ? categoryTitleHi : categoryTitle}
-        </span>
-      </nav>
-
       {/* Category Archive Header Card */}
       <div className="bg-white rounded-xl p-5 border border-slate-200 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold text-[#15803d] mb-1">
-            <span>
-              {categoryKey === 'scheme'
-                ? (isHi ? 'सरकारी योजना अभिलेखागार' : 'Sarkari Yojana Archive')
-                : (isHi ? 'श्रेणी अभिलेखागार' : 'Category Archive')}
-            </span>
-            <span aria-hidden="true" className="text-slate-300">·</span>
-            <span className="text-slate-500 font-medium tabular-nums">
-              {strictCategoryVacancies.length} {categoryKey === 'scheme' ? (isHi ? 'योजनाएं उपलब्ध' : 'Schemes found') : (isHi ? 'पोस्ट उपलब्ध' : 'Posts found')}
-            </span>
-          </div>
           <h1 className="text-xl sm:text-2xl font-black text-slate-900 headlight">
             {isHi ? categoryTitleHi : categoryTitle}
           </h1>
@@ -140,7 +105,6 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
             <div className="space-y-4">
               {strictCategoryVacancies.map((item) => {
                 const title = isHi ? (item.titleHi || item.title) : item.title;
-                const date = formatDisplayDate(item.updatedAt || item.importantDates?.notificationDate || item.createdAt);
 
                 return (
                   <article
@@ -169,7 +133,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                         </div>
                       )}
 
-                      <h2 className="entry-title leading-snug mb-2">
+                      <h2 className="entry-title leading-snug">
                         <a
                           href={`/${encodeURIComponent(item.id)}`}
                           onClick={(e) => {
@@ -183,30 +147,6 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
                           {title}
                         </a>
                       </h2>
-
-                      <div className="entry-meta text-xs text-[#575760] flex items-center gap-2 flex-wrap">
-                        <span className="posted-on">
-                          <time className="entry-date published">{date}</time>
-                        </span>
-                        <span className="text-slate-300">•</span>
-                        <span className="byline">
-                          by{' '}
-                          <a
-                            href="/?policy=about"
-                            className="font-bold text-[#0056b3] hover:underline"
-                          >
-                            sarkarivacancynews.com Editorial
-                          </a>
-                        </span>
-                        {item.organization && (
-                          <>
-                            <span className="text-slate-300">•</span>
-                            <span className="bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-bold text-[11px]">
-                              {item.organization}
-                            </span>
-                          </>
-                        )}
-                      </div>
                     </header>
                   </article>
                 );
@@ -243,26 +183,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
 
         {/* Right Column: Sidebar */}
         <aside className="lg:col-span-4 space-y-6">
-          {/* 1. Sidebar Search Widget */}
-          <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-xs">
-            <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-3 headlight">
-              {categoryKey === 'scheme'
-                ? (isHi ? 'सरकारी योजना खोजें' : 'Search Schemes')
-                : (isHi ? 'भर्ती या सूचना खोजें' : 'Search Posts')}
-            </h3>
-            <div className="relative">
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery && setSearchQuery(e.target.value)}
-                placeholder={categoryKey === 'scheme' ? (isHi ? 'योजना का नाम खोजें...' : 'Search scheme...') : (isHi ? 'यहाँ सर्च करें...' : 'Search here...')}
-                className="w-full bg-slate-50 focus:bg-white text-slate-900 text-xs pl-8 pr-3 py-2 rounded-lg border border-slate-200 focus:outline-none focus:border-[#15803d]"
-              />
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" aria-hidden="true" />
-            </div>
-          </div>
-
-          {/* 2. Active Category Sections Filter */}
+          {/* 1. Active Category Sections Filter */}
           <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-xs">
             <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-3 headlight">
               {isHi ? 'मुख्य सेक्शंस' : 'Important Sections'}
@@ -293,39 +214,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
             </div>
           </div>
 
-          {/* 3. Social Media Communities */}
-          <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-xs space-y-3">
-            <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 headlight">
-              {isHi ? 'सोशल मीडिया से जुड़ें' : 'Join Our Communities'}
-            </h3>
-            <p className="text-xs text-slate-600">
-              {isHi
-                ? 'सरकारी नौकरी, एडमिट कार्ड और रिजल्ट की सबसे तेज अपडेट सीधे अपने फोन पर पाएं।'
-                : 'Get fastest job and result updates directly on WhatsApp & Telegram.'}
-            </p>
-            <div className="space-y-2">
-              <a
-                href="https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="no-link-color w-full bg-[#15803d] hover:bg-[#166534] !text-white text-xs font-black py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition shadow-xs"
-              >
-                <span>Join WhatsApp for Updates</span>
-                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
-              <a
-                href="https://t.me/sarkarivacancynew"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="no-link-color w-full bg-[#0369a1] hover:bg-[#075985] !text-white text-xs font-black py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 transition shadow-xs"
-              >
-                <span>Join Telegram for Updates</span>
-                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-
-          {/* 4. Recent Posts Widget */}
+          {/* 2. Recent Posts Widget */}
           <div className="bg-white rounded-xl p-4 border border-blue-100 shadow-xs">
             <h3
               className="text-xs font-extrabold uppercase tracking-wider text-[#0056b3] border-b border-blue-200 pb-2 mb-3 flex items-center gap-1.5"

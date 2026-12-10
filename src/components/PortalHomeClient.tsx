@@ -44,7 +44,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     vacancies,
     filteredVacancies,
     searchQuery,
-    setSearchQuery,
     selectedCategory,
     selectedVacancy,
     activePolicyView,
@@ -194,8 +193,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
           onSelectVacancy={handleSelectVacancy}
           onClearCategory={handleGoHome}
           onSelectCategory={(catKey) => handleSelectCategory(catKey)}
-          searchQuery={searchQuery}
-          setSearchQuery={setSearchQuery}
           isAdmin={isAdmin}
           onDeleteVacancy={handleDeleteVacancy}
         />

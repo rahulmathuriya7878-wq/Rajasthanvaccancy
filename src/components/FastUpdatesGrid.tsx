@@ -63,8 +63,12 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
     return raw.length > 52 ? `${raw.slice(0, 50).trim()}…` : raw;
   };
 
+  const MAX_POSTS_PER_HOME_BOX = 10;
+
   const renderSectionBox = (sec: typeof row1Sections[0]) => {
     const isYojanaBox = sec.key === 'scheme';
+    const visibleItems = sec.items.slice(0, MAX_POSTS_PER_HOME_BOX);
+    const hasMorePosts = sec.items.length > MAX_POSTS_PER_HOME_BOX;
 
     return (
       <div 
@@ -108,8 +112,8 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
         {/* Clean List of Posts (Dates removed beneath post titles) */}
         <div className="job-section-card-body p-3 sm:p-4 pt-2 flex-1 flex flex-col justify-between min-w-0">
           <div className="space-y-3 sm:space-y-3.5 min-w-0">
-            {sec.items.length > 0 ? (
-              sec.items.slice(0, 100).map((item) => {
+            {visibleItems.length > 0 ? (
+              visibleItems.map((item) => {
                 const yojanaBenefit = isYojanaBox ? getYojanaBenefitSummary(item) : '';
                 return (
                 <div 
@@ -173,29 +177,31 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
             )}
           </div>
 
-          {/* View More Link at Bottom Right */}
-          <div className="text-right pt-3 mt-2 border-t border-slate-100">
-            <a
-              href={`/?category=${encodeURIComponent(sec.categoryType)}`}
-              onClick={(e) => {
-                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                if (onFilterCategory) {
-                  e.preventDefault();
-                  onFilterCategory(sec.categoryType);
+          {/* View More Link at Bottom Right (only shown when posts exceed 10) */}
+          {hasMorePosts && (
+            <div className="text-right pt-3 mt-2 border-t border-slate-100">
+              <a
+                href={`/?category=${encodeURIComponent(sec.categoryType)}`}
+                onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                  if (onFilterCategory) {
+                    e.preventDefault();
+                    onFilterCategory(sec.categoryType);
+                  }
+                }}
+                aria-label={
+                  isYojanaBox
+                    ? (isHi ? 'सभी सरकारी योजनाएं देखें' : 'View All Sarkari Yojana')
+                    : (isHi ? `${sec.title} की सभी पोस्ट देखें` : `View more ${sec.title}`)
                 }
-              }}
-              aria-label={
-                isYojanaBox
-                  ? (isHi ? 'सभी सरकारी योजनाएं देखें' : 'View All Sarkari Yojana')
-                  : (isHi ? `${sec.title} की सभी पोस्ट देखें` : `View more ${sec.title}`)
-              }
-              className="font-bold text-xs hover:underline cursor-pointer inline-flex items-center gap-0.5"
-              style={{ color: '#b91c1c' }}
-            >
-              <span>{isYojanaBox ? (isHi ? 'सभी योजनाएं देखें..' : 'View All Schemes..') : 'View More..'}</span>
-              <span className="sr-only"> ({sec.title})</span>
-            </a>
-          </div>
+                className="font-bold text-xs hover:underline cursor-pointer inline-flex items-center gap-0.5"
+                style={{ color: '#b91c1c' }}
+              >
+                <span>{isYojanaBox ? (isHi ? 'सभी योजनाएं देखें..' : 'View All Schemes..') : 'View More..'}</span>
+                <span className="sr-only"> ({sec.title})</span>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     );
