@@ -50,7 +50,6 @@ const KNOWN_CATEGORIES = new Set([
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
   'rajasthan-whatsapp-e-mitra-2026',
   'ugc-net-december-2026-admit-card',
-  'rajasthan-home-guard-recruitment-2026',
   'up-police-si-recruitment-2026',
   'uptet-2026-notification-online-form',
   'rrc-nr-apprentice-recruitment-2026',
@@ -276,6 +275,11 @@ export async function middleware(request: NextRequest) {
     hostname.endsWith('.workers.dev');
   if (isPreviewMirrorHost) {
     response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+  } else {
+    response.headers.set(
+      'X-Robots-Tag',
+      'index, follow, max-image-preview:large, max-snippet:-1'
+    );
   }
 
   return response;

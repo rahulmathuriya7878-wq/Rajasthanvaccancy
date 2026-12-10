@@ -141,7 +141,6 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
           onSelectVacancy={handleSelectVacancy}
           onSelectCategory={(cat) => handleSelectCategory(cat)}
           onSelectPolicy={(policy) => handleSelectPolicy(policy)}
-          isAdmin={isAdmin}
         />
       ) : effectiveVacancy ? (
         <FullPagePostView

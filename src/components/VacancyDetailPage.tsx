@@ -10,7 +10,6 @@ import {
   Folder,
   MessageCircle,
   Check,
-  Home,
   Copy,
   ExternalLink,
   Tag,
@@ -977,60 +976,6 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
 
   return (
     <div className="w-full text-[#222222] space-y-3 sm:space-y-4">
-      {/* Top Breadcrumb & Action Toolbar */}
-      <div className="bg-white rounded-lg border border-slate-200 px-3 sm:px-4 py-2.5 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
-        {/* Breadcrumb Trail */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 flex-wrap text-slate-600 font-medium">
-          <a
-            href="/"
-            onClick={(e) => {
-              e.preventDefault();
-              onBack();
-            }}
-            className="flex items-center gap-1 text-slate-700 hover:text-[#0056b3] transition cursor-pointer font-bold"
-            title="मुख्य पृष्ठ"
-          >
-            <Home className="w-3.5 h-3.5 text-slate-500" />
-            <span>Home</span>
-          </a>
-          <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
-          <a
-            href={`/?category=${encodeURIComponent(normalizeBreadcrumbCategoryKey(editablePost.category))}`}
-            onClick={(e) => {
-              e.preventDefault();
-              if (onSelectCategory) {
-                onSelectCategory(normalizeBreadcrumbCategoryKey(editablePost.category));
-              } else {
-                onBack();
-              }
-            }}
-            className="text-slate-700 hover:text-[#0056b3] transition cursor-pointer font-semibold"
-          >
-            {editablePost.category === 'admit_card' 
-              ? (isHi ? 'एडमिट कार्ड' : 'Admit Card')
-              : editablePost.category === 'result'
-              ? (isHi ? 'रिजल्ट' : 'Result')
-              : editablePost.category === 'answer_key'
-              ? (isHi ? 'उत्तर कुंजी' : 'Answer Key')
-              : editablePost.category === 'syllabus'
-              ? (isHi ? 'सिलेबस' : 'Syllabus')
-              : editablePost.category === 'scheme'
-              ? (isHi ? 'सरकारी योजना' : 'Sarkari Yojana')
-              : editablePost.category === 'news'
-              ? (isHi ? 'लेटेस्ट न्यूज़' : 'Latest News')
-              : editablePost.category === 'exam_date'
-              ? (isHi ? 'परीक्षा तिथि' : 'Exam Dates')
-              : (isHi ? 'लेटेस्ट जॉब्स' : 'Latest Jobs')}
-          </a>
-          <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
-          <span className="text-slate-900 font-bold truncate max-w-[200px] sm:max-w-xs md:max-w-md">
-            {editablePost.shortTitleHi || editablePost.shortTitle || shortJobName}
-          </span>
-        </nav>
-
-
-      </div>
-
       {/* Full-Width Clean Card Layout for Optimal Readability */}
       <div className="w-full max-w-4xl mx-auto min-w-0">
         {/* Main Article Content Area */}

@@ -2,35 +2,25 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Globe, Mail, ShieldCheck } from 'lucide-react';
-import { useAuth } from '../context/AuthContext';
+import { Mail, ShieldCheck } from 'lucide-react';
 import { useOptionalPortal } from '../context/PortalContext';
-import { INITIAL_VACANCIES } from '../data/mockVacancies';
 import { LanguageMode, VacancyItem } from '../types';
 
 interface FooterProps {
   lang?: LanguageMode;
   onSelectPolicy?: (policy: 'privacy' | 'terms' | 'contact' | 'about' | 'disclaimer' | 'sitemap') => void;
   onSelectVacancy?: (item: VacancyItem) => void;
-  isAdmin?: boolean;
 }
 
 export const Footer: React.FC<FooterProps> = ({
   lang: langProp,
   onSelectPolicy: onSelectPolicyProp,
-  onSelectVacancy: onSelectVacancyProp,
-  isAdmin: isAdminProp,
 }) => {
-  const { isAdmin: authIsAdmin } = useAuth();
   const portal = useOptionalPortal();
   const lang = langProp ?? portal?.lang ?? 'hi';
   const onSelectPolicy = onSelectPolicyProp ?? portal?.handleSelectPolicy ?? (() => {});
-  const onSelectVacancy = onSelectVacancyProp ?? portal?.handleSelectVacancy;
   const onSelectCategory = portal?.handleSelectCategory;
-  const isAdmin = isAdminProp ?? authIsAdmin;
   const isHi = lang === 'hi';
-  const directoryVacancies =
-    portal?.vacancies && portal.vacancies.length > 0 ? portal.vacancies : INITIAL_VACANCIES;
 
   return (
     <footer
@@ -203,7 +193,7 @@ export const Footer: React.FC<FooterProps> = ({
             © {new Date().getFullYear()} sarkarivacancynews.com —{' '}
             {isHi ? 'सर्वाधिकार सुरक्षित।' : 'All Rights Reserved.'}
           </div>
-          {isAdmin && (
+          <div className="flex flex-wrap items-center gap-4">
             <a
               href="/?policy=sitemap"
               onClick={(e) => {
@@ -213,9 +203,25 @@ export const Footer: React.FC<FooterProps> = ({
               }}
               className="hover:text-[#15803d] transition cursor-pointer font-semibold text-slate-700"
             >
-              {isHi ? 'HTML साइटमैप (Admin)' : 'HTML Sitemap'}
+              {isHi ? 'HTML साइटमैप (HTML Sitemap)' : 'HTML Sitemap'}
             </a>
-          )}
+            <a
+              href="/sitemap_index.xml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#15803d] transition font-semibold text-slate-700"
+            >
+              Sitemap Index
+            </a>
+            <a
+              href="/rss.xml"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#15803d] transition font-semibold text-slate-700"
+            >
+              RSS Feed
+            </a>
+          </div>
         </div>
       </div>
     </footer>

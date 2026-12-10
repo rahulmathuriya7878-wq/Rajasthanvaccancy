@@ -126,6 +126,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         'bsf-si-ldce-recruitment-2026',
         'rajasthan-cet-2027-updated-recruitment',
         'csir-npl-mts-recruitment-2026',
+        'rajasthan-home-guard-recruitment-2026',
       ]);
 
       const mergedMap = new Map<string, VacancyItem>();

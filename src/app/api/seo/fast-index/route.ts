@@ -7,13 +7,31 @@ import {
 } from '@/utils/fastIndexing';
 import { DEFAULT_PRODUCTION_ORIGIN } from '@/utils/seoCanonical';
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const pingParam = request.nextUrl.searchParams.get('ping');
+  if (pingParam === '1' || pingParam === 'true') {
+    const result = await submitFastIndex(undefined, DEFAULT_PRODUCTION_ORIGIN);
+    return NextResponse.json({
+      ok: result.ok,
+      service: 'sarkarivacancynews.com Fast Indexing Service',
+      totalUrls: result.totalUrls,
+      indexNowStatus: result.indexNowStatus,
+      indexNowMessage: result.indexNowMessage,
+      bingStatus: result.bingStatus,
+      yandexStatus: result.yandexStatus,
+      seznamStatus: result.seznamStatus,
+      webSubStatus: result.webSubStatus,
+      sitemapPingStatus: result.sitemapPingStatus,
+      timestamp: result.timestamp,
+    });
+  }
+
   const allUrls = getIndexableSiteUrls(DEFAULT_PRODUCTION_ORIGIN);
 
   return NextResponse.json({
     ok: true,
     service: 'sarkarivacancynews.com Fast Indexing Service',
-    protocol: 'IndexNow 1.0',
+    protocol: 'IndexNow 1.0 + WebSub (PubSubHubbub)',
     host: new URL(DEFAULT_PRODUCTION_ORIGIN).host,
     key: INDEXNOW_KEY,
     keyLocation: INDEXNOW_KEY_LOCATION,
@@ -51,6 +69,12 @@ export async function POST(request: NextRequest) {
     ok: result.ok,
     totalUrls: result.totalUrls,
     indexNowStatus: result.indexNowStatus,
+    indexNowMessage: result.indexNowMessage,
+    bingStatus: result.bingStatus,
+    yandexStatus: result.yandexStatus,
+    seznamStatus: result.seznamStatus,
+    webSubStatus: result.webSubStatus,
+    sitemapPingStatus: result.sitemapPingStatus,
     timestamp: result.timestamp,
   });
 }

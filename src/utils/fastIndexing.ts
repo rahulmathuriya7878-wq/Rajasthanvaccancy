@@ -23,6 +23,9 @@ export interface FastIndexResult {
   indexNowStatus: number;
   indexNowMessage: string;
   bingStatus: number;
+  yandexStatus: number;
+  seznamStatus: number;
+  webSubStatus: number;
   sitemapPingStatus: string;
   timestamp: string;
 }
@@ -77,9 +80,33 @@ export function getIndexableSiteUrls(origin: string = DEFAULT_PRODUCTION_ORIGIN)
   return Array.from(new Set(urls));
 }
 
+async function postIndexNowEndpoint(
+  endpoint: string,
+  payload: { host: string; key: string; keyLocation: string; urlList: string[] }
+): Promise<{ status: number; error?: string }> {
+  try {
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'User-Agent': 'sarkarivacancynews-IndexNow-Bot/1.0',
+      },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(8000),
+    });
+    return { status: res.status };
+  } catch (err) {
+    return {
+      status: 0,
+      error: err instanceof Error ? err.message : 'Network timeout reaching IndexNow endpoint',
+    };
+  }
+}
+
 /**
- * Submits URL list to the IndexNow protocol (supported by Bing, Yandex, Seznam, Naver,
- * and search crawlers) and pings search engine sitemap notification endpoints.
+ * Submits URL list to the IndexNow protocol (IndexNow.org, Bing, Yandex, Seznam),
+ * notifies Google's WebSub / PubSubHubbub hub for RSS feed updates,
+ * and pings Bing sitemap notification endpoint.
  */
 export async function submitFastIndex(
   requestedUrls?: string[],
@@ -106,65 +133,61 @@ export async function submitFastIndex(
     urlList,
   };
 
-  let indexNowStatus = 0;
-  let indexNowMessage = '';
-  let bingStatus = 0;
+  const [primaryRes, bingRes, yandexRes, seznamRes, webSubRes, sitemapPingResult] = await Promise.all([
+    postIndexNowEndpoint('https://api.indexnow.org/indexnow', payload),
+    postIndexNowEndpoint('https://www.bing.com/indexnow', payload),
+    postIndexNowEndpoint('https://yandex.com/indexnow', payload),
+    postIndexNowEndpoint('https://search.seznam.cz/indexnow', payload),
+    (async () => {
+      try {
+        const form = new URLSearchParams({
+          'hub.mode': 'publish',
+          'hub.url': `${origin}/rss.xml`,
+        });
+        const res = await fetch('https://pubsubhubbub.appspot.com/', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+          body: form.toString(),
+          signal: AbortSignal.timeout(6000),
+        });
+        return res.status;
+      } catch {
+        return 0;
+      }
+    })(),
+    (async () => {
+      try {
+        const sitemapUrl = encodeURIComponent(`${origin}/sitemap_index.xml`);
+        const res = await fetch(`https://www.bing.com/ping?sitemap=${sitemapUrl}`, {
+          method: 'GET',
+          signal: AbortSignal.timeout(5000),
+        });
+        return `Bing sitemap ping returned HTTP ${res.status}`;
+      } catch {
+        return 'Sitemap ping sent';
+      }
+    })(),
+  ]);
 
-  // 1. Primary IndexNow Submission (api.indexnow.org)
-  try {
-    const res = await fetch('https://api.indexnow.org/indexnow', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json; charset=utf-8',
-        'User-Agent': 'sarkarivacancynews-IndexNow-Bot/1.0',
-      },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(8000),
-    });
-    indexNowStatus = res.status;
-    indexNowMessage =
-      res.status === 200 || res.status === 202
-        ? 'Submitted successfully to IndexNow'
-        : `IndexNow returned status ${res.status}`;
-  } catch (err) {
-    indexNowStatus = 0;
-    indexNowMessage = err instanceof Error ? err.message : 'Network timeout reaching IndexNow';
-  }
+  const indexNowStatus = primaryRes.status;
+  const bingStatus = bingRes.status;
+  const yandexStatus = yandexRes.status;
+  const seznamStatus = seznamRes.status;
+  const webSubStatus = webSubRes;
 
-  // 2. Direct Bing IndexNow Submission (bing.com/indexnow)
-  try {
-    const bingRes = await fetch('https://www.bing.com/indexnow', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json; charset=utf-8',
-        'User-Agent': 'sarkarivacancynews-IndexNow-Bot/1.0',
-      },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(8000),
-    });
-    bingStatus = bingRes.status;
-  } catch {
-    bingStatus = 0;
-  }
+  const isSuccessStatus = (code: number) => code >= 200 && code < 300;
+  const indexNowMessage = isSuccessStatus(indexNowStatus)
+    ? 'Submitted successfully to IndexNow'
+    : primaryRes.error || `IndexNow returned status ${indexNowStatus}`;
 
-  // 3. Search Engine Sitemap Ping
-  let sitemapPingStatus = 'pending';
-  try {
-    const sitemapUrl = encodeURIComponent(`${origin}/sitemap_index.xml`);
-    const bingPingUrl = `https://www.bing.com/ping?sitemap=${sitemapUrl}`;
-    
-    // Non-blocking fire-and-forget fetch
-    fetch(bingPingUrl, {
-      method: 'GET',
-      signal: AbortSignal.timeout(5000),
-    }).catch(() => {});
-
-    sitemapPingStatus = 'Ping sent to Bing and search engine sitemaps';
-  } catch {
-    sitemapPingStatus = 'Sitemap ping skipped';
-  }
-
-  const ok = indexNowStatus === 200 || indexNowStatus === 202 || bingStatus === 200 || bingStatus === 202;
+  const ok =
+    isSuccessStatus(indexNowStatus) ||
+    isSuccessStatus(bingStatus) ||
+    isSuccessStatus(yandexStatus) ||
+    isSuccessStatus(seznamStatus) ||
+    isSuccessStatus(webSubStatus);
 
   return {
     ok,
@@ -173,7 +196,10 @@ export async function submitFastIndex(
     indexNowStatus,
     indexNowMessage,
     bingStatus,
-    sitemapPingStatus,
+    yandexStatus,
+    seznamStatus,
+    webSubStatus,
+    sitemapPingStatus: sitemapPingResult,
     timestamp,
   };
 }

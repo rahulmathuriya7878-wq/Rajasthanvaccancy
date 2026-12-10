@@ -3,6 +3,7 @@ import { INITIAL_VACANCIES } from '@/data/mockVacancies';
 import { filterActivePostsWithinDays, toIso8601DateString } from '@/utils/dateUtils';
 import { filterVacanciesByCategory } from '@/utils/categoryFilter';
 import { DEFAULT_PRODUCTION_ORIGIN } from '@/utils/seoCanonical';
+import { getSocialOgImageUrl } from '@/utils/shareUtils';
 import type { VacancyItem } from '@/types';
 
 const INDEXABLE_CATEGORIES = [
@@ -48,8 +49,8 @@ export async function GET() {
   const activeVacancies = filterActivePostsWithinDays(INITIAL_VACANCIES);
   const siteLatestMod = getLatestDateForItems(activeVacancies);
 
-  let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-  xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/`)}</loc>\n    <lastmod>${siteLatestMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n`;
+  let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
+  xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/`)}</loc>\n    <lastmod>${siteLatestMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n    <image:image>\n      <image:loc>${escapeXml(`${baseUrl}/og-preview.png`)}</image:loc>\n    </image:image>\n  </url>\n`;
 
   INDEXABLE_CATEGORIES.forEach((cat) => {
     const catItems = filterVacanciesByCategory(activeVacancies, cat);
@@ -63,10 +64,12 @@ export async function GET() {
   activeVacancies.forEach((v) => {
     const validLastmod = getPostLastMod(v);
     const priority = v.isTrending || v.isHot ? '0.9' : '0.8';
-    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?vacancy=${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
+    const imageUrl = getSocialOgImageUrl(v);
+    const titleText = escapeXml(v.titleHi || v.title);
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?vacancy=${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${priority}</priority>\n    <image:image>\n      <image:loc>${escapeXml(imageUrl)}</image:loc>\n      <image:title>${titleText}</image:title>\n    </image:image>\n  </url>\n`;
   });
 
-  const policyPages = ['about', 'contact', 'privacy', 'terms', 'disclaimer'];
+  const policyPages = ['about', 'contact', 'privacy', 'terms', 'disclaimer', 'sitemap'];
   policyPages.forEach((p) => {
     xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?policy=${p}`)}</loc>\n    <lastmod>${FALLBACK_STABLE_DATE}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>\n`;
   });
@@ -76,7 +79,7 @@ export async function GET() {
   return new NextResponse(xml, {
     headers: {
       'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600, s-maxage=3600',
+      'Cache-Control': 'public, max-age=300, s-maxage=300, stale-while-revalidate=600',
     },
   });
 }
