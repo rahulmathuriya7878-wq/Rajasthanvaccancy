@@ -56,6 +56,7 @@ interface PortalContextType {
   setIsAdminLoginOpen: (open: boolean) => void;
   toastMessage: string | null;
   showToast: (msg: string) => void;
+  isCloudLoaded: boolean;
   handleGoHome: () => void;
   handleSelectVacancy: (item: VacancyItem) => void;
   handleSelectCategory: (cat: string) => void;
@@ -76,7 +77,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const pathname = usePathname();
   const router = useRouter();
   const { isCloudAdmin } = useAuth();
-  const isHomeRoute = !pathname || pathname === '/';
+  const isHomeRoute = pathname !== '/photo-signature-resize-tool';
   const [lang] = useState<LanguageMode>('hi');
   const [deletedIds, setDeletedIds] = useState<string[]>([]);
   const [vacancies, setVacancies] = useState<VacancyItem[]>(() =>
@@ -89,6 +90,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [isAdminLoginOpen, setIsAdminLoginOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [hasMounted, setHasMounted] = useState(false);
+  const [isCloudLoaded, setIsCloudLoaded] = useState(false);
 
   const isUnresolvedInitialUrlRef = useRef<boolean>(false);
   const deletedIdsRef = useRef<string[]>(deletedIds);
@@ -213,7 +215,8 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
             v.id !== 'csir-npl-mts-recruitment-2026' &&
             v.id !== 'indian-army-tes-57-recruitment-2026' &&
             v.id !== 'rajasthan-police-constable-recruitment-2026' &&
-            v.id !== 'rajasthan-high-court-system-assistant-clerk-2026'
+            v.id !== 'rajasthan-high-court-system-assistant-clerk-2026' &&
+            v.id !== 'rajasthan-home-guard-recruitment-2026'
         ),
         AUTO_DELETE_MAX_AGE_DAYS
       );
@@ -350,7 +353,10 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     };
 
     const startSync = async () => {
-      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+        if (isMounted) setIsCloudLoaded(true);
+        return;
+      }
       try {
         const { fetchVacancyOverridesOnce, subscribeVacancyOverrides } = await import('../services/vacancyCloudSync');
         if (!isMounted) return;
@@ -361,20 +367,28 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
             unsubscribe = null;
           }
           unsubscribe = subscribeVacancyOverrides(
-            applyCloudSnapshot,
+            (data) => {
+              applyCloudSnapshot(data);
+              if (isMounted) setIsCloudLoaded(true);
+            },
             (err) => {
               console.warn('Firestore real-time vacancy override listener warning:', err);
+              if (isMounted) setIsCloudLoaded(true);
             }
           );
           hasLoadedOnce = true;
         } else if (!hasLoadedOnce) {
           const cloudData = await fetchVacancyOverridesOnce();
-          if (!isMounted || !cloudData) return;
+          if (!isMounted) return;
           hasLoadedOnce = true;
-          applyCloudSnapshot(cloudData);
+          if (cloudData) {
+            applyCloudSnapshot(cloudData);
+          }
+          setIsCloudLoaded(true);
         }
       } catch (err) {
         console.warn('Failed to initialize Firestore sync:', err);
+        if (isMounted) setIsCloudLoaded(true);
       }
     };
 
@@ -485,11 +499,10 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
       if (selectedVacancy) {
         isUnresolvedInitialUrlRef.current = false;
-        if (currentVacancyId !== selectedVacancy.id || url.pathname !== '/' || url.searchParams.has('policy')) {
-          url.pathname = '/';
-          url.searchParams.set('vacancy', selectedVacancy.id);
-          url.searchParams.delete('category');
-          url.searchParams.delete('policy');
+        const targetSlugPath = `/${encodeURIComponent(selectedVacancy.id)}`;
+        if (url.pathname !== targetSlugPath || url.search !== '') {
+          url.pathname = targetSlugPath;
+          url.search = '';
           window.history.replaceState({ vacancyId: selectedVacancy.id }, '', url.toString());
         }
         const titleText = `${isHi ? selectedVacancy.titleHi || selectedVacancy.title : selectedVacancy.title} - sarkarivacancynews.com`;
@@ -561,12 +574,18 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
           document.title = 'पोस्ट उपलब्ध नहीं है (404) - sarkarivacancynews.com';
           return;
         }
-        // If URL has initial query params that haven't committed state yet, hydrate them instead of stripping them
+        // If URL has initial query params or /:slug path that haven't committed state yet, hydrate them instead of stripping them
         const urlPolicy = url.searchParams.get('policy')?.trim().toLowerCase();
         const urlCategory = url.searchParams.get('category')?.trim();
-        if (currentVacancyId || urlPolicy || (urlCategory && urlCategory.toUpperCase() !== 'ALL')) {
+        const cleanPathSlug = url.pathname.replace(/^\/+|\/+$/g, '');
+        const pathVacancyId =
+          cleanPathSlug && cleanPathSlug !== 'photo-signature-resize-tool' && !cleanPathSlug.includes('.')
+            ? decodeURIComponent(cleanPathSlug)
+            : null;
+        const effectiveVacancyParam = currentVacancyId || pathVacancyId;
+        if (effectiveVacancyParam || urlPolicy || (urlCategory && urlCategory.toUpperCase() !== 'ALL')) {
           hydrateInitialParams({
-            vacancy: currentVacancyId,
+            vacancy: effectiveVacancyParam,
             category: urlCategory,
             policy: urlPolicy,
             search: url.searchParams.get('search'),
@@ -585,10 +604,18 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   useEffect(() => {
     const handlePopState = () => {
       const params = new URLSearchParams(window.location.search);
-      const cleanPath = window.location.pathname.replace(/^\/|\/$/g, '');
+      const cleanPath = window.location.pathname.replace(/^\/|\/+$/g, '');
       const policyParam = params.get('policy');
       const categoryParam = params.get('category');
-      const vacancyId = params.get('vacancy') || (cleanPath && cleanPath !== '' && !cleanPath.includes('.') ? cleanPath : null);
+      let pathSlug: string | null = null;
+      if (cleanPath && cleanPath !== 'photo-signature-resize-tool' && !cleanPath.includes('.')) {
+        try {
+          pathSlug = decodeURIComponent(cleanPath);
+        } catch {
+          pathSlug = cleanPath;
+        }
+      }
+      const vacancyId = params.get('vacancy') || pathSlug;
       if (vacancyId) {
         const lower = vacancyId.toLowerCase();
         const found =
@@ -671,14 +698,14 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     setActivePolicyView(null);
     setSelectedCategory('ALL');
     setSelectedVacancy(item);
-    const nextSearch = `?vacancy=${encodeURIComponent(item.id)}`;
+    const nextPath = `/${encodeURIComponent(item.id)}`;
     if (!isHomeRoute) {
-      router.push(`/${nextSearch}`);
+      router.push(nextPath);
       return;
     }
     if (typeof window !== 'undefined') {
-      if (window.location.pathname !== '/' || window.location.search !== nextSearch) {
-        window.history.pushState({ vacancyId: item.id }, '', `/${nextSearch}`);
+      if (window.location.pathname !== nextPath || window.location.search !== '') {
+        window.history.pushState({ vacancyId: item.id }, '', nextPath);
       }
     }
   }, [isHomeRoute, router]);
@@ -798,6 +825,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         setIsAdminLoginOpen,
         toastMessage,
         showToast,
+        isCloudLoaded,
         handleGoHome,
         handleSelectVacancy,
         handleSelectCategory,

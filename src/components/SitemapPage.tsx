@@ -289,7 +289,7 @@ export const SitemapPage: React.FC<SitemapPageProps> = ({
                 {sec.items.map((item) => (
                   <li key={item.id} className="pt-2.5 first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
                     <a
-                      href={`/?vacancy=${encodeURIComponent(item.id)}`}
+                      href={`/${encodeURIComponent(item.id)}`}
                       onClick={(e) => {
                         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                         e.preventDefault();

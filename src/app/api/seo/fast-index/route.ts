@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
   } else if (typeof body.slug === 'string' && body.slug.trim()) {
     urls = [
       `${DEFAULT_PRODUCTION_ORIGIN}/`,
-      `${DEFAULT_PRODUCTION_ORIGIN}/?vacancy=${encodeURIComponent(body.slug.trim())}`,
+      `${DEFAULT_PRODUCTION_ORIGIN}/${encodeURIComponent(body.slug.trim())}`,
     ];
   }
 

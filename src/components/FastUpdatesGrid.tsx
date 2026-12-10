@@ -118,7 +118,7 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
                 >
                   <div className="flex items-start justify-between gap-1.5 min-w-0">
                     <a
-                      href={`/?vacancy=${encodeURIComponent(item.id)}`}
+                      href={`/${encodeURIComponent(item.id)}`}
                       onClick={(e) => {
                         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                         e.preventDefault();

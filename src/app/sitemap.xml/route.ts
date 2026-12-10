@@ -66,7 +66,7 @@ export async function GET() {
     const priority = v.isTrending || v.isHot ? '0.9' : '0.8';
     const imageUrl = getSocialOgImageUrl(v);
     const titleText = escapeXml(v.titleHi || v.title);
-    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?vacancy=${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${priority}</priority>\n    <image:image>\n      <image:loc>${escapeXml(imageUrl)}</image:loc>\n      <image:title>${titleText}</image:title>\n    </image:image>\n  </url>\n`;
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${priority}</priority>\n    <image:image>\n      <image:loc>${escapeXml(imageUrl)}</image:loc>\n      <image:title>${titleText}</image:title>\n    </image:image>\n  </url>\n`;
   });
 
   const policyPages = ['about', 'contact', 'privacy', 'terms', 'disclaimer', 'sitemap'];

@@ -32,7 +32,7 @@ export async function GET() {
     const validLastmod = getPostLastMod(v);
     const title = escapeXml(v.titleHi || v.title);
     const pubDate = validLastmod;
-    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/?vacancy=${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <news:news>\n      <news:publication>\n        <news:name>sarkarivacancynews.com</news:name>\n        <news:language>hi</news:language>\n      </news:publication>\n      <news:publication_date>${pubDate}</news:publication_date>\n      <news:title>${title}</news:title>\n    </news:news>\n  </url>\n`;
+    xml += `  <url>\n    <loc>${escapeXml(`${baseUrl}/${encodeURIComponent(v.id)}`)}</loc>\n    <lastmod>${validLastmod}</lastmod>\n    <news:news>\n      <news:publication>\n        <news:name>sarkarivacancynews.com</news:name>\n        <news:language>hi</news:language>\n      </news:publication>\n      <news:publication_date>${pubDate}</news:publication_date>\n      <news:title>${title}</news:title>\n    </news:news>\n  </url>\n`;
   });
 
   xml += `</urlset>`;

@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef } from 'react';
-import { FileSearch, Home, ShieldCheck } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { getPortalSectionTitle, usePortal, type PolicyViewType } from '../context/PortalContext';
 import { INITIAL_VACANCIES } from '../data/mockVacancies';
@@ -49,6 +48,7 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     selectedCategory,
     selectedVacancy,
     activePolicyView,
+    isCloudLoaded,
     handleGoHome,
     handleSelectVacancy,
     handleSelectCategory,
@@ -109,12 +109,26 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
     ? selectedCategory
     : (selectedCategory !== 'ALL' ? selectedCategory : initialResolvedCategory);
 
+  const hasResolvedVacancyRef = useRef<boolean>(Boolean(initialResolvedVacancy));
+  useEffect(() => {
+    if (effectiveVacancy) {
+      hasResolvedVacancyRef.current = true;
+    }
+  }, [effectiveVacancy]);
+
   const isMissingVacancyRequest = Boolean(
     initialVacancyId &&
+      !hasResolvedVacancyRef.current &&
       !effectiveVacancy &&
       !effectivePolicy &&
       effectiveCategory === 'ALL'
   );
+
+  useEffect(() => {
+    if (isMissingVacancyRequest && isCloudLoaded) {
+      handleGoHome();
+    }
+  }, [isMissingVacancyRequest, isCloudLoaded, handleGoHome]);
 
   const categoryArchiveVacancies = useMemo(
     () => filterVacanciesByCategory(vacancies, effectiveCategory, searchQuery),
@@ -156,34 +170,23 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
             setSearchQuery(keyword.replace(/^#/, ''));
           }}
         />
+      ) : isMissingVacancyRequest && !isCloudLoaded ? (
+        <div className="max-w-4xl mx-auto my-6 px-5 py-8 bg-white rounded-2xl border border-slate-200 shadow-xs space-y-4 animate-pulse">
+          <div className="h-6 bg-slate-200 rounded w-2/3" />
+          <div className="h-4 bg-slate-100 rounded w-1/2" />
+          <div className="h-40 bg-slate-100 rounded-xl w-full" />
+        </div>
       ) : isMissingVacancyRequest ? (
-        <div className="max-w-2xl mx-auto my-8 px-5 py-8 bg-white rounded-2xl border border-slate-200 shadow-xs text-center space-y-4">
-          <div className="w-12 h-12 rounded-xl bg-slate-100 text-slate-700 mx-auto flex items-center justify-center">
-            <FileSearch className="w-6 h-6" aria-hidden="true" />
-          </div>
-          <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900">
-            यह पोस्ट अब उपलब्ध नहीं है
-          </h1>
-          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            मांगी गई भर्ती या सूचना हटा दी गई है या उसकी समय-सीमा समाप्त हो चुकी है। नवीनतम सरकारी नौकरी, एडमिट कार्ड और परिणाम देखने के लिए मुख्य पृष्ठ पर लौटें।
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
-            <button
-              type="button"
-              onClick={handleGoHome}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#15803d] hover:bg-[#166534] text-white text-xs font-bold transition cursor-pointer"
-            >
-              <Home className="w-4 h-4" aria-hidden="true" />
-              <span>मुख्य पृष्ठ पर जाएं</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleSelectCategory('latest_job')}
-              className="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition cursor-pointer"
-            >
-              लेटेस्ट जॉब्स देखें
-            </button>
-          </div>
+        <div className="space-y-5">
+          <FastUpdatesGrid
+            vacancies={filteredVacancies}
+            lang={lang}
+            onSelectVacancy={handleSelectVacancy}
+            onFilterCategory={(cat) => handleSelectCategory(cat)}
+            isAdmin={isAdmin}
+            onDeleteVacancy={handleDeleteVacancy}
+          />
+          <HomeEditorialGuide lang={lang} />
         </div>
       ) : effectiveCategory !== 'ALL' ? (
         <CategoryArchiveView

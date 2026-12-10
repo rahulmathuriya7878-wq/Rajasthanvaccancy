@@ -119,7 +119,7 @@ export const Header: React.FC<HeaderProps> = ({
                     {tickerItems.map((item) => (
                       <a
                         key={item.id}
-                        href={`/?vacancy=${encodeURIComponent(item.id)}`}
+                        href={`/${encodeURIComponent(item.id)}`}
                         onClick={(e) => {
                           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                           if (onSelectVacancy) {
@@ -149,7 +149,7 @@ export const Header: React.FC<HeaderProps> = ({
                     {tickerItems.map((item) => (
                       <a
                         key={`${item.id}-dup`}
-                        href={`/?vacancy=${encodeURIComponent(item.id)}`}
+                        href={`/${encodeURIComponent(item.id)}`}
                         tabIndex={-1}
                         onClick={(e) => {
                           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;

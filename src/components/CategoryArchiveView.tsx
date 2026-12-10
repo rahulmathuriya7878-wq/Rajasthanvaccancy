@@ -171,7 +171,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
 
                       <h2 className="entry-title leading-snug mb-2">
                         <a
-                          href={`/?vacancy=${encodeURIComponent(item.id)}`}
+                          href={`/${encodeURIComponent(item.id)}`}
                           onClick={(e) => {
                             if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                             e.preventDefault();
@@ -338,7 +338,7 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
               {recentPosts.map((post) => (
                 <li key={post.id} className="py-2.5 first:pt-0 last:pb-0">
                   <a
-                    href={`/?vacancy=${encodeURIComponent(post.id)}`}
+                    href={`/${encodeURIComponent(post.id)}`}
                     onClick={(e) => {
                       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                       e.preventDefault();

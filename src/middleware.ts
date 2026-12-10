@@ -33,18 +33,62 @@ const KNOWN_POLICY_ALIASES: Record<string, string> = {
   sitemap: 'sitemap',
 };
 
-const KNOWN_CATEGORIES = new Set([
-  'latest_job',
-  'admit_card',
-  'result',
-  'answer_key',
-  'scheme',
-  'news',
-  'exam_date',
-  'syllabus',
-  'upcoming',
-  'ugc_net',
-  'job',
+const CATEGORY_PATH_ALIASES: Record<string, string> = {
+  latest_job: 'latest_job',
+  'latest-job': 'latest_job',
+  'latest-jobs': 'latest_job',
+  jobs: 'latest_job',
+  job: 'latest_job',
+  'sarkari-job': 'latest_job',
+  'sarkari-jobs': 'latest_job',
+  'sarkari-naukri': 'latest_job',
+  'govt-jobs': 'latest_job',
+  ugc_net: 'latest_job',
+  'ugc-net': 'latest_job',
+  admit_card: 'admit_card',
+  'admit-card': 'admit_card',
+  'admit-cards': 'admit_card',
+  'hall-ticket': 'admit_card',
+  result: 'result',
+  results: 'result',
+  'sarkari-result': 'result',
+  'sarkari-results': 'result',
+  answer_key: 'answer_key',
+  'answer-key': 'answer_key',
+  'answer-keys': 'answer_key',
+  scheme: 'scheme',
+  schemes: 'scheme',
+  yojana: 'scheme',
+  'sarkari-yojana': 'scheme',
+  'sarkari-yojna': 'scheme',
+  news: 'news',
+  'latest-news': 'news',
+  exam_date: 'exam_date',
+  'exam-date': 'exam_date',
+  'exam-dates': 'exam_date',
+  syllabus: 'syllabus',
+  upcoming: 'upcoming',
+};
+
+const TOOL_PATH_ALIASES = new Set([
+  'photo-signature-resize-tool',
+  'photo-resize',
+  'photo-resize-tool',
+  'resize-tool',
+  'photo-signature-resize',
+  'photo-signature-tool',
+]);
+
+const REMOVED_VACANCY_SLUGS = new Set([
+  'ugc-net-2026-june',
+  'ugc-net-2026-dec',
+  'bsf-si-ldce-recruitment-2026',
+  'rajasthan-cet-2027-updated-recruitment',
+  'csir-npl-mts-recruitment-2026',
+  'indian-army-tes-57-recruitment-2026',
+  'rajasthan-police-constable-recruitment-2026',
+  'rajasthan-high-court-system-assistant-clerk-2026',
+  'rajasthan-home-guard-recruitment-2026',
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
@@ -109,6 +153,9 @@ const NOISE_QUERY_PARAMS = new Set([
   'hsctatracking',
 ]);
 
+const STATIC_ASSET_EXTENSION_RE =
+  /\.(?:png|jpe?g|gif|webp|avif|svg|ico|css|js|mjs|cjs|map|txt|xml|json|webmanifest|woff2?|ttf|eot|otf|pdf|mp4|webm|wasm)$/i;
+
 export async function middleware(request: NextRequest) {
   const { nextUrl } = request;
   const rawHost = (request.headers.get('host') || '').toLowerCase();
@@ -117,13 +164,12 @@ export async function middleware(request: NextRequest) {
     hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '0.0.0.0';
   const rawPath = nextUrl.pathname || '/';
 
-
-
-  // Skip API routes, Next.js internals, and static files with extensions (except /index.html)
+  // Skip API routes, Next.js internals, Google verification HTML files, and real static/feed/verification files
   if (
     rawPath.startsWith('/api/') ||
     rawPath.startsWith('/_next/') ||
-    (rawPath !== '/index.html' && /\.[a-z0-9]+$/i.test(rawPath))
+    /^\/google[a-z0-9_-]+\.html$/i.test(rawPath) ||
+    STATIC_ASSET_EXTENSION_RE.test(rawPath)
   ) {
     return NextResponse.next();
   }
@@ -140,11 +186,6 @@ export async function middleware(request: NextRequest) {
     }
     return target;
   };
-
-  // Canonical /index.html redirect
-  if (rawPath === '/index.html') {
-    return NextResponse.redirect(buildSameHostRedirect('/', nextUrl.search), 301);
-  }
 
   let canonicalHost = 'sarkarivacancynews.com';
   try {
@@ -169,28 +210,85 @@ export async function middleware(request: NextRequest) {
   if (request.method === 'GET' || request.method === 'HEAD') {
     const cleanPath = rawPath.replace(/^\/+|\/+$/g, '');
     const lowerPath = cleanPath.toLowerCase();
+    const cleanSlugNoExt = lowerPath.replace(/\.(?:html?|php|aspx?)$/i, '');
+
+    if (
+      cleanSlugNoExt === 'index' ||
+      cleanSlugNoExt === 'home' ||
+      cleanSlugNoExt === 'default'
+    ) {
+      return NextResponse.redirect(buildSameHostRedirect('/', nextUrl.search), 301);
+    }
 
     if (!nextUrl.searchParams.get('search')) {
-      if (cleanPath && KNOWN_POLICY_ALIASES[lowerPath]) {
+      if (cleanSlugNoExt && KNOWN_POLICY_ALIASES[cleanSlugNoExt]) {
         return NextResponse.redirect(
-          buildSameHostRedirect('/', `?policy=${encodeURIComponent(KNOWN_POLICY_ALIASES[lowerPath])}`),
+          buildSameHostRedirect('/', `?policy=${encodeURIComponent(KNOWN_POLICY_ALIASES[cleanSlugNoExt])}`),
           301
         );
       }
 
-      if (cleanPath && KNOWN_CATEGORIES.has(lowerPath)) {
-        const normCat = normalizeCategoryKey(lowerPath);
+      if (cleanSlugNoExt && CATEGORY_PATH_ALIASES[cleanSlugNoExt]) {
+        const normCat = normalizeCategoryKey(CATEGORY_PATH_ALIASES[cleanSlugNoExt]);
         return NextResponse.redirect(
           buildSameHostRedirect('/', `?category=${encodeURIComponent(normCat)}`),
           301
         );
       }
 
-      if (cleanPath && !cleanPath.includes('.') && cleanPath !== 'photo-signature-resize-tool') {
-        const matchedId = ACTIVE_VACANCY_SLUG_MAP.get(lowerPath);
-        if (matchedId) {
+      if (cleanSlugNoExt.startsWith('category/')) {
+        const subCat = cleanSlugNoExt.slice('category/'.length).replace(/\/+$/, '');
+        if (CATEGORY_PATH_ALIASES[subCat]) {
+          const normCat = normalizeCategoryKey(CATEGORY_PATH_ALIASES[subCat]);
           return NextResponse.redirect(
-            buildSameHostRedirect('/', `?vacancy=${encodeURIComponent(matchedId)}`),
+            buildSameHostRedirect('/', `?category=${encodeURIComponent(normCat)}`),
+            301
+          );
+        }
+        return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+      }
+
+      if (cleanSlugNoExt && TOOL_PATH_ALIASES.has(cleanSlugNoExt)) {
+        if (cleanPath !== 'photo-signature-resize-tool') {
+          return NextResponse.redirect(
+            buildSameHostRedirect('/photo-signature-resize-tool', ''),
+            301
+          );
+        }
+      }
+
+      if (cleanSlugNoExt && cleanSlugNoExt !== 'photo-signature-resize-tool') {
+        const hasPrefix = /^(?:vacancy|post|jobs|news|scheme)\//.test(cleanSlugNoExt);
+        const candidateSlug = cleanSlugNoExt.replace(/^(?:vacancy|post|jobs|news|scheme)\//, '');
+        if (REMOVED_VACANCY_SLUGS.has(candidateSlug)) {
+          return NextResponse.redirect(
+            buildSameHostRedirect('/', '?category=latest_job'),
+            301
+          );
+        }
+
+        const matchedId = ACTIVE_VACANCY_SLUG_MAP.get(candidateSlug);
+        if (matchedId) {
+          if (hasPrefix || cleanPath !== matchedId) {
+            return NextResponse.redirect(
+              buildSameHostRedirect(`/${encodeURIComponent(matchedId)}`, ''),
+              301
+            );
+          }
+          // Canonical /:slug URL — serve directly with HTTP 200
+        } else if (
+          candidateSlug === 'admin' ||
+          candidateSlug.startsWith('admin/') ||
+          candidateSlug === 'login' ||
+          candidateSlug === 'wp-admin' ||
+          candidateSlug === 'wp-login' ||
+          cleanPath.includes('/') ||
+          /\.(?:html?|php|aspx?)$/i.test(lowerPath)
+        ) {
+          return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
+        } else if (hasPrefix) {
+          return NextResponse.redirect(
+            buildSameHostRedirect(`/${encodeURIComponent(candidateSlug)}`, ''),
             301
           );
         }
@@ -202,23 +300,28 @@ export async function middleware(request: NextRequest) {
         if (!trimmedVacancy) {
           return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
         }
-        const canonicalVacancy = ACTIVE_VACANCY_SLUG_MAP.get(trimmedVacancy.toLowerCase());
-        if (canonicalVacancy && canonicalVacancy !== queryVacancy) {
+        const lowerVacancy = trimmedVacancy.toLowerCase();
+        if (REMOVED_VACANCY_SLUGS.has(lowerVacancy)) {
           return NextResponse.redirect(
-            buildSameHostRedirect('/', `?vacancy=${encodeURIComponent(canonicalVacancy)}`),
+            buildSameHostRedirect('/', '?category=latest_job'),
             301
           );
         }
+        const canonicalVacancy = ACTIVE_VACANCY_SLUG_MAP.get(lowerVacancy) || trimmedVacancy;
+        return NextResponse.redirect(
+          buildSameHostRedirect(`/${encodeURIComponent(canonicalVacancy)}`, ''),
+          301
+        );
       }
 
       const queryPolicy = nextUrl.searchParams.get('policy');
       if (queryPolicy !== null) {
         const trimmedPolicy = queryPolicy.trim().toLowerCase();
         const canonicalPolicy = KNOWN_POLICY_ALIASES[trimmedPolicy];
-        if (!trimmedPolicy) {
+        if (!trimmedPolicy || !canonicalPolicy) {
           return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
         }
-        if (canonicalPolicy && canonicalPolicy !== queryPolicy) {
+        if (canonicalPolicy !== queryPolicy) {
           return NextResponse.redirect(
             buildSameHostRedirect('/', `?policy=${encodeURIComponent(canonicalPolicy)}`),
             301
@@ -233,8 +336,9 @@ export async function middleware(request: NextRequest) {
         if (!trimmedCategory || lowerCategory === 'all') {
           return NextResponse.redirect(buildSameHostRedirect('/', ''), 301);
         }
-        if (KNOWN_CATEGORIES.has(lowerCategory)) {
-          const normCat = normalizeCategoryKey(lowerCategory);
+        const mappedCat = CATEGORY_PATH_ALIASES[lowerCategory];
+        if (mappedCat) {
+          const normCat = normalizeCategoryKey(mappedCat);
           if (normCat !== queryCategory) {
             return NextResponse.redirect(
               buildSameHostRedirect('/', `?category=${encodeURIComponent(normCat)}`),

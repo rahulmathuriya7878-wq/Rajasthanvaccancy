@@ -2974,17 +2974,22 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                                     ? (editablePost.officialLinks?.officialWebsiteUrl?.trim() || 'https://rajasthan.gov.in')
                                     : rawUrl;
 
-                                  // Detect internal portal post links (?vacancy=slug) so they open smoothly in-app
+                                  // Detect internal portal post links (?vacancy=slug or /:slug) so they open smoothly in-app
                                   let internalVacancySlug: string | null = null;
                                   try {
                                     if (
                                       resolvedUrl.startsWith('/?') ||
                                       resolvedUrl.startsWith('?vacancy=') ||
-                                      resolvedUrl.includes('sarkarivacancynews.com/?vacancy=') ||
-                                      resolvedUrl.includes('rajasthanvacancy.online/?vacancy=')
+                                      resolvedUrl.includes('sarkarivacancynews.com/') ||
+                                      resolvedUrl.includes('rajasthanvacancy.online/')
                                     ) {
                                       const parsed = new URL(resolvedUrl, SHARE_BASE_URL);
-                                      internalVacancySlug = parsed.searchParams.get('vacancy');
+                                      internalVacancySlug =
+                                        parsed.searchParams.get('vacancy') ||
+                                        parsed.pathname.replace(/^\/+|\/+$/g, '') ||
+                                        null;
+                                    } else if (/^\/[a-z0-9-]+$/i.test(resolvedUrl)) {
+                                      internalVacancySlug = resolvedUrl.slice(1);
                                     }
                                   } catch {
                                     internalVacancySlug = null;
@@ -3015,7 +3020,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                                             <div className="flex items-center gap-1.5">
                                               {internalTarget ? (
                                                 <a
-                                                  href={`/?vacancy=${encodeURIComponent(internalTarget.id)}`}
+                                                  href={`/${encodeURIComponent(internalTarget.id)}`}
                                                   onClick={(e) => {
                                                     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                                                     e.preventDefault();
@@ -3224,7 +3229,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                 <nav className="grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-slate-200 pt-4">
                   {prevPost ? (
                     <a
-                      href={`/?vacancy=${prevPost.id}`}
+                      href={`/${encodeURIComponent(prevPost.id)}`}
                       onClick={(e) => {
                         e.preventDefault();
                         onSelectOtherVacancy(prevPost);
@@ -3246,7 +3251,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
 
                   {nextPost ? (
                     <a
-                      href={`/?vacancy=${nextPost.id}`}
+                      href={`/${encodeURIComponent(nextPost.id)}`}
                       onClick={(e) => {
                         e.preventDefault();
                         onSelectOtherVacancy(nextPost);
@@ -3301,7 +3306,7 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                     {recentPosts.slice(0, 8).map((rp) => (
                       <div key={rp.id} className="block">
                         <a
-                          href={`/?vacancy=${encodeURIComponent(rp.id)}`}
+                          href={`/${encodeURIComponent(rp.id)}`}
                           onClick={(e) => {
                             if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                             e.preventDefault();

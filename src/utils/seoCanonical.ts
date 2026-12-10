@@ -4,7 +4,7 @@
  * 
  * Rules enforced:
  * 1. Self-referential canonical tags on ALL crawlable pages (Homepage, Category pages, Vacancy detail pages).
- * 2. Unifies URL formats: canonicalizes ?vacancy=id across sitemaps, RSS, pushState, and social shares.
+ * 2. Unifies URL formats: canonicalizes /:slug across sitemaps, RSS, pushState, and social shares.
  * 3. Sanitizes tracking parameters (utm_*, fbclid, gclid, etc.) from canonical links.
  * 4. Ensures exactly one <link rel="canonical"> tag in <head>.
  * 5. Enforces the single authoritative production domain from NEXT_PUBLIC_SITE_URL (default: https://sarkarivacancynews.com).
@@ -53,7 +53,7 @@ export function buildCanonicalUrl(params: CanonicalParams = {}): string {
   // 1. Vacancy / Post Detail View
   if (params.vacancyId) {
     const cleanId = params.vacancyId.replace(/^\/+|\/+$/g, '').trim();
-    return `${origin}/?vacancy=${encodeURIComponent(cleanId)}`;
+    return `${origin}/${encodeURIComponent(cleanId)}`;
   }
 
   // 2. Category Archive View (normalize aliases like ugc_net -> latest_job)
@@ -77,7 +77,7 @@ export function buildCanonicalUrl(params: CanonicalParams = {}): string {
       return `${origin}/photo-signature-resize-tool`;
     }
     if (cleanPath && !cleanPath.includes('.') && cleanPath !== '') {
-      return `${origin}/?vacancy=${encodeURIComponent(cleanPath)}`;
+      return `${origin}/${encodeURIComponent(cleanPath)}`;
     }
   }
 
@@ -192,7 +192,7 @@ export function buildBreadcrumbSchema(input: BreadcrumbTrailInput = {}) {
     const cleanCat = normalizeBreadcrumbCategoryKey(input.categoryKey);
     const catLabel = input.categoryLabel || getBreadcrumbCategoryLabel(cleanCat, lang);
     const catUrl = `${origin}/?category=${encodeURIComponent(cleanCat)}`;
-    const jobUrl = `${origin}/?vacancy=${encodeURIComponent(input.vacancyId)}`;
+    const jobUrl = `${origin}/${encodeURIComponent(input.vacancyId)}`;
 
     items.push({
       '@type': 'ListItem',

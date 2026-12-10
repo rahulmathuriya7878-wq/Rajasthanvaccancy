@@ -67,7 +67,7 @@ export function getIndexableSiteUrls(origin: string = DEFAULT_PRODUCTION_ORIGIN)
   // 4. Active Job & News Posts
   const activeVacancies = filterActivePostsWithinDays(INITIAL_VACANCIES);
   for (const v of activeVacancies) {
-    urls.push(`${origin}/?vacancy=${encodeURIComponent(v.id)}`);
+    urls.push(`${origin}/${encodeURIComponent(v.id)}`);
   }
 
   // 5. XML Sitemaps & Feeds

@@ -20,8 +20,8 @@ export async function GET() {
     const safeIso = toIso8601DateString(v.createdAt || v.updatedAt, '2026-11-13');
     rss += `  <item>\n`;
     rss += `    <title><![CDATA[${v.titleHi || v.title}]]></title>\n`;
-    rss += `    <link>${baseUrl}/?vacancy=${v.id}</link>\n`;
-    rss += `    <guid isPermaLink="true">${baseUrl}/?vacancy=${v.id}</guid>\n`;
+    rss += `    <link>${baseUrl}/${encodeURIComponent(v.id)}</link>\n`;
+    rss += `    <guid isPermaLink="true">${baseUrl}/${encodeURIComponent(v.id)}</guid>\n`;
     rss += `    <description><![CDATA[${v.briefSummaryHi || v.descriptionHi || v.title}]]></description>\n`;
     rss += `    <pubDate>${new Date(safeIso).toUTCString()}</pubDate>\n`;
     rss += `  </item>\n`;

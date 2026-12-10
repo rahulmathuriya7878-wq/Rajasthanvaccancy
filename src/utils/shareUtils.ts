@@ -8,7 +8,7 @@ const DEFAULT_OG_IMAGE_URL = `${SHARE_BASE_URL}/og-preview.png`;
 export function getVacancyShareUrl(vacancyId?: string): string {
   if (!vacancyId) return `${SHARE_BASE_URL}/`;
   const cleanId = vacancyId.replace(/^\/+|\/+$/g, '').trim();
-  return cleanId ? `${SHARE_BASE_URL}/?vacancy=${encodeURIComponent(cleanId)}` : `${SHARE_BASE_URL}/`;
+  return cleanId ? `${SHARE_BASE_URL}/${encodeURIComponent(cleanId)}` : `${SHARE_BASE_URL}/`;
 }
 
 /**
@@ -42,7 +42,7 @@ export function getSocialOgImageUrl(vacancy?: VacancyItem | null): string {
  * formatted with WhatsApp friendly bolding and emojis.
  *
  * Standard Format across all posts:
- * https://sarkarivacancynews.com/?vacancy=[post-slug]
+ * https://sarkarivacancynews.com/[post-slug]
  */
 function generateHindiShareText(item: VacancyItem, customUrl?: string): string {
   const cleanId = (item.id || '').replace(/^\/+|\/+$/g, '').trim();
