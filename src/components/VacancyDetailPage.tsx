@@ -12,8 +12,6 @@ import {
   Check,
   Copy,
   ExternalLink,
-  Tag,
-  Flame,
   Share2,
 } from 'lucide-react';
 import { VacancyItem, LanguageMode } from '../types';
@@ -32,10 +30,8 @@ import {
 import {
   isRajasthanRelatedPost,
   getAdmitCardTitles,
-  type AdmitCardSectionTitles,
   generateDynamicPostFaqs,
 } from '../utils/faqSchemaBuilder';
-export { isRajasthanRelatedPost, getAdmitCardTitles, type AdmitCardSectionTitles };
 
 function parseTableCellLink(rawCell?: string | null): { label: string; url: string } | null {
   if (!rawCell || typeof rawCell !== 'string') return null;
@@ -62,7 +58,6 @@ interface VacancyDetailPageProps {
   allVacancies: VacancyItem[];
   onSelectOtherVacancy: (item: VacancyItem) => void;
   onSelectCategory?: (category: string) => void;
-  onSearchKeyword?: (keyword: string) => void;
 }
 
 // Pure normalizer to safely guarantee Arrays for importantDates, applicationFee, directLinks and latestNews
@@ -551,37 +546,9 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
   allVacancies,
   onSelectOtherVacancy,
   onSelectCategory,
-  onSearchKeyword,
 }) => {
   const editablePost = useMemo(() => normalizePost(vacancy) as VacancyItem, [vacancy]);
   const currentVacancy = editablePost;
-
-  const displayTags =
-    editablePost.tags && Array.isArray(editablePost.tags) && editablePost.tags.length > 0
-      ? editablePost.tags
-      : vacancy.tags && Array.isArray(vacancy.tags) && vacancy.tags.length > 0
-      ? vacancy.tags
-      : ['#SarkariVacancyNews', '#SarkariResult2026', '#GovtJobsAlert', '#SarkariBharti'];
-
-  const handleTagClick = (tag: string) => {
-    const clean = tag.replace(/^#/, '');
-    if (onSearchKeyword) {
-      onSearchKeyword(clean);
-      return;
-    }
-    const matching = allVacancies.find(
-      (v) =>
-        v.id !== vacancy.id &&
-        ((v.tags && v.tags.some((t) => t.toLowerCase().includes(clean.toLowerCase()))) ||
-          v.title.toLowerCase().includes(clean.toLowerCase()) ||
-          (v.titleHi && v.titleHi.toLowerCase().includes(clean.toLowerCase())))
-    );
-    if (matching) {
-      onSelectOtherVacancy(matching);
-    } else if (onBack) {
-      onBack();
-    }
-  };
 
   const DisplayField: React.FC<{
     value?: string | number;

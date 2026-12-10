@@ -12,7 +12,7 @@ import { TermsAndConditions } from './TermsAndConditions';
 import { ContactUs } from './ContactUs';
 import { AboutUs } from './AboutUs';
 import { Disclaimer } from './Disclaimer';
-import { FullPagePostView } from './FullPagePostView';
+import { VacancyDetailPage } from './VacancyDetailPage';
 import { CategoryArchiveView } from './CategoryArchiveView';
 import { SitemapPage } from './SitemapPage';
 
@@ -157,18 +157,13 @@ export const PortalHomeClient: React.FC<PortalHomeClientProps> = ({
           onSelectPolicy={(policy) => handleSelectPolicy(policy)}
         />
       ) : effectiveVacancy ? (
-        <FullPagePostView
+        <VacancyDetailPage
           vacancy={effectiveVacancy}
           onBack={handleGoHome}
           lang={lang}
           allVacancies={vacancies}
           onSelectOtherVacancy={handleSelectVacancy}
-          isAdmin={isAdmin}
           onSelectCategory={(cat) => handleSelectCategory(cat)}
-          onSearchKeyword={(keyword) => {
-            handleGoHome();
-            setSearchQuery(keyword.replace(/^#/, ''));
-          }}
         />
       ) : isMissingVacancyRequest && !isCloudLoaded ? (
         <div className="max-w-4xl mx-auto my-6 px-5 py-8 bg-white rounded-2xl border border-slate-200 shadow-xs space-y-4 animate-pulse">

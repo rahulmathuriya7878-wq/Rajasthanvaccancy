@@ -1,19 +1,12 @@
 'use client';
 
 import React from 'react';
-import { usePathname } from 'next/navigation';
 import Header from './Header';
 import Footer from './Footer';
 import FloatingSocialButtons from './FloatingSocialButtons';
 import { PortalShellExtras } from './PortalShellExtras';
 
 export const PortalLayoutChrome: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const pathname = usePathname();
-  const isAdminRoute = Boolean(pathname && pathname.startsWith('/admin'));
-
-  if (isAdminRoute) {
-    return <>{children}</>;
-  }
 
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col font-sans antialiased selection:bg-amber-500 selection:text-white">

@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import '@/index.css';
 import { AuthProvider } from '@/context/AuthContext';
 import { PortalProvider } from '@/context/PortalContext';

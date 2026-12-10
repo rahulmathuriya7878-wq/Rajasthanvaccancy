@@ -17,7 +17,7 @@ interface FloatingSocialButtonsProps {
 export const FloatingSocialButtons: React.FC<FloatingSocialButtonsProps> = ({
   lang = 'hi',
   whatsappUrl = 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j',
-  telegramUrl = 'https://t.me/jobalert2027',
+  telegramUrl = 'https://t.me/sarkarivacancynew',
 }) => {
   const isHi = lang === 'hi';
   const [dismissed, setDismissed] = useState(false);
@@ -25,28 +25,28 @@ export const FloatingSocialButtons: React.FC<FloatingSocialButtonsProps> = ({
   if (dismissed) return null;
 
   return (
-    <div className="fixed right-3 bottom-4 z-30 flex flex-col items-end gap-2.5 pointer-events-none">
+    <div className="fixed right-3 bottom-3.5 z-30 flex flex-col items-end gap-2 pointer-events-none">
       <button
         type="button"
         onClick={() => setDismissed(true)}
-        className="pointer-events-auto w-6 h-6 rounded-full bg-white/95 border border-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shadow-xs transition cursor-pointer"
+        className="pointer-events-auto w-5 h-5 rounded-full bg-white/95 border border-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shadow-xs transition cursor-pointer"
         aria-label={isHi ? 'सोशल बटन छिपाएं' : 'Hide social buttons'}
         title={isHi ? 'छिपाएं' : 'Hide'}
       >
-        <X className="w-3 h-3" aria-hidden="true" />
+        <X className="w-2.5 h-2.5" aria-hidden="true" />
       </button>
 
-      {/* Prominent 'Join WhatsApp for Updates' Floating CTA Button */}
+      {/* WhatsApp CTA Button (Compact circle on mobile, pill on desktop) */}
       <a
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#15803d] hover:bg-[#166534] !text-white pl-3.5 pr-2 py-1.5 rounded-full shadow-lg border border-white/20 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
+        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#15803d] hover:bg-[#166534] !text-white p-1.5 sm:pl-3.5 sm:pr-2 sm:py-1.5 rounded-full shadow-lg border border-white/25 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
         title={isHi ? 'रियल-टाइम भर्ती अपडेट के लिए व्हाट्सएप चैनल से जुड़ें' : 'Join WhatsApp for Updates'}
         aria-label="Join WhatsApp for Updates"
       >
-        <div className="flex flex-col text-left leading-tight">
-          <span className="text-[11px] sm:text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
+        <div className="hidden sm:flex flex-col text-left leading-tight">
+          <span className="text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
             Join WhatsApp for Updates
           </span>
           <span className="text-[9.5px] font-medium text-emerald-100 whitespace-nowrap">
@@ -61,17 +61,17 @@ export const FloatingSocialButtons: React.FC<FloatingSocialButtonsProps> = ({
         </div>
       </a>
 
-      {/* Prominent 'Join Telegram for Updates' Floating CTA Button */}
+      {/* Telegram CTA Button (Compact circle on mobile, pill on desktop) */}
       <a
         href={telegramUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#0088cc] hover:bg-[#0077b5] !text-white pl-3.5 pr-2 py-1.5 rounded-full shadow-lg border border-white/20 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
+        className="no-link-color pointer-events-auto flex items-center gap-2 bg-[#0088cc] hover:bg-[#0077b5] !text-white p-1.5 sm:pl-3.5 sm:pr-2 sm:py-1.5 rounded-full shadow-lg border border-white/25 group transition-transform hover:scale-105 active:scale-95 cursor-pointer select-none"
         title={isHi ? 'रियल-टाइम भर्ती अपडेट के लिए टेलीग्राम चैनल से जुड़ें' : 'Join Telegram for Updates'}
         aria-label="Join Telegram for Updates"
       >
-        <div className="flex flex-col text-left leading-tight">
-          <span className="text-[11px] sm:text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
+        <div className="hidden sm:flex flex-col text-left leading-tight">
+          <span className="text-xs font-extrabold tracking-wide text-white whitespace-nowrap">
             Join Telegram for Updates
           </span>
           <span className="text-[9.5px] font-medium text-sky-100 whitespace-nowrap">

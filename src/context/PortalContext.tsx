@@ -52,8 +52,6 @@ interface PortalContextType {
   setSelectedVacancy: (v: VacancyItem | null) => void;
   activePolicyView: PolicyViewType | null;
   setActivePolicyView: (p: PolicyViewType | null) => void;
-  isAdminLoginOpen: boolean;
-  setIsAdminLoginOpen: (open: boolean) => void;
   toastMessage: string | null;
   showToast: (msg: string) => void;
   isCloudLoaded: boolean;
@@ -87,7 +85,6 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [selectedCategory, setSelectedCategory] = useState<CategoryType | 'ALL'>('ALL');
   const [selectedVacancy, setSelectedVacancy] = useState<VacancyItem | null>(null);
   const [activePolicyView, setActivePolicyView] = useState<PolicyViewType | null>(null);
-  const [isAdminLoginOpen, setIsAdminLoginOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [hasMounted, setHasMounted] = useState(false);
   const [isCloudLoaded, setIsCloudLoaded] = useState(false);
@@ -821,8 +818,6 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         setSelectedVacancy,
         activePolicyView,
         setActivePolicyView,
-        isAdminLoginOpen,
-        setIsAdminLoginOpen,
         toastMessage,
         showToast,
         isCloudLoaded,

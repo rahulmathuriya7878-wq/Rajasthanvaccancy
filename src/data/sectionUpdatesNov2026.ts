@@ -215,7 +215,7 @@ export const RAJASTHAN_WHATSAPP_EMITRA_2026_NEWS: VacancyItem = {
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/jobalert2027'
+      url: 'https://t.me/sarkarivacancynew'
     }
   ],
   officialLinks: {
@@ -455,7 +455,7 @@ export const UGC_NET_DECEMBER_2026_ADMIT_CARD: VacancyItem = {
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/jobalert2027'
+      url: 'https://t.me/sarkarivacancynew'
     }
   ],
   officialLinks: {
@@ -632,7 +632,7 @@ export const RPSC_RAS_PRELIMS_ADMIT_CARD_2026: VacancyItem = {
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/jobalert2027'
+      url: 'https://t.me/sarkarivacancynew'
     }
   ],
   officialLinks: {
@@ -762,7 +762,7 @@ export const RAJASTHAN_CET_ADMIT_CARD_NOV_2026: VacancyItem = {
     { label: 'Download Admit Card (SSO Rajasthan Portal)', actionText: 'SSO Portal', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'RSSB Official Website (Admit Card Section)', actionText: 'Visit RSSB', url: 'https://rssb.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     admitCardUrl: 'https://sso.rajasthan.gov.in/',
@@ -842,7 +842,7 @@ export const RPSC_PROTECTION_OFFICER_ADMIT_CARD_2026: VacancyItem = {
     { label: 'Download Admit Card (SSO Portal / RPSC Link)', actionText: 'Download Admit Card', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'RPSC Official Website', actionText: 'Visit RPSC', url: 'https://rpsc.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     admitCardUrl: 'https://rpsc.rajasthan.gov.in/',
@@ -898,7 +898,7 @@ export const RSSB_TEACHING_ASSOCIATE_ADMIT_CARD_2026: VacancyItem = {
     { label: 'Download RSSB Admit Card (आधिकारिक लिंक)', actionText: 'Download Admit Card', url: 'https://rssb.rajasthan.gov.in/', isPrimary: true },
     { label: 'SSO Rajasthan Portal', actionText: 'Open SSO', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     admitCardUrl: 'https://rssb.rajasthan.gov.in/',
@@ -953,7 +953,7 @@ export const IBPS_RRB_OFFICER_SCALE_1_ADMIT_CARD_2026: VacancyItem = {
   directLinks: [
     { label: 'Download IBPS RRB Scale-I Call Letter', actionText: 'Download Call Letter', url: 'https://www.ibps.in/', isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     admitCardUrl: 'https://www.ibps.in/',
@@ -1079,7 +1079,7 @@ export const SSC_CGL_TIER_1_RESULT_2026: VacancyItem = {
     { label: 'Check SSC CGL Cut-off Marks & Write-up Notice', actionText: 'View Cut-off', url: 'https://ssc.gov.in/', isPdf: true },
     { label: 'Candidate Login (Scorecard & Marks)', actionText: 'Login Portal', url: 'https://ssc.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://ssc.gov.in/',
@@ -1201,7 +1201,7 @@ export const RSMSSB_JUNIOR_INSTRUCTOR_RESULT_2026: VacancyItem = {
     { label: 'Download RSMSSB Junior Instructor Result PDF', actionText: 'Check Result PDF', url: 'https://rssb.rajasthan.gov.in/', isPdf: true, isPrimary: true },
     { label: 'Check Marks / Scorecard via SSO Portal', actionText: 'SSO Login', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://rssb.rajasthan.gov.in/',
@@ -1302,7 +1302,7 @@ export const IBPS_PO_MAINS_RESULT_2026: VacancyItem = {
     { label: 'Check IBPS PO Mains Result & Scorecard', actionText: 'Check Result', url: 'https://www.ibps.in/', isPrimary: true },
     { label: 'IBPS Official Notification & Cut-off Portal', actionText: 'Official Link', url: 'https://www.ibps.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://www.ibps.in/',
@@ -1360,7 +1360,7 @@ export const RPSC_RAS_PRELIMS_EXAM_DATE_2026: VacancyItem = {
     { label: 'RPSC Recruitment Portal (Official Link)', actionText: 'Recruitment Portal', url: 'https://recruitment.rajasthan.gov.in/' },
     { label: 'RPSC Official Website', actionText: 'Visit RPSC', url: 'https://rpsc.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://rpsc.rajasthan.gov.in/',
@@ -1415,7 +1415,7 @@ export const SSC_CHSL_TIER_1_EXAM_DATE_2026: VacancyItem = {
   directLinks: [
     { label: 'SSC CHSL Exam Schedule Notice PDF', actionText: 'View Schedule', url: 'https://ssc.gov.in/', isPdf: true, isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://ssc.gov.in/',
@@ -1469,7 +1469,7 @@ export const UPSC_IFS_MAINS_EXAM_DATE_2026: VacancyItem = {
   directLinks: [
     { label: 'Download UPSC IFS Timetable & Admit Card', actionText: 'Visit UPSC', url: 'https://www.upsc.gov.in/', isPrimary: true },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     notificationPdfUrl: 'https://www.upsc.gov.in/',
@@ -1526,7 +1526,7 @@ export const SJED_SCHOLARSHIP_DATE_EXTEND_NEWS_2026: VacancyItem = {
     { label: 'Apply via SJED / SSO Rajasthan Portal', actionText: 'Apply Online', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'SJED Official Scholarship Portal', actionText: 'Official Portal', url: 'https://sje.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1583,7 +1583,7 @@ export const CM_HIGHER_EDUCATION_SCHOLARSHIP_YOJANA_2026: VacancyItem = {
     { label: 'Apply Online via Rajasthan Scholarship Portal', actionText: 'Apply Online', url: 'https://hte.rajasthan.gov.in/', isPrimary: true },
     { label: 'SSO Rajasthan Portal (Citizen App)', actionText: 'Open SSO', url: 'https://sso.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1677,7 +1677,7 @@ export const DEVNARAYAN_SCOOTY_YOJANA_2026: VacancyItem = {
     { label: 'Apply Online (SSO Rajasthan Portal)', actionText: 'Apply Online', url: 'https://sso.rajasthan.gov.in/', isPrimary: true },
     { label: 'Rajasthan Higher Education Portal', actionText: 'Official Portal', url: 'https://hte.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -1796,7 +1796,7 @@ export const RRB_GROUP_D_RESULT_2026_NEWS: VacancyItem = {
     { label: 'RRB Chandigarh Official Website', actionText: 'Official Link', url: 'https://www.rrbcdg.gov.in/' },
     { label: 'Railway Recruitment Central Portal (RRB Apply)', actionText: 'Visit Portal', url: 'https://www.rrbapply.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     resultPdfUrl: 'https://www.rrbajmer.gov.in/',
@@ -1878,7 +1878,7 @@ export const GOPAL_CREDIT_CARD_YOJANA_2026: VacancyItem = {
     { label: 'RajSahakar Cooperative Official Portal', actionText: 'Visit Portal', url: 'https://rajsahakar.rajasthan.gov.in/' },
     { label: 'Rajasthan Cooperative Department Website', actionText: 'Official Website', url: 'https://cooperative.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -2061,7 +2061,7 @@ export const RAJASTHAN_PALANHAR_YOJANA_2026: VacancyItem = {
     { label: 'SJE Rajasthan Official Website (Palanhar Portal & Guidelines)', actionText: 'Visit SJE Portal', url: 'https://sje.rajasthan.gov.in/' },
     { label: 'Check Palanhar Application & Payment Status (Jan Soochna Portal)', actionText: 'Check Status', url: 'https://jansoochna.rajasthan.gov.in/' },
     { label: 'Join Official WhatsApp Channel', actionText: 'Join WhatsApp', url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j' },
-    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/jobalert2027' }
+    { label: 'Join Telegram Channel', actionText: 'Join Telegram', url: 'https://t.me/sarkarivacancynew' }
   ],
   officialLinks: {
     applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
@@ -2288,7 +2288,7 @@ export const RAJASTHAN_GARGI_BALIKA_PROTSAHAN_PURASKAR_YOJANA_2026: VacancyItem 
     {
       label: 'Join Telegram Channel',
       actionText: 'Join Telegram',
-      url: 'https://t.me/jobalert2027'
+      url: 'https://t.me/sarkarivacancynew'
     }
   ],
   officialLinks: {

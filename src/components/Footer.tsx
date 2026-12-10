@@ -193,35 +193,6 @@ export const Footer: React.FC<FooterProps> = ({
             © {new Date().getFullYear()} sarkarivacancynews.com —{' '}
             {isHi ? 'सर्वाधिकार सुरक्षित।' : 'All Rights Reserved.'}
           </div>
-          <div className="flex flex-wrap items-center gap-4">
-            <a
-              href="/?policy=sitemap"
-              onClick={(e) => {
-                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                e.preventDefault();
-                onSelectPolicy('sitemap');
-              }}
-              className="hover:text-[#15803d] transition cursor-pointer font-semibold text-slate-700"
-            >
-              {isHi ? 'HTML साइटमैप (HTML Sitemap)' : 'HTML Sitemap'}
-            </a>
-            <a
-              href="/sitemap_index.xml"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#15803d] transition font-semibold text-slate-700"
-            >
-              Sitemap Index
-            </a>
-            <a
-              href="/rss.xml"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#15803d] transition font-semibold text-slate-700"
-            >
-              RSS Feed
-            </a>
-          </div>
         </div>
       </div>
     </footer>

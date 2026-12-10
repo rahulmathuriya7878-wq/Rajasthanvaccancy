@@ -1,22 +1,13 @@
 'use client';
 
-import React, { lazy, Suspense } from 'react';
+import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import { usePortal } from '../context/PortalContext';
 import { OfflineIndicator } from './OfflineIndicator';
 import { CookieConsentBanner } from './CookieConsentBanner';
 
-const AdminLoginModal = lazy(() =>
-  import('./AdminLoginModal').then((m) => ({ default: m.AdminLoginModal }))
-);
-
 export const PortalShellExtras: React.FC = () => {
-  const {
-    lang,
-    toastMessage,
-    isAdminLoginOpen,
-    setIsAdminLoginOpen,
-  } = usePortal();
+  const { lang, toastMessage } = usePortal();
 
   return (
     <>
@@ -25,16 +16,6 @@ export const PortalShellExtras: React.FC = () => {
           <CheckCircle2 className="w-4 h-4 text-emerald-400" />
           <span>{toastMessage}</span>
         </div>
-      )}
-
-      {isAdminLoginOpen && (
-        <Suspense fallback={null}>
-          <AdminLoginModal
-            isOpen={isAdminLoginOpen}
-            onClose={() => setIsAdminLoginOpen(false)}
-            lang={lang}
-          />
-        </Suspense>
       )}
 
       <CookieConsentBanner />

@@ -85,8 +85,8 @@
   line-height: 1.4;
 }
 
-/* Paragraph & Normal Post Body Text - 12pt */
-p, .post-item, .entry-content p, .entry-content li {
+/* Paragraph & Normal Post Body Text - 12pt inside post cards and article body */
+.post-item, .entry-content p, .entry-content li {
   font-family: 'Inter', 'Roboto', 'Noto Sans Devanagari', -apple-system, sans-serif;
   font-size: 12pt !important;
   line-height: 1.65;

@@ -8,7 +8,6 @@ import {
   buildBreadcrumbSchema,
   DEFAULT_PRODUCTION_ORIGIN as CANONICAL_ORIGIN,
   getBreadcrumbCategoryLabel,
-  normalizeBreadcrumbCategoryKey,
 } from '@/utils/seoCanonical';
 import type { VacancyItem } from '@/types';
 

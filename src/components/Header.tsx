@@ -3,7 +3,6 @@
 import React from 'react';
 import Link from 'next/link';
 import {
-  ShieldCheck,
   X,
   Menu,
   Briefcase,
@@ -14,7 +13,6 @@ import {
   MessageCircle,
   Image as ImageIcon,
 } from 'lucide-react';
-import { useAuth } from '../context/AuthContext';
 import { useOptionalPortal } from '../context/PortalContext';
 import { LanguageMode, VacancyItem } from '../types';
 import { compareVacanciesNewestFirst } from '../utils/dateUtils';
@@ -36,7 +34,6 @@ export const Header: React.FC<HeaderProps> = ({
   onSelectCategory: onSelectCategoryProp,
   selectedCategory: selectedCategoryProp,
 }) => {
-  const { isAdmin, toggleAdminMode } = useAuth();
   const portal = useOptionalPortal();
   const lang = langProp ?? portal?.lang ?? 'hi';
   const onGoHome = onGoHomeProp ?? portal?.handleGoHome;
@@ -107,8 +104,8 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="w-full bg-white shadow-xs border-b border-slate-200 text-base">
-      {/* Top Scrolling Ticker Bar for Latest Added Posts - White Clean Design */}
-      <div className="bg-white text-slate-700 text-xs font-medium py-1 px-3 border-b border-slate-200">
+      {/* Top Scrolling Ticker Bar for Latest Added Posts */}
+      <div className="bg-slate-50 text-slate-700 text-[11px] sm:text-xs font-medium py-1.5 px-3 border-b border-slate-200">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
           {/* Marquee Ticker with latest added posts */}
           <div className="overflow-hidden whitespace-nowrap flex-1 relative group">
@@ -127,21 +124,21 @@ export const Header: React.FC<HeaderProps> = ({
                             onSelectVacancy(item);
                           }
                         }}
-                        className="inline-flex items-center gap-2 hover:text-[#15803d] transition text-xs font-semibold cursor-pointer group/item text-left"
+                        className="inline-flex items-center gap-1.5 hover:text-[#15803d] transition text-[11px] sm:text-xs font-medium cursor-pointer group/item text-left"
                         title={isHi ? item.titleHi : item.title}
                       >
-                        <span className="text-[10px] bg-slate-100 text-slate-700 border border-slate-200 px-1.5 py-0.5 rounded font-bold uppercase tracking-wider">
+                        <span className="text-[10px] bg-white text-slate-700 border border-slate-200 px-1.5 py-0.5 rounded font-bold uppercase tracking-wide shrink-0">
                           {item.organization || (isHi ? 'भर्ती' : 'Job')}
                         </span>
-                        <span className="group-hover/item:underline underline-offset-2 headlight text-slate-800">
+                        <span className="group-hover/item:underline underline-offset-2 text-slate-800 font-semibold">
                           {isHi ? (item.titleHi || item.title) : item.title}
                         </span>
                         {typeof item.totalPosts === 'number' && item.totalPosts > 0 && (
-                          <span className="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full">
+                          <span className="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full shrink-0">
                             {item.totalPosts} {isHi ? 'पद' : 'Posts'}
                           </span>
                         )}
-                        <span aria-hidden="true" className="text-slate-400 font-mono select-none mx-2">•</span>
+                        <span aria-hidden="true" className="text-slate-400 font-mono select-none mx-1.5">•</span>
                       </a>
                     ))}
                   </div>
@@ -158,21 +155,21 @@ export const Header: React.FC<HeaderProps> = ({
                             onSelectVacancy(item);
                           }
                         }}
-                        className="inline-flex items-center gap-2 hover:text-[#15803d] transition text-xs font-semibold cursor-pointer group/item text-left"
+                        className="inline-flex items-center gap-1.5 hover:text-[#15803d] transition text-[11px] sm:text-xs font-medium cursor-pointer group/item text-left"
                         title={isHi ? item.titleHi : item.title}
                       >
-                        <span className="text-[10px] bg-slate-100 text-slate-700 border border-slate-200 px-1.5 py-0.5 rounded font-bold uppercase tracking-wider">
+                        <span className="text-[10px] bg-white text-slate-700 border border-slate-200 px-1.5 py-0.5 rounded font-bold uppercase tracking-wide shrink-0">
                           {item.organization || (isHi ? 'भर्ती' : 'Job')}
                         </span>
-                        <span className="group-hover/item:underline underline-offset-2 headlight text-slate-800">
+                        <span className="group-hover/item:underline underline-offset-2 text-slate-800 font-semibold">
                           {isHi ? (item.titleHi || item.title) : item.title}
                         </span>
                         {typeof item.totalPosts === 'number' && item.totalPosts > 0 && (
-                          <span className="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full">
+                          <span className="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full shrink-0">
                             {item.totalPosts} {isHi ? 'पद' : 'Posts'}
                           </span>
                         )}
-                        <span aria-hidden="true" className="text-slate-400 font-mono select-none mx-2">•</span>
+                        <span aria-hidden="true" className="text-slate-400 font-mono select-none mx-1.5">•</span>
                       </a>
                     ))}
                   </div>
@@ -187,11 +184,11 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
       </div>
 
-      {/* Main Branding & Navigation Header - Clean White Theme matching screenshot */}
+      {/* Main Branding & Navigation Header */}
       <div className="bg-white text-slate-900 border-b border-slate-200 shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
-          <div className="flex items-center justify-between gap-4">
-            {/* Logo & Identity */}
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3">
+          <div className="flex items-center justify-between gap-2.5 sm:gap-4">
+            {/* Left Side: Logo & Identity */}
             <a
               href="/"
               onClick={(e) => {
@@ -200,23 +197,23 @@ export const Header: React.FC<HeaderProps> = ({
                   onGoHome();
                 }
               }}
-              className="no-link-color flex items-center gap-2.5 sm:gap-3 cursor-pointer hover:opacity-90 transition no-underline min-w-0"
+              className="no-link-color flex items-center gap-2.5 sm:gap-3 cursor-pointer hover:opacity-90 transition no-underline min-w-0 flex-1"
               title="Sarkari Vacancy News (sarkarivacancynews.com)"
             >
               <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-[#15803d] flex items-center justify-center text-white font-extrabold shadow-xs shrink-0" aria-hidden="true">
                 <div className="text-center leading-none">
                   <span className="text-[9px] block font-mono text-white font-bold">SVN</span>
-                  <span className="text-xs font-black tracking-tight text-white">NEWS</span>
+                  <span className="text-[11px] sm:text-xs font-black tracking-tight text-white">NEWS</span>
                 </div>
               </div>
 
-              <div className="min-w-0">
+              <div className="min-w-0 flex-1">
                 <div className="flex items-center">
-                  <span className="text-base sm:text-xl font-black tracking-tight text-slate-900 leading-tight truncate">
+                  <span className="text-[16px] sm:text-xl font-black tracking-tight text-slate-900 leading-tight">
                     Sarkari <span className="text-[#15803d]">Vacancy News</span>
                   </span>
                 </div>
-                <p className="text-[10px] sm:text-xs text-slate-600 font-medium leading-snug">
+                <p className="text-[10.5px] sm:text-xs text-slate-600 font-medium leading-tight mt-0.5">
                   {isHi
                     ? 'सरकारी नौकरी, रिजल्ट, एडमिट कार्ड व योजना पोर्टल'
                     : 'Govt Jobs, Results, Admit Cards & Schemes'}
@@ -224,43 +221,23 @@ export const Header: React.FC<HeaderProps> = ({
               </div>
             </a>
 
-            {/* Right Header Navigation Controls */}
-            <div className="flex items-center gap-2 sm:gap-3">
-              {/* Mobile Menu Toggle Button matching '≡ Menu' from screenshot */}
-              <button
-                type="button"
-                onClick={() => {
-                  setMobileMenuOpen(!mobileMenuOpen);
-                }}
-                className="md:hidden flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-300 text-slate-800 hover:bg-slate-100 font-semibold text-xs transition cursor-pointer"
-                aria-label="Toggle Menu"
-                aria-expanded={mobileMenuOpen}
-              >
-                {mobileMenuOpen ? <X className="w-4 h-4 text-slate-800" /> : <Menu className="w-4 h-4 text-slate-800" />}
-                <span>Menu</span>
-              </button>
-
-              {/* Admin Controls */}
-              {isAdmin && (
-                <div className="flex items-center gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      if (portal) {
-                        portal.setIsAdminLoginOpen(true);
-                      } else {
-                        toggleAdminMode(false);
-                      }
-                    }}
-                    className="px-2.5 py-1.5 rounded-lg bg-slate-800 text-white font-bold text-xs flex items-center gap-1.5 transition cursor-pointer hover:bg-slate-900"
-                    title={isHi ? 'एडमिन पैनल खोलें' : 'Open Admin Panel'}
-                  >
-                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                    <span className="text-[11px] font-extrabold">{isHi ? 'Admin Panel' : 'Admin'}</span>
-                  </button>
-                </div>
+            {/* Right Side: Mobile Menu Button */}
+            <button
+              type="button"
+              onClick={() => {
+                setMobileMenuOpen(!mobileMenuOpen);
+              }}
+              className="md:hidden inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 active:scale-95 font-bold text-xs transition cursor-pointer shrink-0"
+              aria-label="Toggle Menu"
+              aria-expanded={mobileMenuOpen}
+            >
+              {mobileMenuOpen ? (
+                <X className="w-4 h-4 text-slate-800" aria-hidden="true" />
+              ) : (
+                <Menu className="w-4 h-4 text-slate-800" aria-hidden="true" />
               )}
-            </div>
+              <span>Menu</span>
+            </button>
           </div>
 
           {/* Mobile Navigation Dropdown Drawer with all Important Sections - Clean White Background */}
@@ -288,8 +265,8 @@ export const Header: React.FC<HeaderProps> = ({
                     }`}
                   >
                     <div className="flex items-center gap-2.5">
-                      <Icon className={`w-4 h-4 ${isActive ? 'text-white' : 'text-[#15803d]'}`} />
-                      <span className="headlight">{isHi ? sec.titleHi : sec.title}</span>
+                      <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-white' : 'text-[#15803d]'}`} />
+                      <span className="text-xs font-bold">{isHi ? sec.titleHi : sec.title}</span>
                     </div>
                   </a>
                 );
@@ -301,8 +278,8 @@ export const Header: React.FC<HeaderProps> = ({
                 className="no-link-color text-left px-3 py-2 rounded-lg transition flex items-center justify-between cursor-pointer hover:bg-slate-100 text-slate-800 font-semibold"
               >
                 <div className="flex items-center gap-2.5">
-                  <ImageIcon className="w-4 h-4 text-[#15803d]" aria-hidden="true" />
-                  <span className="headlight">{isHi ? 'फोटो व सिग्नेचर टूल (Photo Resize Tool)' : 'Photo & Signature Resize Tool'}</span>
+                  <ImageIcon className="w-4 h-4 shrink-0 text-[#15803d]" aria-hidden="true" />
+                  <span className="text-xs font-bold">{isHi ? 'फोटो व सिग्नेचर टूल (Photo Resize Tool)' : 'Photo & Signature Resize Tool'}</span>
                 </div>
               </Link>
 
@@ -361,7 +338,7 @@ export const Header: React.FC<HeaderProps> = ({
                   title={isHi ? sec.titleHi : sec.title}
                 >
                   <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-white' : 'text-[#15803d]'}`} />
-                  <span className="headlight whitespace-nowrap">
+                  <span className="text-xs font-bold whitespace-nowrap">
                     {sec.shortTitle}
                   </span>
                 </a>
@@ -376,7 +353,7 @@ export const Header: React.FC<HeaderProps> = ({
               title={isHi ? 'फोटो और सिग्नेचर रीसाइज़ टूल' : 'Photo & Signature Resize Tool'}
             >
               <ImageIcon className="w-3.5 h-3.5 text-[#15803d]" aria-hidden="true" />
-              <span className="headlight whitespace-nowrap">Photo Resize Tool</span>
+              <span className="text-xs font-bold whitespace-nowrap">Photo Resize Tool</span>
             </Link>
           </div>
         </div>
