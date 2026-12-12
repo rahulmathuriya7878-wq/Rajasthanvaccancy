@@ -88,10 +88,12 @@ const REMOVED_VACANCY_SLUGS = new Set([
   'indian-army-tes-57-recruitment-2026',
   'rajasthan-police-constable-recruitment-2026',
   'rajasthan-high-court-system-assistant-clerk-2026',
-  'rajasthan-home-guard-recruitment-2026',
 ]);
 
 const ACTIVE_VACANCY_SLUGS: readonly string[] = [
+  'rajasthan-home-guard-recruitment-2026',
+  'upsc-nda-1-recruitment-2026',
+  'upsc-cds-1-recruitment-2026',
   'rajasthan-whatsapp-e-mitra-2026',
   'ugc-net-december-2026-admit-card',
   'up-police-si-recruitment-2026',

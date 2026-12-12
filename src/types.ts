@@ -24,6 +24,7 @@ export type CategoryType =
   | 'news';
 
 export type QualificationType =
+  | '8th'
   | '10th'
   | '12th'
   | 'Graduate'

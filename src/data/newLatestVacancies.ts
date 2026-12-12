@@ -1293,9 +1293,221 @@ export const SSC_GD_CONSTABLE_RECRUITMENT_2026_VACANCY: VacancyItem = {
   updatedAt: '2026-11-08'
 };
 
+export const RAJASTHAN_HOME_GUARD_RECRUITMENT_2026_VACANCY: VacancyItem = {
+  id: 'rajasthan-home-guard-recruitment-2026',
+  title: 'Rajasthan Home Guard Recruitment 2026 (9,000 Posts): 8th Pass Notification, Eligibility, PST/PET & Online Form',
+  titleHi: 'राजस्थान होमगार्ड भर्ती 2026 (9,000 पद): 8वीं पास सीधी भर्ती नोटिफिकेशन, योग्यता, शारीरिक मानक व ऑनलाइन आवेदन',
+  shortTitle: 'Rajasthan Home Guard 2026 (9,000 Posts)',
+  shortTitleHi: 'राजस्थान होमगार्ड भर्ती 2026 (9,000 पद)',
+  organization: 'Rajasthan Police',
+  department: 'Home Guards Department, Government of Rajasthan (home.rajasthan.gov.in)',
+  departmentHi: 'गृह रक्षा विभाग, राजस्थान सरकार (Directorate of Home Guards, Rajasthan)',
+  advtNo: 'राजस्थान गृह रक्षा स्वयंसेवक भर्ती–2026 (9,000 नवीन पद स्वीकृत)',
+  category: 'latest_job',
+  tags: [
+    'rajasthan home guard 2026',
+    'rajasthan home guard 9000 posts',
+    'home guard bharti rajasthan',
+    '8th pass govt job rajasthan',
+    'sso.rajasthan.gov.in',
+    'home.rajasthan.gov.in'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 36500,
+  savesCount: 8940,
+  totalPosts: '9,000 पद',
+  postName: 'Home Guard Volunteer (गृह रक्षा स्वयंसेवक)',
+  postNameHi: 'गृह रक्षा स्वयंसेवक (Home Guard Volunteer)',
+  qualification: ['8th'],
+  qualificationDetails: 'Candidates must have passed 8th Class examination from a recognized school / board and must be a resident of the respective district / border unit in Rajasthan.',
+  qualificationDetailsHi: 'मान्यता प्राप्त विद्यालय / बोर्ड से न्यूनतम 8वीं कक्षा उत्तीर्ण होना अनिवार्य है। साथ ही अभ्यर्थी राजस्थान के संबंधित जिले / उपकेंद्र / सीमा गृह रक्षा कंपनी क्षेत्र का स्थानीय निवासी होना चाहिए।',
+  briefSummary: 'Rajasthan Government has announced recruitment for 9,000 Home Guard Volunteer posts in the Home Guards Department, Rajasthan. 8th pass male and female candidates aged 18 to 35 years can apply online via Rajasthan SSO Portal (sso.rajasthan.gov.in) once the detailed district-wise schedule opens.',
+  briefSummaryHi: 'राजस्थान सरकार द्वारा गृह रक्षा विभाग में 9,000 नवीन होमगार्ड (गृह रक्षा स्वयंसेवक) पदों पर भर्ती की घोषणा की गई है। न्यूनतम 8वीं पास और 18 से 35 वर्ष आयु वर्ग के पात्र महिला एवं पुरुष अभ्यर्थी राजस्थान SSO पोर्टल (sso.rajasthan.gov.in) के माध्यम से ऑनलाइन आवेदन कर सकेंगे। इस भर्ती में कोई लिखित परीक्षा नहीं होती है; चयन शारीरिक मापतौल (PST), शारीरिक दक्षता परीक्षा (PET - दौड़, चिन-अप्स/गोला फेंक), विशेष योग्यता अंक एवं साक्षात्कार के आधार पर किया जाता है।',
+  description: 'Complete details for Rajasthan Home Guard Recruitment 2026 (9,000 Posts): 8th pass eligibility, 18–35 years age limit, application fee (₹250 / ₹200), General & Baran Sahariya PST physical standards, PET running & scoring pattern, special qualification bonus marks, and SSO portal apply process.',
+  descriptionHi: 'राजस्थान होमगार्ड भर्ती 2026 (कुल 9,000 पद) से संबंधित प्रमुख बिंदु:\n\n• कुल पद: 9,000 गृह रक्षा स्वयंसेवक पद (जिलावार एवं कंपनीवार रिक्तियां विस्तृत विज्ञप्ति में जारी होंगी)।\n• शैक्षणिक योग्यता: मान्यता प्राप्त विद्यालय से कम से कम 8वीं कक्षा पास।\n• आयु सीमा: न्यूनतम 18 वर्ष एवं अधिकतम 35 वर्ष (आरक्षित श्रेणियों को नियमानुसार छूट देय)।\n• आवेदन शुल्क: सामान्य व OBC (क्रीमीलेयर) के लिए ₹250/- तथा SC, ST, EWS, MBC व सहरिया वर्ग के लिए ₹200/-।\n• चयन प्रक्रिया: बिना लिखित परीक्षा के शारीरिक मापतौल (PST), शारीरिक दक्षता परीक्षा (PET — पुरुष 1000 मी. व महिला 800 मी. दौड़ आदि), विशेष योग्यता अंक (NCC, कंप्यूटर, ITI, स्काउट, खेल आदि), मौखिक साक्षात्कार और मेडिकल/दस्तावेज सत्यापन।',
+  jobLocation: 'सम्पूर्ण राजस्थान (जिलावार गृह रक्षा प्रशिक्षण केंद्र / सीमा गृह रक्षा दल)',
+  salary: 'Daily Duty Allowance / Honorarium as per Rajasthan Home Guards Department Norms',
+  salaryHi: 'राजस्थान गृह रक्षा विभाग के नियमानुसार दैनिक ड्यूटी भत्ता एवं मानदेय (नियोजित दिवसों के अनुसार)',
+  applicationMode: 'Online (राजस्थान SSO पोर्टल — https://sso.rajasthan.gov.in/)',
+  ageLimit: {
+    min: 18,
+    max: 35,
+    asOnDate: '2026-12-01',
+    relaxationNotes: '18 to 35 years. Upper age relaxation applicable for SC/ST/OBC/EWS/MBC/Women/Ex-Servicemen as per Rajasthan Government rules.',
+    relaxationNotesHi: 'न्यूनतम 18 वर्ष से अधिकतम 35 वर्ष। राजस्थान सरकार के नियमानुसार आरक्षित वर्ग (SC, ST, OBC, MBC, EWS, महिला एवं भूतपूर्व सैनिक) को अधिकतम आयु सीमा में नियमानुसार छूट प्रदान की जाती है।'
+  },
+  applicationFee: [
+    { category: 'सामान्य (General) / OBC (क्रीमीलेयर)', amount: '₹250/-' },
+    { category: 'SC / ST / EWS / MBC / OBC (NCL) / सहरिया', amount: '₹200/-' },
+    { category: 'भुगतान माध्यम (Payment Mode)', amount: 'ऑनलाइन (SSO पोर्टल — ई-मित्र कियोस्क, Net Banking, UPI, Card)' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'भर्ती घोषणा तिथि (Announcement / Notice)', value: 'दिसंबर 2026 (9,000 पद स्वीकृत)' },
+    { key: 'applyStartDate', label: 'ऑनलाइन आवेदन प्रारम्भ तिथि (Apply Start Date)', value: 'विस्तृत विज्ञप्ति के साथ शीघ्र घोषित' },
+    { key: 'applyLastDate', label: 'ऑनलाइन आवेदन अंतिम तिथि (Last Date)', value: 'यथासमय घोषित' },
+    { key: 'feeLastDate', label: 'शुल्क जमा की अंतिम तिथि (Fee Payment Last Date)', value: 'यथासमय घोषित' },
+    { key: 'admitCardDate', label: 'शारीरिक दक्षता प्रवेश पत्र (PET/PST Admit Card)', value: 'फिजिकल परीक्षा से 7 दिन पूर्व' },
+    { key: 'examDate', label: 'शारीरिक मापतौल एवं दक्षता परीक्षा (PST/PET)', value: 'home.rajasthan.gov.in पर घोषित होगी' }
+  ],
+  officialNotificationExcerpt: {
+    authority: 'निदेशालय गृह रक्षा, राजस्थान सरकार (Directorate of Home Guards, Rajasthan)',
+    refNo: 'गृह रक्षा स्वयंसेवक भर्ती–2026 (9,000 पद)',
+    date: 'दिसंबर 2026',
+    titleRed: 'राजस्थान होमगार्ड (गृह रक्षा स्वयंसेवक) भर्ती 2026 — कुल 9,000 पद',
+    titleSubtitle: 'योग्यता: 8वीं पास | आयु सीमा: 18 से 35 वर्ष | आवेदन माध्यम: राजस्थान SSO पोर्टल',
+    body: 'राजस्थान सरकार द्वारा 64वें गृह रक्षा स्थापना दिवस के अवसर पर राज्य में होमगार्ड स्वयंसेवकों के 9,000 नए पदों पर भर्ती की घोषणा की गई है। जिलावार रिक्तियों, ऑनलाइन आवेदन तिथियों एवं शारीरिक दक्षता परीक्षा कार्यक्रम का विस्तृत विज्ञापन गृह रक्षा विभाग की आधिकारिक वेबसाइट home.rajasthan.gov.in पर जारी किया जाएगा। योग्य 8वीं पास अभ्यर्थी अपने SSO ID से ऑनलाइन आवेदन कर सकेंगे।'
+  },
+  postBreakdown: [
+    {
+      postName: 'Home Guard Volunteer (Urban / Rural / Border Wing)',
+      postNameHi: 'गृह रक्षा स्वयंसेवक (शहरी, ग्रामीण व सीमा गृह रक्षा दल)',
+      categoryOrSubjectHi: 'जिलावार एवं कंपनीवार रिक्तियां (विस्तृत विज्ञप्ति अनुसार)',
+      postsCount: '9,000 पद',
+      qualification: '8th Class Pass from recognized School/Board',
+      qualificationHi: 'मान्यता प्राप्त विद्यालय/बोर्ड से 8वीं कक्षा उत्तीर्ण',
+      payLevel: 'विभागीय नियमानुसार दैनिक मानदेय'
+    }
+  ],
+  customSections: [
+    {
+      id: 'raj_home_guard_pst_table',
+      title: 'Physical Standard Test (PST) — Height, Chest & Weight Criteria',
+      titleHi: 'शारीरिक मापतौल परीक्षण (PST) मानक — सामान्य क्षेत्र व बारां सहरिया वर्ग',
+      content: 'Minimum height, chest (Male only), and weight (Female only) standards as per Rajasthan Home Guard rules:',
+      contentHi: 'राजस्थान होमगार्ड भर्ती नियमों के अनुसार सामान्य क्षेत्र एवं बारां जिले के सहरिया आदिम जाति अभ्यर्थियों हेतु निर्धारित न्यूनतम शारीरिक मानक:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['शारीरिक मानक (PST Parameter)', 'सामान्य क्षेत्र (पुरुष)', 'सामान्य क्षेत्र (महिला)', 'बारां सहरिया (पुरुष / महिला)'],
+        rows: [
+          ['न्यूनतम ऊंचाई (Height)', '168 सेमी.', '152 सेमी.', 'पुरुष: 160 सेमी. | महिला: 145 सेमी.'],
+          ['सीना (Chest - केवल पुरुष)', '81 सेमी. (बिना फुलाए) – 86 सेमी. (फुलाने पर, 5 सेमी. फुलाव)', 'लागू नहीं', 'पुरुष: 74 सेमी. – 79 सेमी. (5 सेमी. फुलाव)'],
+          ['न्यूनतम वजन (Weight - केवल महिला)', 'लागू नहीं', '47.5 किलोग्राम', 'महिला: 43 किलोग्राम']
+        ]
+      }
+    },
+    {
+      id: 'raj_home_guard_pet_pattern',
+      title: 'Selection Weightage & Physical Efficiency Test (PET) Structure',
+      titleHi: 'चयन प्रक्रिया, शारीरिक दक्षता परीक्षा (PET) व अंक विभाजन',
+      content: 'No written exam is held. Final merit is prepared from PET, Special Qualification marks, and Interview:',
+      contentHi: 'राजस्थान होमगार्ड भर्ती में लिखित परीक्षा नहीं होती है। अंतिम मेरिट सूची शारीरिक दक्षता (दौड़ व अन्य इवेंट), विशेष योग्यता (NCC/ITI/कंप्यूटर/स्काउट/खेल) तथा साक्षात्कार के आधार पर बनती है:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['परीक्षण चरण (Selection Stage)', 'पुरुष अभ्यर्थी मानक', 'महिला अभ्यर्थी मानक', 'विवरण'],
+        rows: [
+          ['शारीरिक दक्षता — दौड़ (Running)', '1000 मीटर दौड़ (समय अनुसार अंक)', '800 मीटर दौड़ (समय अनुसार अंक)', 'कम समय में दौड़ पूरी करने पर अधिक अंक'],
+          ['अन्य शारीरिक इवेंट (Other PET Event)', 'चिन-अप्स (Chin-ups)', 'गोला फेंक (Shot Put - 4 किग्रा.)', 'प्रदर्शन के अनुसार निर्धारित अंक'],
+          ['विशेष योग्यता अंक (Special Qualification)', 'NCC, कंप्यूटर (RSCIT/ITI), स्काउट, ड्राइविंग लाइसेंस व खेल', 'NCC, कंप्यूटर (RSCIT/ITI), स्काउट व खेल प्रमाण पत्र', 'प्रमाण पत्रों के आधार पर बोनस अंक'],
+          ['साक्षात्कार व दस्तावेज सत्यापन', 'व्यक्तिगत साक्षात्कार एवं मेडिकल/चरित्र सत्यापन', 'व्यक्तिगत साक्षात्कार एवं मेडिकल/चरित्र सत्यापन', 'मूल दस्तावेज जांच उपरांत अंतिम मेरिट सूची']
+        ]
+      }
+    }
+  ],
+  latestNews: [
+    {
+      id: 'raj-home-guard-9000-restored',
+      date: '11 दिसंबर 2026',
+      badge: '9,000 पद घोषणा',
+      headline: 'राजस्थान होमगार्ड भर्ती 2026: 9,000 नए पदों पर भर्ती का ऐलान, 8वीं पास को मौका',
+      details: 'गृह रक्षा स्थापना दिवस पर मुख्यमंत्री द्वारा राज्य में 9,000 नए होमगार्ड स्वयंसेवक पदों की घोषणा की गई है। विस्तृत विज्ञप्ति व SSO पोर्टल आवेदन तिथियां शीघ्र home.rajasthan.gov.in पर जारी होंगी।',
+      isHighlighted: true
+    }
+  ],
+  selectionProcess: [
+    'Online Application & Document Scrutiny via Rajasthan SSO Portal',
+    'Physical Standard Test (PST - Height, Chest / Weight Measurement)',
+    'Physical Efficiency Test (PET - 1000m Male / 800m Female Run & Chin-ups / Shot Put)',
+    'Special Qualification Verification (NCC, Computer, ITI, Driving, Sports)',
+    'Personal Interview, Medical Examination & Final Merit List'
+  ],
+  selectionProcessHi: [
+    'राजस्थान SSO पोर्टल पर ऑनलाइन आवेदन एवं प्रपत्रों की जांच',
+    'शारीरिक मापतौल परीक्षण (PST — ऊंचाई, सीना/वजन)',
+    'शारीरिक दक्षता परीक्षा (PET — पुरुष 1000 मी. व महिला 800 मी. दौड़ एवं चिन-अप्स / गोला फेंक)',
+    'विशेष योग्यता प्रमाण पत्रों का मूल्यांकन (NCC, कंप्यूटर डिप्लोमा, ITI, खेल व ड्राइविंग लाइसेंस)',
+    'साक्षात्कार (Interview), चिकित्सा परीक्षण, चरित्र सत्यापन एवं जिलावार अंतिम मेरिट सूची'
+  ],
+  requiredDocumentsHi: [
+    '8वीं कक्षा उत्तीर्ण की मूल अंकतालिका एवं स्थानांतरण/अध्ययन प्रमाण पत्र (TC / Marksheet)',
+    'राजस्थान मूल निवास प्रमाण पत्र (संबंधित जिला / गृह रक्षा क्षेत्र का स्थानीय निवास प्रमाण)',
+    'जन आधार कार्ड (Jan Aadhaar Card) एवं आधार कार्ड (Aadhaar Card)',
+    'जाति प्रमाण पत्र / EWS / सहरिया प्रमाण पत्र (यदि आरक्षण का लाभ लेना हो)',
+    'विशेष योग्यता प्रमाण पत्र (यदि उपलब्ध हो): NCC, स्काउट गाइड, RSCIT/कंप्यूटर, ITI या खेल प्रमाण पत्र',
+    'नवीनतम पासपोर्ट साइज फोटो, हस्ताक्षर, सक्रिय मोबाइल नंबर एवं SSO ID'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले गृह रक्षा विभाग राजस्थान की वेबसाइट https://home.rajasthan.gov.in/ पर जारी होने वाली जिलावार विज्ञप्ति व रिक्तियों की जांच करें।',
+    'चरण 2: ऑनलाइन आवेदन के लिए राजस्थान SSO पोर्टल https://sso.rajasthan.gov.in/ पर अपनी SSO ID व पासवर्ड से लॉगिन करें (नए अभ्यर्थी पहले SSO ID बनाएं)।',
+    'चरण 3: Citizen Apps में "Recruitment Portal / Home Guard Enrollment" विकल्प चुनें और राजस्थान होमगार्ड भर्ती 2026 लिंक पर क्लिक करें।',
+    'चरण 4: अपना जिला/कंपनी चुनें, व्यक्तिगत व 8वीं शैक्षणिक योग्यता विवरण भरें तथा फोटो, हस्ताक्षर व आवश्यक दस्तावेज अपलोड करें।',
+    'चरण 5: श्रेणी के अनुसार ऑनलाइन आवेदन शुल्क (₹250 या ₹200) जमा कर फॉर्म सबमिट करें और प्रिंटआउट शारीरिक परीक्षण के लिए सुरक्षित रखें।'
+  ],
+  directLinks: [
+    {
+      label: 'Rajasthan SSO Portal (Apply Online / Login)',
+      actionText: 'SSO Portal',
+      url: 'https://sso.rajasthan.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'Home Guards Department Rajasthan (Official Website & Notification)',
+      actionText: 'Official Portal',
+      url: 'https://home.rajasthan.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'Photo & Signature Resize Tool (आवेदन हेतु फोटो/हस्ताक्षर साइज सेट करें)',
+      actionText: 'Resize Tool',
+      url: '/photo-signature-resize-tool'
+    },
+    {
+      label: 'Join Official WhatsApp Channel (राजस्थान भर्ती अपडेट)',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/sarkarivacancynew'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://sso.rajasthan.gov.in/',
+    notificationPdfUrl: 'https://home.rajasthan.gov.in/',
+    officialWebsiteUrl: 'https://home.rajasthan.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'How many posts are announced in Rajasthan Home Guard Recruitment 2026?',
+      qHi: 'राजस्थान होमगार्ड भर्ती 2026 में कुल कितने पद हैं?',
+      a: 'The Rajasthan Government has announced 9,000 new Home Guard Volunteer posts across the state.',
+      aHi: 'राजस्थान सरकार द्वारा राज्य भर में गृह रक्षा स्वयंसेवक (होमगार्ड) के कुल 9,000 नवीन पदों पर भर्ती की घोषणा की गई है।'
+    },
+    {
+      q: 'What is the minimum qualification and age limit for Rajasthan Home Guard 2026?',
+      qHi: 'राजस्थान होमगार्ड भर्ती के लिए शैक्षणिक योग्यता और आयु सीमा क्या है?',
+      a: 'Candidates must have passed Class 8th from a recognized school and must be aged between 18 and 35 years (with category relaxations as per state rules).',
+      aHi: 'अभ्यर्थी मान्यता प्राप्त विद्यालय से कम से कम 8वीं कक्षा उत्तीर्ण होना चाहिए तथा आयु 18 से 35 वर्ष के बीच होनी चाहिए (आरक्षित वर्गों को नियमानुसार छूट देय है)।'
+    },
+    {
+      q: 'Is there any written examination in Rajasthan Home Guard recruitment?',
+      qHi: 'क्या राजस्थान होमगार्ड भर्ती में लिखित परीक्षा होती है?',
+      a: 'No written test is conducted. Selection is based on PST, PET (running & physical events), special qualification marks, interview, and document/medical verification.',
+      aHi: 'नहीं, होमगार्ड भर्ती में कोई लिखित परीक्षा नहीं होती है। चयन शारीरिक मापतौल (PST), शारीरिक दक्षता परीक्षा (PET - दौड़ व अन्य इवेंट), विशेष योग्यता अंक व साक्षात्कार के आधार पर किया जाता है।'
+    }
+  ],
+  status: 'active',
+  createdAt: '2026-12-11',
+  updatedAt: '2026-12-11'
+};
+
 export const EIGHT_LATEST_VACANCIES: VacancyItem[] = [
   UPSC_NDA_1_RECRUITMENT_2026_VACANCY,
   UPSC_CDS_1_RECRUITMENT_2026_VACANCY,
+  RAJASTHAN_HOME_GUARD_RECRUITMENT_2026_VACANCY,
   UP_POLICE_SI_RECRUITMENT_2026_VACANCY,
   UPTET_2026_NOTIFICATION_VACANCY,
   RRC_NR_APPRENTICE_RECRUITMENT_2026_VACANCY,

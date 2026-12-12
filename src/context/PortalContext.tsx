@@ -131,7 +131,6 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         'bsf-si-ldce-recruitment-2026',
         'rajasthan-cet-2027-updated-recruitment',
         'csir-npl-mts-recruitment-2026',
-        'rajasthan-home-guard-recruitment-2026',
       ]);
 
       const mergedMap = new Map<string, VacancyItem>();
@@ -218,8 +217,7 @@ export const PortalProvider: React.FC<{ children: React.ReactNode }> = ({ childr
             v.id !== 'csir-npl-mts-recruitment-2026' &&
             v.id !== 'indian-army-tes-57-recruitment-2026' &&
             v.id !== 'rajasthan-police-constable-recruitment-2026' &&
-            v.id !== 'rajasthan-high-court-system-assistant-clerk-2026' &&
-            v.id !== 'rajasthan-home-guard-recruitment-2026'
+            v.id !== 'rajasthan-high-court-system-assistant-clerk-2026'
         ),
         AUTO_DELETE_MAX_AGE_DAYS
       );
