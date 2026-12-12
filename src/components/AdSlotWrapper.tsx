@@ -24,7 +24,6 @@ export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
   height = 120,
   className = '',
   ariaLabel = 'Advertisement',
-  skeletonLabel = 'Advertisement',
   children,
 }) => {
   const wrapperRef = useRef<HTMLDivElement>(null);
@@ -41,10 +40,10 @@ export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
       const iframe = ins.querySelector('iframe');
       const iframeHeight = iframe ? iframe.getBoundingClientRect().height : 0;
 
-      if (adStatus === 'filled' || (iframe && iframeHeight > 20)) {
-        setStatus('filled');
-      } else if (adStatus === 'unfilled') {
+      if (adStatus === 'unfilled') {
         setStatus('unfilled');
+      } else if (adStatus === 'filled' && (!iframe || iframeHeight > 20)) {
+        setStatus('filled');
       }
     };
 
@@ -82,22 +81,13 @@ export const AdSlotWrapper: React.FC<AdSlotWrapperProps> = ({
       ref={wrapperRef}
       role="region"
       aria-label={ariaLabel}
-      className={
-        status === 'filled'
-          ? `relative w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-50/70 p-2 ${className}`
-          : `relative w-full overflow-hidden ${className}`
-      }
+      className={`relative w-full overflow-hidden ${className}`}
       style={
         status === 'filled'
           ? { minHeight: `${Math.min(height, 140)}px` }
           : { height: '1px', minHeight: '1px', opacity: 0, pointerEvents: 'none' }
       }
     >
-      {status === 'filled' && skeletonLabel && (
-        <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 text-center mb-1 select-none">
-          {skeletonLabel}
-        </div>
-      )}
       <div className="relative w-full flex items-center justify-center overflow-hidden">
         {children}
       </div>

@@ -173,7 +173,6 @@ export const CategoryArchiveView: React.FC<CategoryArchiveViewProps> = ({
               <AdSlotWrapper
                 height={130}
                 ariaLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
-                skeletonLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
               >
                 <AdSection slot="3785509362" minHeight={90} embedded />
               </AdSlotWrapper>

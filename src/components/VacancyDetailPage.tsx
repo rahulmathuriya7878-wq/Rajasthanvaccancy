@@ -1354,12 +1354,10 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                   height={130}
                   className="my-4"
                   ariaLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
-                  skeletonLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
                 >
                   <AdSection 
                     slot="3785509362"
                     client="ca-pub-3176571184961509"
-                    label={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
                     minHeight={90}
                     embedded
                   />
@@ -3245,12 +3243,10 @@ export const VacancyDetailPage: React.FC<VacancyDetailPageProps> = ({
                 height={130}
                 className="my-5"
                 ariaLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
-                skeletonLabel={isHi ? 'विज्ञापन' : 'Advertisement'}
               >
                 <AdSection 
                   slot="3785509362"
                   client="ca-pub-3176571184961509"
-                  label={isHi ? 'विज्ञापन' : 'Advertisement'}
                   minHeight={90}
                   embedded
                 />

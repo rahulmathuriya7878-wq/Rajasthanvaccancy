@@ -40,7 +40,7 @@ export const AdSection: React.FC<AdSectionProps> = ({
   client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || 'ca-pub-3176571184961509',
   format = 'auto',
   className = '',
-  label = 'Advertisement',
+  label = '',
   minHeight = '90px',
   responsive = true,
   style,

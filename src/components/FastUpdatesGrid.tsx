@@ -221,12 +221,10 @@ export const FastUpdatesGrid: React.FC<FastUpdatesGridProps> = ({
             height={140}
             className="max-w-5xl"
             ariaLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
-            skeletonLabel={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'}
           >
             <AdSection 
               slot="3785509362" 
               client="ca-pub-3176571184961509" 
-              label={isHi ? 'विज्ञापन (Advertisement)' : 'Advertisement'} 
               minHeight={100}
               embedded
             />

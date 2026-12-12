@@ -28,7 +28,9 @@ export const AlertSubscriptionSheet: React.FC = () => {
     return sorted[0] ?? null;
   }, [vacancies]);
 
-  // Hydrate subscription status and softly auto-prompt new visitors once per day
+const AUTO_PROMPT_DELAY_MS = 2 * 60 * 1000;
+
+  // Hydrate subscription status and softly auto-prompt new visitors after 2 minutes (once per day)
   useEffect(() => {
     let promptTimer: number | null = null;
     try {
@@ -46,8 +48,25 @@ export const AlertSubscriptionSheet: React.FC = () => {
 
         if (!isInCooldown && !permissionBlocked) {
           promptTimer = window.setTimeout(() => {
-            setIsAlertSheetOpen(true);
-          }, 2600);
+            try {
+              const latestSub = localStorage.getItem(ALERT_SUBSCRIBED_STORAGE_KEY) === 'true';
+              const latestDismissedRaw = localStorage.getItem(ALERT_DISMISSED_AT_STORAGE_KEY);
+              const latestDismissedAt = latestDismissedRaw ? Number(latestDismissedRaw) : 0;
+              const stillCooldown =
+                Number.isFinite(latestDismissedAt) &&
+                Date.now() - latestDismissedAt < DISMISS_COOLDOWN_MS;
+              const stillBlocked =
+                typeof window !== 'undefined' &&
+                'Notification' in window &&
+                Notification.permission === 'denied';
+
+              if (!latestSub && !stillCooldown && !stillBlocked) {
+                setIsAlertSheetOpen(true);
+              }
+            } catch {
+              setIsAlertSheetOpen(true);
+            }
+          }, AUTO_PROMPT_DELAY_MS);
         }
       }
     } catch {
