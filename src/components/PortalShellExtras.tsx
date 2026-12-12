@@ -5,6 +5,7 @@ import { CheckCircle2 } from 'lucide-react';
 import { usePortal } from '../context/PortalContext';
 import { OfflineIndicator } from './OfflineIndicator';
 import { CookieConsentBanner } from './CookieConsentBanner';
+import { AlertSubscriptionSheet } from './AlertSubscriptionSheet';
 
 export const PortalShellExtras: React.FC = () => {
   const { lang, toastMessage } = usePortal();
@@ -18,6 +19,7 @@ export const PortalShellExtras: React.FC = () => {
         </div>
       )}
 
+      <AlertSubscriptionSheet />
       <CookieConsentBanner />
       <OfflineIndicator lang={lang} />
     </>

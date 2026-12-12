@@ -12,6 +12,7 @@ import {
   Landmark,
   MessageCircle,
   Image as ImageIcon,
+  Bell,
 } from 'lucide-react';
 import { useOptionalPortal } from '../context/PortalContext';
 import { LanguageMode, VacancyItem } from '../types';
@@ -221,23 +222,48 @@ export const Header: React.FC<HeaderProps> = ({
               </div>
             </a>
 
-            {/* Right Side: Mobile Menu Button */}
-            <button
-              type="button"
-              onClick={() => {
-                setMobileMenuOpen(!mobileMenuOpen);
-              }}
-              className="md:hidden inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 active:scale-95 font-bold text-xs transition cursor-pointer shrink-0"
-              aria-label="Toggle Menu"
-              aria-expanded={mobileMenuOpen}
-            >
-              {mobileMenuOpen ? (
-                <X className="w-4 h-4 text-slate-800" aria-hidden="true" />
-              ) : (
-                <Menu className="w-4 h-4 text-slate-800" aria-hidden="true" />
-              )}
-              <span>Menu</span>
-            </button>
+            {/* Right Side: Alert Bell Button + Mobile Menu Button */}
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={() => portal?.setIsAlertSheetOpen(true)}
+                className="relative inline-flex items-center justify-center gap-1.5 h-9 px-2.5 md:px-3 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 active:scale-95 font-bold text-xs transition cursor-pointer shrink-0"
+                aria-label={isHi ? 'जॉब अलर्ट नोटिफिकेशन' : 'Job Alert Notifications'}
+                title={
+                  portal?.isAlertSubscribed
+                    ? (isHi ? 'अलर्ट सक्रिय हैं — लेटेस्ट अपडेट देखें' : 'Subscribed to Alerts')
+                    : (isHi ? 'जॉब अलर्ट चालू करें' : 'Subscribe to Job Alerts')
+                }
+              >
+                <Bell className="w-4 h-4 text-slate-800" aria-hidden="true" />
+                <span className="hidden md:inline">
+                  {portal?.isAlertSubscribed ? (isHi ? 'अलर्ट चालू' : 'Alerts On') : (isHi ? 'अलर्ट पाएं' : 'Alerts')}
+                </span>
+                <span
+                  aria-hidden="true"
+                  className={`absolute top-1.5 right-1.5 md:static md:w-2 md:h-2 w-2 h-2 rounded-full ring-2 ring-white md:ring-0 ${
+                    portal?.isAlertSubscribed ? 'bg-emerald-500' : 'bg-emerald-500 animate-pulse'
+                  }`}
+                />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(!mobileMenuOpen);
+                }}
+                className="md:hidden inline-flex items-center justify-center gap-1.5 h-9 px-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100 active:scale-95 font-bold text-xs transition cursor-pointer shrink-0"
+                aria-label="Toggle Menu"
+                aria-expanded={mobileMenuOpen}
+              >
+                {mobileMenuOpen ? (
+                  <X className="w-4 h-4 text-slate-800" aria-hidden="true" />
+                ) : (
+                  <Menu className="w-4 h-4 text-slate-800" aria-hidden="true" />
+                )}
+                <span>Menu</span>
+              </button>
+            </div>
           </div>
 
           {/* Mobile Navigation Dropdown Drawer with all Important Sections - Clean White Background */}
