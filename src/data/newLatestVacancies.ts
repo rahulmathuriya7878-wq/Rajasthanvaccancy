@@ -1,5 +1,484 @@
 import { VacancyItem } from '../types';
 
+export const UPSC_NDA_1_RECRUITMENT_2026_VACANCY: VacancyItem = {
+  id: 'upsc-nda-1-recruitment-2026',
+  title: 'UPSC NDA-1 Recruitment 2026-27 (394 Posts): 12th Pass Online Form, Apply Till 22 December 2026',
+  titleHi: 'UPSC NDA-1 का 394 पदों पर नोटिफिकेशन जारी, योग्यता 12वीं पास और अंतिम तिथि 22 दिसंबर 2026 तक',
+  shortTitle: 'UPSC NDA-1 Recruitment 2026 (394 Posts)',
+  shortTitleHi: 'UPSC NDA-1 भर्ती 2026 (394 पद)',
+  organization: 'Central Govt',
+  department: 'Union Public Service Commission (UPSC), New Delhi',
+  departmentHi: 'संघ लोक सेवा आयोग (UPSC), धौलपुर हाउस, शाहजहां रोड, नई दिल्ली–110069',
+  advtNo: 'UPSC NDA & NA Examination (I), 2027',
+  category: 'latest_job',
+  tags: [
+    'upsc nda 1 2026',
+    'upsc nda 1 2027',
+    'upsc nda 394 posts',
+    '12th pass defence job',
+    'upsconline.nic.in',
+    'nda online form 2026'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 41200,
+  savesCount: 9850,
+  totalPosts: '394 पद',
+  postName: 'National Defence Academy (Army, Navy, Air Force) & Naval Academy (10+2 Cadet Entry Scheme)',
+  postNameHi: 'राष्ट्रीय रक्षा अकादमी (थल सेना 208, नौसेना 42, वायु सेना 120) एवं नौसेना अकादमी 10+2 कैडेट प्रवेश योजना (24 पद)',
+  qualification: ['12th'],
+  qualificationDetails: 'For Army Wing of NDA: 12th Class pass of the 10+2 pattern of School Education or equivalent. For Air Force, Naval Wings & 10+2 Cadet Entry Scheme at INA: 12th Class pass with Physics, Chemistry and Mathematics. Appearing Class 12th candidates are also eligible.',
+  qualificationDetailsHi: 'NDA के आर्मी विंग हेतु किसी मान्यता प्राप्त बोर्ड से 10+2 पैटर्न की 12वीं कक्षा उत्तीर्ण। एयर फोर्स, नेवल विंग तथा भारतीय नौसेना अकादमी (10+2 कैडेट एंट्री स्कीम) हेतु भौतिक विज्ञान (Physics), रसायन विज्ञान (Chemistry) व गणित (Mathematics) विषयों के साथ 12वीं उत्तीर्ण। 12वीं की परीक्षा में सम्मिलित हो रहे (Appearing) अभ्यर्थी भी आवेदन के पात्र हैं।',
+  briefSummary: 'Union Public Service Commission (UPSC) has released the official notification for NDA & NA Examination (I) for 394 vacancies across Army, Navy, Air Force, and Naval Academy. Eligible unmarried 12th pass/appearing male and female candidates can apply online at upsconline.nic.in till 22 December 2026 (6:00 PM).',
+  briefSummaryHi: 'संघ लोक सेवा आयोग (UPSC) द्वारा राष्ट्रीय रक्षा अकादमी एवं नौसेना अकादमी परीक्षा (NDA & NA-I) के कुल 394 रिक्त पदों पर भर्ती का आधिकारिक नोटिफिकेशन जारी कर दिया गया है। 12वीं पास एवं अपीयरिंग अविवाहित पुरुष व महिला अभ्यर्थी upsconline.nic.in के माध्यम से 22 दिसंबर 2026 (शाम 6:00 बजे तक) ऑनलाइन आवेदन कर सकते हैं। लिखित परीक्षा 11 अप्रैल 2027 को आयोजित की जाएगी।',
+  description: 'Complete notification details for UPSC NDA-1 (394 Posts): Wing-wise vacancy table for Male & Female candidates, 12th pass eligibility, date of birth range (01 July 2008 to 01 July 2011), ₹100 application fee, 900-mark written exam pattern, SSB interview, and official upsconline.nic.in apply link.',
+  descriptionHi: 'संघ लोक सेवा आयोग (UPSC) द्वारा जारी NDA-1 भर्ती (कुल 394 पद) के मुख्य बिंदु:\n\n• कुल पद: 394 (थल सेना: 208, नौसेना: 42, वायु सेना: 120 [फ्लाइंग 92, ग्राउंड ड्यूटी टेक 18, नॉन-टेक 10] तथा नौसेना अकादमी 10+2 कैडेट एंट्री: 24 पद)।\n• महिला अभ्यर्थियों के लिए कुल 24 पद आरक्षित (थल सेना 10, नौसेना 5, वायु सेना 6, नौसेना अकादमी 3)।\n• शैक्षणिक योग्यता: 12वीं पास या 12वीं में अध्ययनरत (Appearing) अविवाहित पुरुष एवं महिला अभ्यर्थी।\n• आयु सीमा / जन्मतिथि: अभ्यर्थी का जन्म 01 जुलाई 2008 से पहले और 01 जुलाई 2011 के बाद का नहीं होना चाहिए।\n• आवेदन अंतिम तिथि: 22 दिसंबर 2026 (शाम 6:00 बजे तक), लिखित परीक्षा तिथि: 11 अप्रैल 2027।\n• आवेदन शुल्क: सामान्य, OBC व EWS पुरुष हेतु ₹100/-; SC, ST, सभी महिला अभ्यर्थी तथा JCOs/NCOs/ORs के पुत्रों के लिए ₹0/- (निःशुल्क)।',
+  jobLocation: 'All India (NDA Khadakwasla, Pune & INA Ezhimala)',
+  salary: 'Stipend ₹56,100/month during training | On Commission: Pay Level-10 (₹56,100 – ₹1,77,500/-) + MSP ₹15,500',
+  salaryHi: 'प्रशिक्षण अवधि में ₹56,100/- प्रतिमाह स्टाइपेंड | कमीशन के बाद पे लेवल-10 (₹56,100 – ₹1,77,500/- + मिलिट्री सर्विस पे ₹15,500/-)',
+  applicationMode: 'Online (OTR / Universal Registration — https://upsconline.nic.in/)',
+  ageLimit: {
+    min: 16,
+    max: 19,
+    asOnDate: '2028-01-01',
+    relaxationNotes: 'Only unmarried male and female candidates born not earlier than 01 July 2008 and not later than 01 July 2011 (both dates inclusive) are eligible.',
+    relaxationNotesHi: 'केवल अविवाहित पुरुष एवं महिला अभ्यर्थी पात्र हैं, जिनका जन्म 01 जुलाई 2008 से पूर्व और 01 जुलाई 2011 के बाद का न हो (दोनों तिथियां सम्मिलित)। प्रशिक्षण पूर्ण होने तक विवाह की अनुमति नहीं है।'
+  },
+  applicationFee: [
+    { category: 'सामान्य (General) / EWS / OBC (पुरुष)', amount: '₹100/-' },
+    { category: 'महिला अभ्यर्थी (सभी वर्ग - All Female)', amount: '₹0/- (निःशुल्क)' },
+    { category: 'अनुसूचित जाति (SC) / अनुसूचित जनजाति (ST)', amount: '₹0/- (निःशुल्क)' },
+    { category: 'JCOs / NCOs / ORs के पुत्र (Wards)', amount: '₹0/- (निःशुल्क)' },
+    { category: 'भुगतान माध्यम (Payment Mode)', amount: 'ऑनलाइन (UPI, Net Banking, Debit/Credit Card, SBI Challan)' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'आधिकारिक विज्ञप्ति जारी तिथि (Notification Date)', value: '02-12-2026' },
+    { key: 'applyStartDate', label: 'ऑनलाइन आवेदन प्रारम्भ तिथि (Apply Start Date)', value: '02-12-2026' },
+    { key: 'applyLastDate', label: 'ऑनलाइन आवेदन व शुल्क की अंतिम तिथि (Last Date)', value: '22-12-2026 (शाम 6:00 बजे तक)' },
+    { key: 'feeLastDate', label: 'शुल्क जमा की अंतिम तिथि (Fee Payment Last Date)', value: '22-12-2026' },
+    { key: 'admitCardDate', label: 'ई-एडमिट कार्ड (Admit Card)', value: 'परीक्षा से लगभग 7–10 दिन पूर्व' },
+    { key: 'examDate', label: 'लिखित परीक्षा तिथि (Exam Date)', value: '11-04-2027 (रविवार)' }
+  ],
+  officialNotificationExcerpt: {
+    authority: 'संघ लोक सेवा आयोग (UPSC), धौलपुर हाउस, शाहजहां रोड, नई दिल्ली–110069',
+    refNo: 'परीक्षा सूचना: NDA & NA Examination (I)',
+    date: 'आवेदन अंतिम तिथि: 22 दिसम्बर, 2026 (सायं 06:00 बजे तक)',
+    titleRed: 'UPSC राष्ट्रीय रक्षा अकादमी एवं नौसेना अकादमी परीक्षा (NDA-1) — कुल 394 पद',
+    titleSubtitle: 'योग्यता: 12वीं पास / अपीयरिंग | आयु (DOB): 01-07-2008 से 01-07-2011 | परीक्षा तिथि: 11 अप्रैल 2027',
+    body: 'संघ लोक सेवा आयोग द्वारा थल सेना (208 पद), नौसेना (42 पद), वायु सेना (120 पद) तथा भारतीय नौसेना अकादमी 10+2 कैडेट प्रवेश योजना (24 पद) सहित कुल 394 रिक्त पदों हेतु ऑनलाइन आवेदन upsconline.nic.in पर आमंत्रित किए गए हैं। इच्छुक एवं योग्य अविवाहित 12वीं पास या अपीयरिंग महिला एवं पुरुष अभ्यर्थी 22 दिसंबर 2026 तक आवेदन प्रक्रिया पूर्ण कर सकते हैं।'
+  },
+  postBreakdown: [
+    {
+      postName: 'NDA - Army Wing (Male: 198, Female: 10)',
+      postNameHi: 'NDA — थल सेना विंग (पुरुष: 198, महिला: 10)',
+      categoryOrSubjectHi: 'किसी भी स्ट्रीम से 12वीं पास / अपीयरिंग',
+      postsCount: 208,
+      qualification: '12th Pass (Any Stream)',
+      qualificationHi: 'मान्यता प्राप्त बोर्ड से 12वीं कक्षा उत्तीर्ण / अध्ययनरत',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'NDA - Navy Wing (Male: 37, Female: 05)',
+      postNameHi: 'NDA — नौसेना विंग (पुरुष: 37, महिला: 05)',
+      categoryOrSubjectHi: '12वीं में Physics, Chemistry व Maths अनिवार्य',
+      postsCount: 42,
+      qualification: '12th Pass with PCM',
+      qualificationHi: 'भौतिक विज्ञान, रसायन विज्ञान व गणित सहित 12वीं उत्तीर्ण',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'NDA - Air Force Wing (Flying: 92, GD Tech: 18, GD Non-Tech: 10)',
+      postNameHi: 'NDA — वायु सेना विंग (फ्लाइंग: 92, ग्राउंड ड्यूटी टेक: 18, नॉन-टेक: 10)',
+      categoryOrSubjectHi: 'पुरुष: 114 | महिला: 06 (PCM सहित 12वीं)',
+      postsCount: 120,
+      qualification: '12th Pass with PCM',
+      qualificationHi: 'भौतिक विज्ञान, रसायन विज्ञान व गणित सहित 12वीं उत्तीर्ण',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'Naval Academy - 10+2 Cadet Entry Scheme (Male: 21, Female: 03)',
+      postNameHi: 'नौसेना अकादमी — 10+2 कैडेट प्रवेश योजना (पुरुष: 21, महिला: 03)',
+      categoryOrSubjectHi: '12वीं में Physics, Chemistry व Maths अनिवार्य',
+      postsCount: 24,
+      qualification: '12th Pass with PCM',
+      qualificationHi: 'भौतिक विज्ञान, रसायन विज्ञान व गणित सहित 12वीं उत्तीर्ण',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    }
+  ],
+  examPattern: {
+    examMode: 'Offline OMR Written Exam (900 Marks) + SSB Interview (900 Marks)',
+    examModeHi: 'ऑफलाइन OMR लिखित परीक्षा (900 अंक) + SSB साक्षात्कार (900 अंक)',
+    totalMarks: 900,
+    duration: '5 Hours Total (2.5 Hours Each Paper)',
+    durationHi: 'कुल 5 घण्टे (प्रत्येक पेपर 2.5 घण्टे)',
+    negativeMarking: '1/3rd (0.33) negative marking for each wrong answer',
+    negativeMarkingHi: 'प्रत्येक गलत उत्तर पर 1/3 (0.33) अंक की नेगेटिव मार्किंग लागू',
+    qualifyingMarks: 'Minimum qualifying marks fixed by UPSC in both papers separately',
+    qualifyingMarksHi: 'UPSC द्वारा निर्धारित न्यूनतम कट-ऑफ अंक दोनों पेपरों में अलग-अलग प्राप्त करना अनिवार्य',
+    subjects: [
+      { subject: 'Paper I: Mathematics', subjectHi: 'पेपर-I: गणित (Mathematics)', questions: 120, marks: 300 },
+      { subject: 'Paper II: General Ability Test (GAT - English & GK)', subjectHi: 'पेपर-II: सामान्य योग्यता परीक्षा (English 200 + GK/Science 400)', questions: 150, marks: 600 }
+    ]
+  },
+  customSections: [
+    {
+      id: 'upsc_nda_1_vacancy_table',
+      title: 'UPSC NDA-1 Wing-wise Vacancy Breakdown (Total 394 Posts)',
+      titleHi: 'UPSC NDA-1 पदवार एवं विंगवार रिक्तियों का विवरण (कुल 394 पद)',
+      content: 'Wing-wise distribution of 394 vacancies across NDA and Naval Academy (Male & Female):',
+      contentHi: 'UPSC NDA-1 के अंतर्गत थल सेना, नौसेना, वायु सेना और नौसेना अकादमी में पुरुष एवं महिला अभ्यर्थियों हेतु कुल 394 पदों का विवरण:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['सेना विंग / अकादमी (Wing / Academy)', 'पुरुष (Male)', 'महिला (Female)', 'कुल पद (Total Posts)'],
+        rows: [
+          ['NDA — थल सेना (Army)', '198', '10', '208'],
+          ['NDA — नौसेना (Navy)', '37', '05', '42'],
+          ['NDA — वायु सेना (फ्लाइंग / Flying)', '90', '02', '92'],
+          ['NDA — वायु सेना (ग्राउंड ड्यूटी टेक्निकल)', '16', '02', '18'],
+          ['NDA — वायु सेना (ग्राउंड ड्यूटी नॉन-टेक)', '08', '02', '10'],
+          ['नौसेना अकादमी (10+2 कैडेट एंट्री स्कीम)', '21', '03', '24'],
+          ['कुल योग (Grand Total)', '370', '24', '394']
+        ]
+      }
+    }
+  ],
+  latestNews: [
+    {
+      id: 'upsc-nda-1-notification-2026',
+      date: '12 दिसंबर 2026',
+      badge: '394 पद (12वीं पास)',
+      headline: 'UPSC NDA-1 (394 पद): 12वीं पास/अपीयरिंग अभ्यर्थी 22 दिसंबर 2026 तक करें आवेदन',
+      details: 'संघ लोक सेवा आयोग (UPSC) द्वारा NDA-1 भर्ती परीक्षा के 394 पदों के लिए ऑनलाइन फॉर्म शुरू हो चुके हैं। आवेदन की अंतिम तिथि 22 दिसंबर 2026 (शाम 6:00 बजे) तथा परीक्षा तिथि 11 अप्रैल 2027 है।',
+      isHighlighted: true
+    }
+  ],
+  selectionProcess: [
+    'Written Examination (900 Marks — Mathematics 300 + GAT 600)',
+    'SSB Intelligence and Personality Test (900 Marks — Stage I & Stage II)',
+    'Document Verification & Medical Examination'
+  ],
+  selectionProcessHi: [
+    'लिखित परीक्षा (900 अंक — गणित 300 अंक एवं सामान्य योग्यता परीक्षा 600 अंक)',
+    'SSB साक्षात्कार एवं व्यक्तित्व परीक्षण (900 अंक — स्टेज-I व स्टेज-II)',
+    'चिकित्सा परीक्षण (Medical Board) एवं अंतिम मेरिट सूची'
+  ],
+  requiredDocumentsHi: [
+    '10वीं व 12वीं कक्षा की अंकतालिका एवं प्रमाण पत्र (आयु सत्यापन हेतु 10वीं सर्टिफिकेट अनिवार्य)',
+    'पहचान पत्र (आधार कार्ड / पैन कार्ड / पासपोर्ट / ड्राइविंग लाइसेंस / मतदाता पहचान पत्र)',
+    'पासपोर्ट साइज नवीनतम रंगीन फोटो व सफेद कागज पर स्पष्ट हस्ताक्षर (JPG फ़ॉर्मेट)',
+    'श्रेणी / आरक्षण प्रमाण पत्र (SC/ST शुल्क छूट व अन्य लाभ हेतु, यदि लागू हो)'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले UPSC के आधिकारिक आवेदन पोर्टल https://upsconline.nic.in/ पर जाएं।',
+    'चरण 2: नया रजिस्ट्रेशन / लॉगिन (OTR/Universal Registration) पूरा करके व्यक्तिगत, शैक्षणिक व संपर्क विवरण भरें।',
+    'चरण 3: "National Defence Academy & Naval Academy Examination (I)" चुनकर अपनी अकादमी/विंग वरीयता (Army, Navy, Air Force, NA) क्रमवार दर्ज करें।',
+    'चरण 4: निर्धारित प्रारूप में फोटो, हस्ताक्षर व फोटो आईडी अपलोड करें और शुल्क (₹100/- केवल सामान्य/OBC/EWS पुरुष; अन्य निःशुल्क) जमा करें।',
+    'चरण 5: 22 दिसंबर 2026 (शाम 6:00 बजे) से पहले आवेदन फाइनल सबमिट करें और प्रिंटआउट सुरक्षित रखें।'
+  ],
+  directLinks: [
+    {
+      label: 'UPSC NDA-1 Online Apply Portal (आधिकारिक आवेदन लिंक)',
+      actionText: 'Apply Online',
+      url: 'https://upsconline.nic.in/',
+      isPrimary: true
+    },
+    {
+      label: 'UPSC Official Website & Active Examinations (upsc.gov.in)',
+      actionText: 'Official Portal',
+      url: 'https://www.upsc.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'Photo & Signature Resize Tool (UPSC फॉर्म के लिए फोटो/साइन तैयार करें)',
+      actionText: 'Resize Tool',
+      url: '/photo-signature-resize-tool'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/sarkarivacancynew'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://upsconline.nic.in/',
+    notificationPdfUrl: 'https://www.upsc.gov.in/',
+    officialWebsiteUrl: 'https://www.upsc.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'How many vacancies are announced in UPSC NDA-1?',
+      qHi: 'UPSC NDA-1 भर्ती में कुल कितने पद हैं?',
+      a: 'UPSC has announced a total of 394 vacancies across Army (208), Navy (42), Air Force (120), and Naval Academy 10+2 Cadet Entry Scheme (24), including 24 vacancies for female candidates.',
+      aHi: 'UPSC NDA-1 में कुल 394 पद हैं: थल सेना में 208, नौसेना में 42, वायु सेना में 120 और नौसेना अकादमी में 24 पद (जिनमें 24 पद महिला अभ्यर्थियों के लिए आरक्षित हैं)।'
+    },
+    {
+      q: 'What is the last date to apply and exam date for UPSC NDA-1?',
+      qHi: 'UPSC NDA-1 ऑनलाइन आवेदन की अंतिम तिथि व परीक्षा तिथि क्या है?',
+      a: 'The last date to submit the online application at upsconline.nic.in is 22 December 2026 (till 6:00 PM), and the written exam will be held on 11 April 2027.',
+      aHi: 'ऑनलाइन आवेदन की अंतिम तिथि 22 दिसंबर 2026 (शाम 6:00 बजे तक) है तथा लिखित परीक्षा 11 अप्रैल 2027 को आयोजित की जाएगी।'
+    },
+    {
+      q: 'Who can apply for UPSC NDA-1 based on qualification and DOB?',
+      qHi: 'UPSC NDA-1 के लिए शैक्षणिक योग्यता और आयु सीमा (जन्मतिथि) क्या है?',
+      a: 'Unmarried male and female candidates who have passed or are appearing in Class 12th and were born between 01 July 2008 and 01 July 2011 (inclusive) are eligible.',
+      aHi: '12वीं पास या 12वीं में अध्ययनरत अविवाहित पुरुष एवं महिला अभ्यर्थी जिनका जन्म 01 जुलाई 2008 से 01 जुलाई 2011 के बीच हुआ हो, आवेदन के पात्र हैं।'
+    }
+  ],
+  status: 'active',
+  createdAt: '2026-12-12',
+  updatedAt: '2026-12-12'
+};
+
+export const UPSC_CDS_1_RECRUITMENT_2026_VACANCY: VacancyItem = {
+  id: 'upsc-cds-1-recruitment-2026',
+  title: 'UPSC CDS-1 Recruitment 2026-27 (451 Posts): IMA, INA, AFA & OTA Online Form, Last Date 22 December 2026',
+  titleHi: 'UPSC CDS-1 का नोटिफिकेशन 451 पदों पर जारी, अंतिम तिथि 22 दिसंबर 2026 तक',
+  shortTitle: 'UPSC CDS-1 Recruitment 2026 (451 Posts)',
+  shortTitleHi: 'UPSC CDS-1 भर्ती 2026 (451 पद)',
+  organization: 'Central Govt',
+  department: 'Union Public Service Commission (UPSC), New Delhi',
+  departmentHi: 'संघ लोक सेवा आयोग (UPSC), धौलपुर हाउस, शाहजहां रोड, नई दिल्ली–110069',
+  advtNo: 'UPSC Combined Defence Services Examination (I), 2027',
+  category: 'latest_job',
+  tags: [
+    'upsc cds 1 2026',
+    'upsc cds 1 2027',
+    'upsc cds 451 posts',
+    'ima ina afa ota recruitment',
+    'graduate defence job',
+    'upsconline.nic.in'
+  ],
+  isTrending: true,
+  isHighDemand: true,
+  isHot: true,
+  isNew: true,
+  clicksCount: 39600,
+  savesCount: 9240,
+  totalPosts: '451 पद',
+  postName: 'IMA Dehradun (100), INA Ezhimala (26), AFA Hyderabad (32) & OTA Chennai (293)',
+  postNameHi: 'भारतीय सैन्य अकादमी IMA (100), नौसेना अकादमी INA (26), वायु सेना अकादमी AFA (32) एवं अधिकारी प्रशिक्षण अकादमी OTA पुरुष (275) व महिला (18)',
+  qualification: ['Graduate'],
+  qualificationDetails: 'IMA & OTA: Degree of a recognised University or equivalent. Indian Naval Academy (INA): Degree in Engineering from a recognised University/Institution. Air Force Academy (AFA): Degree of a recognised University (with Physics and Mathematics at 10+2 level) or Bachelor of Engineering. Final-year degree students are eligible provisionally.',
+  qualificationDetailsHi: 'IMA (देहरादून) व OTA (चेन्नई) हेतु किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक (Graduation) उपाधि। INA (एझिमाला) हेतु इंजीनियरिंग में स्नातक डिग्री। AFA (हैदराबाद) हेतु 10+2 स्तर पर भौतिकी व गणित के साथ स्नातक उपाधि अथवा B.E./B.Tech इंजीनियरिंग डिग्री। स्नातक अंतिम वर्ष (Final Year Appearing) के छात्र भी निर्धारित शर्तों के साथ आवेदन कर सकते हैं।',
+  briefSummary: 'Union Public Service Commission (UPSC) has released the CDS-1 official notification for 451 vacancies across IMA Dehradun (100), INA Ezhimala (26), AFA Hyderabad (32), OTA Men (275), and OTA Women (18). Graduate candidates can apply online at upsconline.nic.in until 22 December 2026 (6:00 PM).',
+  briefSummaryHi: 'संघ लोक सेवा आयोग (UPSC) द्वारा सम्मिलित रक्षा सेवा परीक्षा (CDS-1) के कुल 451 रिक्त पदों पर भर्ती का आधिकारिक नोटिफिकेशन जारी कर दिया गया है। इसके तहत IMA देहरादून (100), INA एझिमाला (26), AFA हैदराबाद (32), OTA चेन्नई पुरुष (275) व OTA महिला (18) पदों पर चयन होगा। स्नातक पास या अंतिम वर्ष के अभ्यर्थी 22 दिसंबर 2026 (शाम 6:00 बजे तक) ऑनलाइन आवेदन कर सकते हैं।',
+  description: 'Complete details of UPSC CDS-1 Notification 2026-27 (451 Vacancies): Academy-wise vacancy breakup, age/DOB criteria, educational eligibility for IMA/INA/AFA/OTA, ₹200 application fee, exam pattern, and upsconline.nic.in apply link.',
+  descriptionHi: 'संघ लोक सेवा आयोग (UPSC) द्वारा जारी CDS-1 भर्ती (कुल 451 पद) की प्रमुख विशेषताएं:\n\n• कुल पद: 451 (IMA देहरादून: 100, INA एझिमाला: 26, AFA हैदराबाद: 32, OTA चेन्नई पुरुष: 275, OTA चेन्नई महिला: 18 पद)।\n• शैक्षणिक योग्यता: मान्यता प्राप्त विश्वविद्यालय से स्नातक / इंजीनियरिंग डिग्री (पद के अनुसार)।\n• आवेदन अंतिम तिथि: 22 दिसंबर 2026 (शाम 6:00 बजे तक) तथा लिखित परीक्षा तिथि: 11 अप्रैल 2027।\n• आवेदन शुल्क: सामान्य, OBC व EWS पुरुष अभ्यर्थियों हेतु ₹200/-; सभी महिला, SC व ST अभ्यर्थियों के लिए ₹0/- (निःशुल्क)।\n• चयन प्रक्रिया: लिखित परीक्षा (IMA/INA/AFA: 300 अंक; OTA: 200 अंक), SSB साक्षात्कार एवं चिकित्सा परीक्षण।',
+  jobLocation: 'All India (IMA Dehradun / INA Ezhimala / AFA Hyderabad / OTA Chennai)',
+  salary: 'Stipend ₹56,100/month during training | On Commission: Pay Level-10 (₹56,100 – ₹1,77,500/-) + MSP ₹15,500',
+  salaryHi: 'प्रशिक्षण अवधि में ₹56,100/- प्रतिमाह स्टाइपेंड | कमीशन के बाद पे लेवल-10 (₹56,100 – ₹1,77,500/- + मिलिट्री सर्विस पे ₹15,500/-)',
+  applicationMode: 'Online (https://upsconline.nic.in/)',
+  ageLimit: {
+    min: 19,
+    max: 25,
+    asOnDate: '2028-01-01',
+    relaxationNotes: 'IMA & INA: 19–24 yrs (DOB 01 Jan 2004 to 01 Jan 2009). AFA: 20–24 yrs (DOB 01 Jan 2004 to 01 Jan 2008; up to 26 yrs for DGCA CPL holders). OTA Men & Women: 19–25 yrs (DOB 01 Jan 2003 to 01 Jan 2009).',
+    relaxationNotesHi: 'IMA व INA: 19–24 वर्ष (जन्म 01 जनवरी 2004 से 01 जनवरी 2009 के बीच)। AFA: 20–24 वर्ष (जन्म 01 जनवरी 2004 से 01 जनवरी 2008; DGCA कमर्शियल पायलट लाइसेंस धारकों हेतु 26 वर्ष तक)। OTA (पुरुष व महिला): 19–25 वर्ष (जन्म 01 जनवरी 2003 से 01 जनवरी 2009 के बीच)।'
+  },
+  applicationFee: [
+    { category: 'सामान्य (General) / EWS / OBC (पुरुष)', amount: '₹200/-' },
+    { category: 'महिला अभ्यर्थी (सभी वर्ग - All Female)', amount: '₹0/- (निःशुल्क)' },
+    { category: 'अनुसूचित जाति (SC) / अनुसूचित जनजाति (ST)', amount: '₹0/- (निःशुल्क)' },
+    { category: 'भुगतान माध्यम (Payment Mode)', amount: 'ऑनलाइन (UPI, Net Banking, Debit/Credit Card, SBI Challan)' }
+  ],
+  importantDates: [
+    { key: 'notificationDate', label: 'आधिकारिक विज्ञप्ति जारी तिथि (Notification Date)', value: '02-12-2026' },
+    { key: 'applyStartDate', label: 'ऑनलाइन आवेदन प्रारम्भ तिथि (Apply Start Date)', value: '02-12-2026' },
+    { key: 'applyLastDate', label: 'ऑनलाइन आवेदन व शुल्क की अंतिम तिथि (Last Date)', value: '22-12-2026 (शाम 6:00 बजे तक)' },
+    { key: 'feeLastDate', label: 'शुल्क जमा की अंतिम तिथि (Fee Payment Last Date)', value: '22-12-2026' },
+    { key: 'admitCardDate', label: 'ई-एडमिट कार्ड (Admit Card)', value: 'परीक्षा से लगभग 7–10 दिन पूर्व' },
+    { key: 'examDate', label: 'लिखित परीक्षा तिथि (Exam Date)', value: '11-04-2027 (रविवार)' }
+  ],
+  officialNotificationExcerpt: {
+    authority: 'संघ लोक सेवा आयोग (UPSC), धौलपुर हाउस, शाहजहां रोड, नई दिल्ली–110069',
+    refNo: 'परीक्षा सूचना: Combined Defence Services Examination (I)',
+    date: 'आवेदन अंतिम तिथि: 22 दिसम्बर, 2026 (सायं 06:00 बजे तक)',
+    titleRed: 'UPSC सम्मिलित रक्षा सेवा परीक्षा (CDS-1) — कुल 451 पद',
+    titleSubtitle: 'IMA: 100 | INA: 26 | AFA: 32 | OTA (पुरुष): 275 | OTA (महिला): 18 | परीक्षा तिथि: 11 अप्रैल 2027',
+    body: 'संघ लोक सेवा आयोग द्वारा भारतीय सैन्य अकादमी देहरादून (100 पद), भारतीय नौसेना अकादमी एझिमाला (26 पद), वायु सेना अकादमी हैदराबाद (32 पद) तथा अधिकारी प्रशिक्षण अकादमी चेन्नई (पुरुष: 275, महिला: 18 पद) सहित कुल 451 रिक्त पदों पर भर्ती के लिए ऑनलाइन आवेदन upsconline.nic.in पर आमंत्रित किए गए हैं। आवेदन करने की अंतिम तिथि 22 दिसंबर 2026 (शाम 6:00 बजे तक) है।'
+  },
+  postBreakdown: [
+    {
+      postName: 'Indian Military Academy (IMA), Dehradun',
+      postNameHi: 'भारतीय सैन्य अकादमी (IMA), देहरादून (केवल अविवाहित पुरुष)',
+      categoryOrSubjectHi: 'आयु: 01-01-2004 से 01-01-2009',
+      postsCount: 100,
+      qualification: 'Graduation in any stream',
+      qualificationHi: 'मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक उपाधि',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'Indian Naval Academy (INA), Ezhimala',
+      postNameHi: 'भारतीय नौसेना अकादमी (INA), एझिमाला (केवल अविवाहित पुरुष)',
+      categoryOrSubjectHi: 'आयु: 01-01-2004 से 01-01-2009',
+      postsCount: 26,
+      qualification: 'Degree in Engineering',
+      qualificationHi: 'मान्यता प्राप्त संस्थान से इंजीनियरिंग में स्नातक डिग्री (B.E./B.Tech)',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'Air Force Academy (AFA), Hyderabad',
+      postNameHi: 'वायु सेना अकादमी (AFA), हैदराबाद (पुरुष)',
+      categoryOrSubjectHi: 'आयु: 01-01-2004 से 01-01-2008',
+      postsCount: 32,
+      qualification: 'Degree with Physics & Maths at 10+2 OR B.E.',
+      qualificationHi: '10+2 में भौतिकी व गणित के साथ स्नातक या इंजीनियरिंग डिग्री',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'Officers Training Academy (OTA), Chennai - Men',
+      postNameHi: 'अधिकारी प्रशिक्षण अकादमी (OTA), चेन्नई — पुरुष (SSC Non-Technical)',
+      categoryOrSubjectHi: 'आयु: 01-01-2003 से 01-01-2009',
+      postsCount: 275,
+      qualification: 'Graduation in any stream',
+      qualificationHi: 'मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    },
+    {
+      postName: 'Officers Training Academy (OTA), Chennai - Women',
+      postNameHi: 'अधिकारी प्रशिक्षण अकादमी (OTA), चेन्नई — महिला (SSC Non-Technical)',
+      categoryOrSubjectHi: 'आयु: 01-01-2003 से 01-01-2009',
+      postsCount: 18,
+      qualification: 'Graduation in any stream',
+      qualificationHi: 'मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि',
+      payLevel: 'लेवल-10 (₹56,100 – ₹1,77,500)'
+    }
+  ],
+  examPattern: {
+    examMode: 'Offline Written Exam (IMA/INA/AFA: 300 Marks | OTA: 200 Marks) + SSB Interview',
+    examModeHi: 'ऑफलाइन लिखित परीक्षा (IMA/INA/AFA: 300 अंक | OTA: 200 अंक) + SSB साक्षात्कार',
+    totalMarks: 300,
+    duration: '2 Hours per Paper',
+    durationHi: 'प्रत्येक पेपर 02 घण्टा (120 मिनट)',
+    negativeMarking: '1/3rd (0.33) negative marking for incorrect answers',
+    negativeMarkingHi: 'प्रत्येक गलत उत्तर पर 1/3 (0.33) अंक की नेगेटिव मार्किंग',
+    qualifyingMarks: 'Minimum qualifying marks in each paper as fixed by UPSC',
+    qualifyingMarksHi: 'प्रत्येक पेपर में UPSC द्वारा निर्धारित न्यूनतम कट-ऑफ अंक प्राप्त करना अनिवार्य',
+    subjects: [
+      { subject: 'English', subjectHi: 'अंग्रेजी (English - IMA/INA/AFA/OTA)', questions: 120, marks: 100 },
+      { subject: 'General Knowledge', subjectHi: 'सामान्य ज्ञान (GK - IMA/INA/AFA/OTA)', questions: 120, marks: 100 },
+      { subject: 'Elementary Mathematics (Not for OTA)', subjectHi: 'प्रारंभिक गणित (केवल IMA, INA व AFA हेतु)', questions: 100, marks: 100 }
+    ]
+  },
+  customSections: [
+    {
+      id: 'upsc_cds_1_academy_table',
+      title: 'UPSC CDS-1 Academy-wise Vacancy & Age Criteria (Total 451 Posts)',
+      titleHi: 'UPSC CDS-1 अकादमीवार पद, योग्यता एवं आयु सीमा विवरण (कुल 451 पद)',
+      content: 'Academy-wise vacancies, educational qualifications, and eligible DOB window for CDS-1:',
+      contentHi: 'UPSC CDS-1 के तहत पांचों सैन्य प्रशिक्षण अकादमियों हेतु कुल 451 पदों, पात्र जन्मतिथि सीमा व शैक्षणिक योग्यता का विवरण:',
+      sectionType: 'table',
+      tableData: {
+        headers: ['अकादमी का नाम (Academy)', 'कुल पद', 'जन्मतिथि सीमा (DOB Range)', 'शैक्षणिक योग्यता'],
+        rows: [
+          ['IMA देहरादून (केवल पुरुष)', '100', '01 जनवरी 2004 से 01 जनवरी 2009', 'किसी भी स्ट्रीम में स्नातक (Graduation)'],
+          ['INA एझिमाला (केवल पुरुष)', '26', '01 जनवरी 2004 से 01 जनवरी 2009', 'इंजीनियरिंग डिग्री (B.E./B.Tech)'],
+          ['AFA हैदराबाद (पुरुष)', '32', '01 जनवरी 2004 से 01 जनवरी 2008', '10+2 Physics & Maths सहित स्नातक या B.E.'],
+          ['OTA चेन्नई (SSC पुरुष)', '275', '01 जनवरी 2003 से 01 जनवरी 2009', 'किसी भी स्ट्रीम में स्नातक (Graduation)'],
+          ['OTA चेन्नई (SSC महिला)', '18', '01 जनवरी 2003 से 01 जनवरी 2009', 'किसी भी स्ट्रीम में स्नातक (Graduation)'],
+          ['कुल योग (Total Vacancies)', '451 पद', 'अधिसूचना के अनुसार', 'स्नातक / अंतिम वर्ष अपीयरिंग']
+        ]
+      }
+    }
+  ],
+  latestNews: [
+    {
+      id: 'upsc-cds-1-notification-2026',
+      date: '12 दिसंबर 2026',
+      badge: '451 पद (स्नातक पास)',
+      headline: 'UPSC CDS-1 (451 पद): IMA, INA, AFA व OTA के लिए 22 दिसंबर 2026 तक ऑनलाइन आवेदन',
+      details: 'संघ लोक सेवा आयोग (UPSC) द्वारा CDS-1 भर्ती परीक्षा के 451 पदों के लिए ऑनलाइन फॉर्म आमंत्रित किए गए हैं। आवेदन की अंतिम तिथि 22 दिसंबर 2026 (शाम 6:00 बजे) तथा परीक्षा तिथि 11 अप्रैल 2027 है।',
+      isHighlighted: true
+    }
+  ],
+  selectionProcess: [
+    'Written Examination (IMA/INA/AFA: 300 Marks; OTA: 200 Marks)',
+    'SSB Intelligence & Personality Test / Interview',
+    'Medical Examination & Final Merit List'
+  ],
+  selectionProcessHi: [
+    'लिखित परीक्षा (IMA/INA/AFA: 300 अंक; OTA: 200 अंक)',
+    'SSB साक्षात्कार एवं व्यक्तित्व परीक्षण (Stage-I व Stage-II)',
+    'चिकित्सा परीक्षण (Medical Test) एवं अंतिम मेरिट सूची'
+  ],
+  requiredDocumentsHi: [
+    '10वीं व 12वीं की अंकतालिका/प्रमाण पत्र एवं स्नातक (Graduation / B.E.) डिग्री या अंतिम वर्ष मार्कशीट',
+    'मान्य फोटो पहचान पत्र (आधार कार्ड / पैन कार्ड / पासपोर्ट / वोटर आईडी / ड्राइविंग लाइसेंस)',
+    'पासपोर्ट साइज नवीनतम रंगीन फोटो व सफेद कागज पर स्पष्ट हस्ताक्षर (JPG फ़ॉर्मेट)',
+    'श्रेणी प्रमाण पत्र (SC/ST शुल्क छूट व अन्य श्रेणी लाभ हेतु, यदि लागू हो)'
+  ],
+  howToApplyHi: [
+    'चरण 1: सबसे पहले UPSC के आधिकारिक ऑनलाइन आवेदन पोर्टल https://upsconline.nic.in/ पर जाएं।',
+    'चरण 2: रजिस्ट्रेशन / लॉगिन करके अपना नाम, जन्मतिथि, शैक्षणिक विवरण व संपर्क जानकारी सही-सही भरें।',
+    'चरण 3: "Combined Defence Services Examination (I)" लिंक चुनकर IMA, INA, AFA एवं OTA में अपनी वरीयता क्रम दर्ज करें।',
+    'चरण 4: फोटो, हस्ताक्षर व पहचान पत्र की स्कैन कॉपी अपलोड करें तथा शुल्क (सामान्य/OBC/EWS पुरुष ₹200/-; महिला व SC/ST निःशुल्क) का भुगतान करें।',
+    'चरण 5: 22 दिसंबर 2026 (शाम 6:00 बजे) से पूर्व फॉर्म फाइनल सबमिट करके प्रिंटआउट डाउनलोड कर लें।'
+  ],
+  directLinks: [
+    {
+      label: 'UPSC CDS-1 Online Apply Portal (आधिकारिक आवेदन लिंक)',
+      actionText: 'Apply Online',
+      url: 'https://upsconline.nic.in/',
+      isPrimary: true
+    },
+    {
+      label: 'UPSC Official Website & Active Examinations (upsc.gov.in)',
+      actionText: 'Official Portal',
+      url: 'https://www.upsc.gov.in/',
+      isPrimary: true
+    },
+    {
+      label: 'Photo & Signature Resize Tool (UPSC फॉर्म के लिए फोटो/साइन तैयार करें)',
+      actionText: 'Resize Tool',
+      url: '/photo-signature-resize-tool'
+    },
+    {
+      label: 'Join Official WhatsApp Channel',
+      actionText: 'Join WhatsApp',
+      url: 'https://whatsapp.com/channel/0029VbEOVh74dTnTUUmjcS0j'
+    },
+    {
+      label: 'Join Telegram Channel',
+      actionText: 'Join Telegram',
+      url: 'https://t.me/sarkarivacancynew'
+    }
+  ],
+  officialLinks: {
+    applyOnlineUrl: 'https://upsconline.nic.in/',
+    notificationPdfUrl: 'https://www.upsc.gov.in/',
+    officialWebsiteUrl: 'https://www.upsc.gov.in/'
+  },
+  faqs: [
+    {
+      q: 'How many total vacancies are released in UPSC CDS-1?',
+      qHi: 'UPSC CDS-1 भर्ती में कुल कितने पद हैं?',
+      a: 'UPSC has released a total of 451 vacancies: IMA Dehradun (100), INA Ezhimala (26), AFA Hyderabad (32), OTA Men (275), and OTA Women (18).',
+      aHi: 'UPSC CDS-1 में कुल 451 पद हैं: IMA देहरादून (100), INA एझिमाला (26), AFA हैदराबाद (32), OTA पुरुष (275) तथा OTA महिला (18 पद)।'
+    },
+    {
+      q: 'What is the last date to apply and exam date for UPSC CDS-1?',
+      qHi: 'UPSC CDS-1 आवेदन की अंतिम तिथि और परीक्षा तिथि क्या है?',
+      a: 'Candidates can apply online at upsconline.nic.in up to 22 December 2026 (6:00 PM). The written examination is scheduled for 11 April 2027.',
+      aHi: 'upsconline.nic.in पर ऑनलाइन आवेदन की अंतिम तिथि 22 दिसंबर 2026 (शाम 6:00 बजे तक) है तथा लिखित परीक्षा 11 अप्रैल 2027 को होगी।'
+    },
+    {
+      q: 'What is the application fee for UPSC CDS-1?',
+      qHi: 'UPSC CDS-1 के लिए आवेदन शुल्क कितना है?',
+      a: 'General, OBC, and EWS male candidates must pay ₹200, while Female, SC, and ST candidates are completely exempted from paying any fee.',
+      aHi: 'सामान्य, OBC और EWS पुरुष अभ्यर्थियों के लिए आवेदन शुल्क ₹200/- है, जबकि सभी महिला, SC और ST अभ्यर्थियों के लिए आवेदन पूर्णतः निःशुल्क (₹0/-) है।'
+    }
+  ],
+  status: 'active',
+  createdAt: '2026-12-12',
+  updatedAt: '2026-12-12'
+};
 
 export const UP_POLICE_SI_RECRUITMENT_2026_VACANCY: VacancyItem = {
   id: 'up-police-si-recruitment-2026',
@@ -815,6 +1294,8 @@ export const SSC_GD_CONSTABLE_RECRUITMENT_2026_VACANCY: VacancyItem = {
 };
 
 export const EIGHT_LATEST_VACANCIES: VacancyItem[] = [
+  UPSC_NDA_1_RECRUITMENT_2026_VACANCY,
+  UPSC_CDS_1_RECRUITMENT_2026_VACANCY,
   UP_POLICE_SI_RECRUITMENT_2026_VACANCY,
   UPTET_2026_NOTIFICATION_VACANCY,
   RRC_NR_APPRENTICE_RECRUITMENT_2026_VACANCY,
